@@ -232,9 +232,9 @@ if (!persianHome.includes('دانلود رایگان؛ دارای خرید در�
   errors.push('Persian homepage must explain free download and in-app purchases.')
 }
 const protectedPhoto = await readFile(join(outputRoot, 'fa', 'photo-calorie-calculator', 'index.html'), 'utf8')
-if (firstMatch(protectedPhoto, /<title[^>]*>([\s\S]*?)<\/title>/u) !== 'کالری شمار با عکس رایگان | محاسبه کالری غذا با هوش مصنوعی - Calkilo'
-  || firstMatch(protectedPhoto, /<h1[^>]*>([\s\S]*?)<\/h1>/u) !== 'کالری شمار با عکس رایگان') {
-  errors.push('The protected Persian photo title or H1 changed.')
+if (firstMatch(protectedPhoto, /<title[^>]*>([\s\S]*?)<\/title>/u) !== 'کالری شمار با عکس؛ دانلود رایگان | محاسبه کالری غذا با هوش مصنوعی - Calkilo'
+  || firstMatch(protectedPhoto, /<h1[^>]*>([\s\S]*?)<\/h1>/u) !== 'کالری شمار با عکس؛ دانلود رایگان') {
+  errors.push('Persian photo title and H1 must qualify free as download, not analysis.')
 }
 if (persianHome.includes('۲۸۹٬۰۰۰٬۰۰۰ تومان') || persianHome.includes('۵۸۹٬۰۰۰٬۰۰۰ تومان')) {
   errors.push('The obsolete 1000x Persian FAQ prices are still present.')

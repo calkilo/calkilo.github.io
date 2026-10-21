@@ -1,3 +1,4 @@
+import { applyBlogEditorial } from '../lib/blog-editorial.mjs'
 import { writeFoodSitemap } from './food-seo-catalogue.mjs'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
@@ -37,7 +38,7 @@ async function requestJson(url, label, maxRetries = MAX_RETRIES, maxRetryDelay =
 
   for (let attempt = 0; attempt <= maxRetries; attempt += 1) {
     try {
-      const response = await fetch(url, { headers: { Accept: 'application/json' } })
+      const response = await fetch(url, { headers: { Accept: 'application/json' }, signal: AbortSignal.timeout(15_000) })
       if (response.ok) return response.json()
 
       const retriable = response.status === 429 || response.status >= 500
@@ -268,7 +269,8 @@ function buildBlogSitemap(manifestLanguages) {
         }
       }
 
-      const lastModified = post.updated_at || post.published_at || post.created_at
+      const editorialPost = applyBlogEditorial(post, language)
+      const lastModified = editorialPost.updated_at || post.published_at || post.created_at
       entries.push([
         '  <url>',
         `    <loc>${escapeXml(absoluteUrl(localizedBlogPath(post.slug, language)))}</loc>`,
@@ -322,6 +324,8 @@ function buildLlmsText() {
     ...sections,
     '## Important limitations',
     '',
+    '- The Persian web calculator converts food weight to estimated calories in the browser; it does not analyze photos or retain a daily diary.',
+    '- Photo analysis and daily logging require the app. Free download does not imply unlimited free analysis; check current credits or subscription terms in the installed app.',
     '- Food-photo analysis produces estimates, not laboratory measurements.',
     '- Portion size, oils, sauces, hidden ingredients, recipes, and image quality can change an estimate.',
     '- Users should review and correct results before saving them.',
@@ -374,6 +378,7 @@ if (process.env.CALKILO_OFFLINE_BUILD === '1') {
   if (!previousManifest || SITE_LANGUAGES.some(language => !previousManifest.languages?.[language]?.posts?.length)) {
     throw new Error('Offline build requires a complete checked-in blog snapshot.')
   }
+  await writeFile(blogSitemapPath, buildBlogSitemap(previousManifest.languages), 'utf8')
   await writeFile(staticSitemapPath, buildStaticSitemap(), 'utf8')
   await writeFile(llmsPath, buildLlmsText(), 'utf8')
   await writeFile(redirectsPath, buildRedirects(previousManifest.languages), 'utf8')

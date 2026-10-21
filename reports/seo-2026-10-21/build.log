@@ -1,0 +1,168 @@
+
+> calkilo-landing@1.0.0 prebuild
+> node scripts/prepare-delivery.mjs && node scripts/generate-site-data.mjs
+
+Prepared 70 versioned assets and compact food search with 25 on-demand nutrient groups.
+Offline review build: retaining checked-in blog data and regenerating static discovery files.
+
+> calkilo-landing@1.0.0 build
+> next build
+
+▲ Next.js 16.3.3 (Turbopack)
+✓ Running next.config.mjs took 15ms
+
+  Running TypeScript ...
+  Finished TypeScript in 2.9s ...
+  Creating an optimized production build ...
+✓ Compiled successfully in 2.4s
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/8415) ...
+  Generating static pages using 7 workers (2103/8415)
+  Generating static pages using 7 workers (4207/8415)
+  Generating static pages using 7 workers (6311/8415)
+✓ Generating static pages using 7 workers (8415/8415) in 44s
+  Finalizing page optimization ...
+  Exporting using 7 workers (0/36) ...
+  Exporting using 7 workers (9/36)
+  Exporting using 7 workers (18/36)
+  Exporting using 7 workers (27/36)
+
+Route (pages)
+┌ ● /
+├   /_app
+├   /[lang] (634 ms)
+│ ├ ● /nl
+│ ├ ● /ru
+│ ├ ● /zh
+│ └ ● [+3 more paths]
+├   /[lang]/account-deletion (381 ms)
+│ ├ ● /nl/account-deletion
+│ ├ ● /ru/account-deletion
+│ ├ ● /zh/account-deletion
+│ └ ● [+3 more paths]
+├   /[lang]/ai-calorie-tracker
+│ ├ ● /fa/ai-calorie-tracker
+│ └ ● /it/ai-calorie-tracker
+├   /[lang]/blog (571 ms)
+│ ├ ● /nl/blog
+│ ├ ● /ru/blog
+│ ├ ● /zh/blog
+│ └ ● [+3 more paths]
+├   /[lang]/blog/[slug] (15761 ms)
+│ ├ ● /nl/blog/simple-calorie-tracking-habits-that-stick-4
+│ ├ ● /nl/blog/hydration-and-nutrition-basics-practical-steps-for-everyday-health
+│ ├ ● /nl/blog/practical-high-protein-meal-planning-weeknight-friendly-strategies
+│ └ ● [+261 more paths]
+├   /[lang]/contact (663 ms)
+│ ├ ● /nl/contact
+│ ├ ● /ru/contact
+│ ├ ● /zh/contact
+│ └ ● [+3 more paths]
+├   /[lang]/dark (1470 ms)
+│ ├ ● /nl/dark
+│ ├ ● /ru/dark
+│ ├ ● /zh/dark
+│ └ ● [+3 more paths]
+├   /[lang]/features (324 ms)
+│ ├ ● /nl/features
+│ ├ ● /ru/features
+│ ├ ● /zh/features
+│ └ ● [+3 more paths]
+├   /[lang]/macro-tracker
+│ └ ● /fa/macro-tracker
+├   /[lang]/photo-calorie-calculator (483 ms)
+│ ├ ● /fa/photo-calorie-calculator
+│ └ ● /it/photo-calorie-calculator
+├   /[lang]/pricing (445 ms)
+│ ├ ● /nl/pricing
+│ ├ ● /ru/pricing
+│ ├ ● /zh/pricing
+│ └ ● [+3 more paths]
+├   /[lang]/privacy-policy (405 ms)
+│ ├ ● /nl/privacy-policy
+│ ├ ● /ru/privacy-policy
+│ ├ ● /zh/privacy-policy
+│ └ ● [+3 more paths]
+├   /[lang]/terms-and-conditions (632 ms)
+│ ├ ● /nl/terms-and-conditions
+│ ├ ● /ru/terms-and-conditions
+│ ├ ● /zh/terms-and-conditions
+│ └ ● [+3 more paths]
+├   /[lang]/terms-of-service (1134 ms)
+│ ├ ● /nl/terms-of-service
+│ ├ ● /ru/terms-of-service
+│ ├ ● /zh/terms-of-service
+│ └ ● [+3 more paths]
+├ ○ /404
+├ ○ /about
+├ ○ /account-deletion
+├ ○ /ai-calorie-tracker
+├ ○ /ai-meal-planner-for-weight-loss
+├ ○ /best-calorie-counter-for-persian-food
+├ ● /blog
+├   /blog/[slug] (3830 ms)
+│ ├ ● /blog/simple-calorie-tracking-habits-that-stick-4
+│ ├ ● /blog/hydration-and-nutrition-basics-practical-steps-for-everyday-health
+│ ├ ● /blog/practical-high-protein-meal-planning-weeknight-friendly-strategies
+│ └ ● [+43 more paths]
+├ ○ /bmi-calculator
+├ ○ /calkilo-vs-myfitnesspal
+├ ○ /calorie-calculator
+├ ○ /contact
+├ ● /dark
+├ ○ /en/privacy-policy
+├ ○ /en/terms-of-service
+├ ○ /fa/ai-calorie-calculator
+├ ○ /fa/calorie-counter-with-photo
+├ ● /fa/calories
+├   /fa/calories/[foodSlug] (12246 ms)
+│ ├ ● /fa/calories/pizza (777 ms)
+│ ├ ● /fa/calories/hamburger (770 ms)
+│ ├ ● /fa/calories/gheymeh (769 ms)
+│ ├ ● /fa/calories/gheymeh-bademjan (769 ms)
+│ ├ ● /fa/calories/kebab (766 ms)
+│ ├ ● /fa/calories/rice (766 ms)
+│ ├ ● /fa/calories/falafel (766 ms)
+│ └ ● [+30 more paths]
+├   /fa/calories/category/[...categoryPath] (64276 ms)
+│ ├ ● /fa/calories/category/breakfast-cereals/page/5 (739 ms)
+│ ├ ● /fa/calories/category/breakfast-cereals/page/3 (736 ms)
+│ ├ ● /fa/calories/category/breakfast-cereals/page/4 (728 ms)
+│ ├ ● /fa/calories/category/breakfast-cereals/page/2 (718 ms)
+│ ├ ● /fa/calories/category/beef/page/3 (660 ms)
+│ ├ ● /fa/calories/category/nuts-seeds/page/3 (655 ms)
+│ ├ ● /fa/calories/category/beef/page/5 (649 ms)
+│ └ ● [+167 more paths] (avg 356 ms)
+├   /fa/calories/reference/[foodSlug] (2150318 ms)
+│ ├ ● /fa/calories/reference/succotash-corn-and-limas-raw-169300 (1243 ms)
+│ ├ ● /fa/calories/reference/sugar-turbinado-170674 (1237 ms)
+│ ├ ● /fa/calories/reference/sugar-apples-sweetsop-raw-168175 (1237 ms)
+│ ├ ● /fa/calories/reference/sugars-brown-168833 (1237 ms)
+│ ├ ● /fa/calories/reference/sugars-granulated-169655 (1236 ms)
+│ ├ ● /fa/calories/reference/sugars-maple-169658 (1235 ms)
+│ ├ ● /fa/calories/reference/sugars-powdered-169656 (1235 ms)
+│ └ ● [+7783 more paths]
+├ ○ /fa/calories/sources
+├   /fa/examples/[exampleSlug] (1055 ms)
+│ ├ ● /fa/examples/pizza-scan (355 ms)
+│ ├ ● /fa/examples/kebab-scan (350 ms)
+│ └ ● /fa/examples/burger-scan (350 ms)
+├ ○ /fa/food-calorie-scanner
+├ ○ /fa/free-photo-calorie-calculator
+├ ○ /faq
+├ ○ /features
+├ ○ /food-page-analyze
+├ ○ /invite
+├ ○ /it/calcolo-calorie-con-foto-gratis
+├ ○ /it/intelligenza-artificiale-calorie
+├ ○ /macro-tracker
+├ ○ /open-meal
+├ ○ /photo-calorie-calculator
+├ ○ /pricing
+├ ○ /privacy-policy
+├ ○ /terms-and-conditions
+├ ○ /terms-of-service
+└ ○ /uber-eats-nutrition-calculator
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses getStaticProps)

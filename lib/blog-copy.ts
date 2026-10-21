@@ -250,3 +250,15 @@ export function localizeBlogTag(tag: string, language: string): string {
   }
   return labels[tag] || tag
 }
+
+// Display labels only: preserve stable API topic keys used to match translations.
+export function localizeBlogTopic(topic: string, language: string): string {
+  const labels: Record<string, string> = {
+    'healthy snacks for busy days': 'میان‌وعده برای روزهای پرمشغله',
+    'simple calorie tracking habits': 'عادت‌های ساده ثبت کالری',
+    'hydration and nutrition basics': 'آب و تغذیه روزانه',
+    'high-protein meal planning': 'برنامه‌ریزی وعده‌های پروتئینی',
+    'balanced meals for weight management': 'وعده‌های متعادل و مدیریت وزن',
+  }
+  return language === 'fa' ? labels[topic] || topic : topic
+}

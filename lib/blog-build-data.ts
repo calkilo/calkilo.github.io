@@ -1,3 +1,4 @@
+import { applyBlogEditorial } from './blog-editorial.mjs'
 import { readFileSync } from 'node:fs'
 import { join } from 'node:path'
 import {
@@ -53,7 +54,7 @@ export function getBlogBuildLanguageData(language: SiteLanguage): BlogBuildLangu
     throw new Error(`Blog build manifest has no valid data for ${normalizedLanguage}.`)
   }
 
-  return data
+  return { ...data, posts: data.posts.map(post => applyBlogEditorial(post, normalizedLanguage)) }
 }
 
 export function getBlogBuildSnapshot(language: SiteLanguage, limit?: number): BlogListSnapshot {

@@ -13,7 +13,7 @@
     "seo:route-map": "node scripts/generate-seo-route-map.mjs",
     "indexnow:submit": "node scripts/submit-indexnow.mjs",
     "predev": "node scripts/prepare-delivery.mjs",
-    "test": "node --experimental-strip-types --test scripts/food-search.test.mjs && python3 deploy/test_redirects.py"
+    "test": "node --experimental-strip-types --test scripts/food-search.test.mjs scripts/blog-editorial.test.mjs && python3 deploy/test_redirects.py"
   },
   "dependencies": {
     "next": "16.3.3",

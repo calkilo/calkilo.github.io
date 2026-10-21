@@ -1,4 +1,5 @@
-import { useState } from 'react'
+import { trackUiEvent } from '../lib/analytics'
+import { useRef, useState } from 'react'
 import Link from 'next/link'
 import { FOOD_CALORIE_PAGES } from '../lib/food-calorie-pages'
 import { normalizePersianInput } from './FoodPortionCalculator'
@@ -6,6 +7,7 @@ import { normalizePersianInput } from './FoodPortionCalculator'
 const format = (value: number) => new Intl.NumberFormat('fa-IR', { maximumFractionDigits: 1 }).format(value)
 
 export default function PersianCalorieHub() {
+  const hasTrackedCompletion = useRef(false)
   const [query, setQuery] = useState('')
   const [slug, setSlug] = useState('rice')
   const [grams, setGrams] = useState('100')
@@ -31,7 +33,13 @@ export default function PersianCalorieHub() {
       {!matches.length && <p role="status">غذایی پیدا نشد؛ نام کوتاه‌تر را امتحان کنید یا بانک کامل غذا را ببینید.</p>}
       <p>{food.nutrition?.preparation ?? food.estimate?.preparation} <Link href={`/fa/calories/${slug}/`}>منبع و ارزش غذایی {food.nameFa} ←</Link></p>
       <p><output id="hub-result" aria-live="polite">{valid ? `${format(calories)} کیلوکالری تخمینی برای ${format(weight)} گرم ${food.nameFa}` : 'وزن باید بیشتر از صفر و حداکثر ۵۰۰۰ گرم باشد.'}</output></p>
-      <button type="button" className="lp-btn lp-btn--solid" disabled={!valid} onClick={() => setItems(current => [...current, { name: food.nameFa, grams: weight, calories }])}>افزودن به جمع وعده‌ها</button>
+      <button type="button" className="lp-btn lp-btn--solid" disabled={!valid} onClick={() => {
+        setItems(current => [...current, { name: food.nameFa, grams: weight, calories }])
+        if (!hasTrackedCompletion.current) {
+          trackUiEvent('calculator_complete', 'online_calorie_counter', { calculator: 'food_portion' })
+          hasTrackedCompletion.current = true
+        }
+      }}>افزودن به جمع وعده‌ها</button>
       {items.length > 0 && <>
         <ul className="lp-policy-list">{items.map((item, index) => <li key={index}>{item.name}، {format(item.grams)} گرم: {format(item.calories)} کیلوکالری <button type="button" onClick={() => setItems(current => current.filter((_, i) => i !== index))} aria-label={`حذف ${item.name}، ردیف ${index + 1}`}>حذف</button></li>)}</ul>
         <p role="status"><strong>جمع: {format(items.reduce((sum, item) => sum + item.calories, 0))} کیلوکالری تخمینی</strong></p>

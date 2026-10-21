@@ -47,6 +47,8 @@ Calkilo is available for iOS and Android. It supports English, Persian, Italian,
 
 ## Important limitations
 
+- The Persian web calculator converts food weight to estimated calories in the browser; it does not analyze photos or retain a daily diary.
+- Photo analysis and daily logging require the app. Free download does not imply unlimited free analysis; check current credits or subscription terms in the installed app.
 - Food-photo analysis produces estimates, not laboratory measurements.
 - Portion size, oils, sauces, hidden ingredients, recipes, and image quality can change an estimate.
 - Users should review and correct results before saving them.

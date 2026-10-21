@@ -1,3 +1,4 @@
+import { SUPPORTED_LANGUAGES, LANGUAGE_LABELS, toLocalizedPath } from '../lib/site-language'
 import Link from 'next/link'
 import { type ReactNode } from 'react'
 import BrandLogo from './BrandLogo'
@@ -74,6 +75,10 @@ export default function SiteFooter({
           </section>
         ))}
       </div>
+      <nav className="lp-container lp-footer-languages" aria-label="Language / زبان">
+        {SUPPORTED_LANGUAGES.map(language => <Link key={language} href={toLocalizedPath('/', language)} hrefLang={language} lang={language} prefetch={false}>{LANGUAGE_LABELS[language]}</Link>)}
+        <Link href="/bmi-calculator/" lang="en" prefetch={false}>BMI · English</Link>
+      </nav>
       <p className="lp-copyright">{copyright}</p>
     </footer>
   )

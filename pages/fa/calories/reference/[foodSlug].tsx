@@ -1,3 +1,4 @@
+import foodEditorial from '../../../../data/food-editorial-fa.json'
 import type { GetStaticPaths, GetStaticProps } from 'next'
 import Link from 'next/link'
 import StaticPageLayout from '../../../../components/StaticPageLayout'
@@ -10,14 +11,15 @@ import { foodDisplayName, foodBreadcrumbSchema, foodDatasetSchema, formatFoodNum
 import { SITE_URL } from '../../../../lib/seo'
 
 type Category = { slug: string; name: string; description: string }
-interface Props { food: ReferenceFood; category: Category; related: ReferenceFood[] }
+type Editorial = { aliases: string[]; preparation: string; serving: string }
+interface Props { food: ReferenceFood; category: Category; related: ReferenceFood[]; editorial: Editorial | null }
 export const getStaticPaths: GetStaticPaths = async () => ({ paths: referenceFoods.filter(food=>referenceFoodPath(food).includes('/reference/')).map(food => ({ params:{ foodSlug:referenceFoodSlug(food) } })), fallback:false })
 export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
   const food = getReferenceFood(String(params?.foodSlug || ''))
   if (!food) return { notFound:true }
-  return { props:{ food, category:referenceCategories.find(c => c.name === food.category)!, related:relatedReferenceFoods(food) } }
+  return { props:{ food, editorial: (foodEditorial as Record<string, Editorial>)[food.id] || null, category:referenceCategories.find(c => c.name === food.category)!, related:relatedReferenceFoods(food) } }
 }
-export default function ReferenceFoodPage({ food, category, related }: Props) {
+export default function ReferenceFoodPage({ food, category, related, editorial }: Props) {
   const name = foodDisplayName(food)
   const path = referenceFoodPath(food)
   const source = `https://fdc.nal.usda.gov/food-details/${food.id}/nutrients`
@@ -37,6 +39,7 @@ export default function ReferenceFoodPage({ food, category, related }: Props) {
       <p>گروه: <Link href={foodCategoryPath(category.slug)}>{category.name}</Link> · شناسه منبع: <bdi>{food.id}</bdi></p>
       <p>هر ۱۰۰ گرم از این نمونه <strong>{format(food.calories)} کیلوکالری</strong> دارد. نام اصلی بالا نوع غذا و آماده‌سازی ثبت‌شده را مشخص می‌کند؛ نمونه‌های هم‌نام ممکن است ترکیب متفاوتی داشته باشند.</p>
       <p>{category.description}</p>
+      {editorial && <><p>نام‌های رایج برای جست‌وجو: {editorial.aliases.join("، ")}</p><p>{editorial.preparation}</p><p>{editorial.serving}</p></>}
       <p>منبع: <a href={source} target="_blank" rel="noreferrer">USDA FoodData Central — SR Legacy، نمونه {format(food.id)}</a>. مجموعه نهایی آوریل ۲۰۱۸؛ گردآوری و ابزار محاسبه: کالکیلو.</p>
       <Link href="/fa/calories/sources/">روش محاسبه، منابع و محدودیت داده‌ها ←</Link>
     </section>

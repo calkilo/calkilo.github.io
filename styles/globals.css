@@ -4862,3 +4862,12 @@ html[lang="fa"] body, html[lang="fa"] button, html[lang="fa"] input, html[lang="
 #online-calorie-counter output { font-weight: 700; }
 .lp-hero-glow, .lp-hero-orbit { animation: none; }
 #reference-top { scroll-margin-top: 110px; }
+
+/* Keep language destinations usable and discoverable without JavaScript. */
+.lp-footer-languages {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px 20px;
+  padding-top: 24px;
+}
+.lp-footer-languages a { text-decoration: underline; text-underline-offset: 4px; }

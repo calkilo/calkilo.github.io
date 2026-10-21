@@ -1,0 +1,35 @@
+{
+  "pages": 56,
+  "errors": [],
+  "issues": [],
+  "checks": [
+    {
+      "name": "food completion once without personal data",
+      "events": [
+        [
+          "event",
+          "calculator_complete",
+          {
+            "language": "fa",
+            "landing_page": "/fa/",
+            "page_type": "home",
+            "cta_location": "online_calorie_counter",
+            "calculator": "food_portion"
+          }
+        ]
+      ],
+      "pass": true
+    },
+    {
+      "name": "invalid weight disabled",
+      "pass": true
+    },
+    {
+      "name": "client navigation lang and canonical",
+      "state": {
+        "lang": "fa",
+        "canonical": "https://calkilo.com/fa/photo-calorie-calculator/"
+      }
+    }
+  ]
+}

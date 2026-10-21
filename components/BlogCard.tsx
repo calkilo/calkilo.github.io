@@ -1,4 +1,4 @@
-import { localizeBlogTag } from '../lib/blog-copy'
+import { localizeBlogTag, localizeBlogTopic } from '../lib/blog-copy'
 import Link from 'next/link'
 import { formatBlogDate, getBlogPostPath, type BlogPost } from '../lib/blog'
 import { getBlogCopy } from '../lib/blog-copy'
@@ -33,7 +33,7 @@ export default function BlogCard({ language, post, priority = false, variant = '
               {publishedDate}
             </time>
           ) : null}
-          {post.topic ? <span>{post.topic}</span> : null}
+          {post.topic ? <span>{localizeBlogTopic(post.topic, language)}</span> : null}
         </div>
 
         <h3>

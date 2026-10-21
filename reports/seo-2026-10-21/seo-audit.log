@@ -1,0 +1,6 @@
+
+> calkilo-landing@1.0.0 seo:audit
+> node scripts/audit-export.mjs && node scripts/audit-seo-consolidation.mjs
+
+SEO export audit passed for 8108 canonical URLs.
+SEO consolidation audit passed: 6 merged pages and 102 canonical static pages.

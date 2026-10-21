@@ -1,0 +1,5 @@
+
+> calkilo-landing@1.0.0 seo:route-map
+> node scripts/generate-seo-route-map.mjs
+
+Generated docs/seo-route-map.csv for 8108 canonical URLs at https://calkilo.com.

@@ -1,0 +1,1341 @@
+{
+  "base": "http://127.0.0.1:8081",
+  "conditions": "local gzip preview; default simulated mobile throttling; fresh Chrome per run; analytics blocked; sequential runs; not field data",
+  "checkedAt": "2026-10-21T11:46:54.925Z",
+  "pages": [
+    {
+      "route": "/",
+      "runs": [
+        {
+          "run": 1,
+          "performance": 0.94,
+          "seo": 1,
+          "lcp": 2651.5979000000007,
+          "cls": 0,
+          "tbt": 161.5,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 44.37900000190735
+                  },
+                  {
+                    "subpart": "resourceLoadDelay",
+                    "label": "Resource load delay",
+                    "duration": 16.39199999809265
+                  },
+                  {
+                    "subpart": "resourceLoadDuration",
+                    "label": "Resource load duration",
+                    "duration": 13.163
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 231.663
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,1,DIV,3,IMG",
+                "selector": "section.lp-hero > div.lp-container > div.lp-hero-media > img.lp-hero-slide",
+                "boundingRect": {
+                  "top": 591,
+                  "bottom": 911,
+                  "left": 14,
+                  "right": 398,
+                  "width": 384,
+                  "height": 320
+                },
+                "snippet": "<img sizes=\"(max-width: 760px) calc(100vw - 28px), (max-width: 1160px) calc(100vw - 48…\" width=\"1400\" height=\"1090\" loading=\"eager\" decoding=\"sync\" class=\"lp-hero-slide is-active\" srcset=\"/assets/versioned/8d66624598368b41ed1b.avif 520w, /assets/versioned/370f7c…\" fetchpriority=\"high\" src=\"http://127.0.0.1:8081/assets/versioned/370f7c359d39bf0749a4.avif\" alt=\"Calkilo AI calorie tracking dashboard\">",
+                "nodeLabel": "Calkilo AI calorie tracking dashboard"
+              }
+            ]
+          },
+          "warnings": []
+        },
+        {
+          "run": 2,
+          "performance": 0.97,
+          "seo": 1,
+          "lcp": 2643.3867249999994,
+          "cls": 0,
+          "tbt": 62,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 5.115
+                  },
+                  {
+                    "subpart": "resourceLoadDelay",
+                    "label": "Resource load delay",
+                    "duration": 12.218
+                  },
+                  {
+                    "subpart": "resourceLoadDuration",
+                    "label": "Resource load duration",
+                    "duration": 8.658
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 175.632
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,1,DIV,3,IMG",
+                "selector": "section.lp-hero > div.lp-container > div.lp-hero-media > img.lp-hero-slide",
+                "boundingRect": {
+                  "top": 591,
+                  "bottom": 911,
+                  "left": 14,
+                  "right": 398,
+                  "width": 384,
+                  "height": 320
+                },
+                "snippet": "<img sizes=\"(max-width: 760px) calc(100vw - 28px), (max-width: 1160px) calc(100vw - 48…\" width=\"1400\" height=\"1090\" loading=\"eager\" decoding=\"sync\" class=\"lp-hero-slide is-active\" srcset=\"/assets/versioned/8d66624598368b41ed1b.avif 520w, /assets/versioned/370f7c…\" fetchpriority=\"high\" src=\"http://127.0.0.1:8081/assets/versioned/370f7c359d39bf0749a4.avif\" alt=\"Calkilo AI calorie tracking dashboard\">",
+                "nodeLabel": "Calkilo AI calorie tracking dashboard"
+              }
+            ]
+          },
+          "warnings": []
+        },
+        {
+          "run": 3,
+          "performance": 0.97,
+          "seo": 1,
+          "lcp": 2664.10795,
+          "cls": 0,
+          "tbt": 62,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 14.622
+                  },
+                  {
+                    "subpart": "resourceLoadDelay",
+                    "label": "Resource load delay",
+                    "duration": 17.794
+                  },
+                  {
+                    "subpart": "resourceLoadDuration",
+                    "label": "Resource load duration",
+                    "duration": 32.858
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 184.798
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,1,DIV,3,IMG",
+                "selector": "section.lp-hero > div.lp-container > div.lp-hero-media > img.lp-hero-slide",
+                "boundingRect": {
+                  "top": 591,
+                  "bottom": 911,
+                  "left": 14,
+                  "right": 398,
+                  "width": 384,
+                  "height": 320
+                },
+                "snippet": "<img sizes=\"(max-width: 760px) calc(100vw - 28px), (max-width: 1160px) calc(100vw - 48…\" width=\"1400\" height=\"1090\" loading=\"eager\" decoding=\"sync\" class=\"lp-hero-slide is-active\" srcset=\"/assets/versioned/8d66624598368b41ed1b.avif 520w, /assets/versioned/370f7c…\" fetchpriority=\"high\" src=\"http://127.0.0.1:8081/assets/versioned/370f7c359d39bf0749a4.avif\" alt=\"Calkilo AI calorie tracking dashboard\">",
+                "nodeLabel": "Calkilo AI calorie tracking dashboard"
+              }
+            ]
+          },
+          "warnings": []
+        }
+      ],
+      "median": {
+        "performance": 0.97,
+        "lcp": 2651.5979000000007,
+        "cls": 0,
+        "tbt": 62
+      }
+    },
+    {
+      "route": "/fa/",
+      "runs": [
+        {
+          "run": 1,
+          "performance": 0.93,
+          "seo": 1,
+          "lcp": 3092.8605,
+          "cls": 0,
+          "tbt": 77.5,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 21.492
+                  },
+                  {
+                    "subpart": "resourceLoadDelay",
+                    "label": "Resource load delay",
+                    "duration": 20.339
+                  },
+                  {
+                    "subpart": "resourceLoadDuration",
+                    "label": "Resource load duration",
+                    "duration": 6.297
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 193.408
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,1,DIV,3,IMG",
+                "selector": "section.lp-hero > div.lp-container > div.lp-hero-media > img.lp-hero-slide",
+                "boundingRect": {
+                  "top": 712,
+                  "bottom": 1032,
+                  "left": 14,
+                  "right": 398,
+                  "width": 384,
+                  "height": 320
+                },
+                "snippet": "<img sizes=\"(max-width: 760px) calc(100vw - 28px), (max-width: 1160px) calc(100vw - 48…\" width=\"1400\" height=\"1090\" loading=\"eager\" decoding=\"sync\" class=\"lp-hero-slide is-active\" srcset=\"/assets/versioned/8d66624598368b41ed1b.avif 520w, /assets/versioned/370f7c…\" fetchpriority=\"high\" src=\"http://127.0.0.1:8081/assets/versioned/370f7c359d39bf0749a4.avif\" alt=\"Calkilo AI calorie tracking dashboard\">",
+                "nodeLabel": "Calkilo AI calorie tracking dashboard"
+              }
+            ]
+          },
+          "warnings": []
+        },
+        {
+          "run": 2,
+          "performance": 0.93,
+          "seo": 1,
+          "lcp": 3175.7466,
+          "cls": 0,
+          "tbt": 50,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 8.118
+                  },
+                  {
+                    "subpart": "resourceLoadDelay",
+                    "label": "Resource load delay",
+                    "duration": 10.91
+                  },
+                  {
+                    "subpart": "resourceLoadDuration",
+                    "label": "Resource load duration",
+                    "duration": 5.725
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 138.703
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,1,DIV,3,IMG",
+                "selector": "section.lp-hero > div.lp-container > div.lp-hero-media > img.lp-hero-slide",
+                "boundingRect": {
+                  "top": 712,
+                  "bottom": 1032,
+                  "left": 14,
+                  "right": 398,
+                  "width": 384,
+                  "height": 320
+                },
+                "snippet": "<img sizes=\"(max-width: 760px) calc(100vw - 28px), (max-width: 1160px) calc(100vw - 48…\" width=\"1400\" height=\"1090\" loading=\"eager\" decoding=\"sync\" class=\"lp-hero-slide is-active\" srcset=\"/assets/versioned/8d66624598368b41ed1b.avif 520w, /assets/versioned/370f7c…\" fetchpriority=\"high\" src=\"http://127.0.0.1:8081/assets/versioned/370f7c359d39bf0749a4.avif\" alt=\"Calkilo AI calorie tracking dashboard\">",
+                "nodeLabel": "Calkilo AI calorie tracking dashboard"
+              }
+            ]
+          },
+          "warnings": []
+        },
+        {
+          "run": 3,
+          "performance": 0.93,
+          "seo": 1,
+          "lcp": 3168.72075,
+          "cls": 0,
+          "tbt": 47.5,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 6.7140000019073485
+                  },
+                  {
+                    "subpart": "resourceLoadDelay",
+                    "label": "Resource load delay",
+                    "duration": 12.388999998092652
+                  },
+                  {
+                    "subpart": "resourceLoadDuration",
+                    "label": "Resource load duration",
+                    "duration": 4.424
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 162.905
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-IMG",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,1,DIV,3,IMG",
+                "selector": "section.lp-hero > div.lp-container > div.lp-hero-media > img.lp-hero-slide",
+                "boundingRect": {
+                  "top": 712,
+                  "bottom": 1032,
+                  "left": 14,
+                  "right": 398,
+                  "width": 384,
+                  "height": 320
+                },
+                "snippet": "<img sizes=\"(max-width: 760px) calc(100vw - 28px), (max-width: 1160px) calc(100vw - 48…\" width=\"1400\" height=\"1090\" loading=\"eager\" decoding=\"sync\" class=\"lp-hero-slide is-active\" srcset=\"/assets/versioned/8d66624598368b41ed1b.avif 520w, /assets/versioned/370f7c…\" fetchpriority=\"high\" src=\"http://127.0.0.1:8081/assets/versioned/370f7c359d39bf0749a4.avif\" alt=\"Calkilo AI calorie tracking dashboard\">",
+                "nodeLabel": "Calkilo AI calorie tracking dashboard"
+              }
+            ]
+          },
+          "warnings": []
+        }
+      ],
+      "median": {
+        "performance": 0.93,
+        "lcp": 3168.72075,
+        "cls": 0,
+        "tbt": 50
+      }
+    },
+    {
+      "route": "/fa/photo-calorie-calculator/",
+      "runs": [
+        {
+          "run": 1,
+          "performance": 0.95,
+          "seo": 1,
+          "lcp": 2884.20935,
+          "cls": 0,
+          "tbt": 4,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 12.395
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 177.965
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-P",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,2,P",
+                "selector": "section.lp-section > div.lp-container > div.lp-static-hero-inner > p",
+                "boundingRect": {
+                  "top": 286,
+                  "bottom": 383,
+                  "left": 43,
+                  "right": 369,
+                  "width": 326,
+                  "height": 97
+                },
+                "snippet": "<p>",
+                "nodeLabel": "در اپ کالکیلو از غذا عکس بگیر؛ تخمین کالری و درشت‌مغذی‌ها را ببین، اندازه وعده و …"
+              }
+            ]
+          },
+          "warnings": []
+        },
+        {
+          "run": 2,
+          "performance": 0.95,
+          "seo": 1,
+          "lcp": 2891.9094000000005,
+          "cls": 0,
+          "tbt": 6,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 11.65
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 198.816
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-P",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,2,P",
+                "selector": "section.lp-section > div.lp-container > div.lp-static-hero-inner > p",
+                "boundingRect": {
+                  "top": 286,
+                  "bottom": 383,
+                  "left": 43,
+                  "right": 369,
+                  "width": 326,
+                  "height": 97
+                },
+                "snippet": "<p>",
+                "nodeLabel": "در اپ کالکیلو از غذا عکس بگیر؛ تخمین کالری و درشت‌مغذی‌ها را ببین، اندازه وعده و …"
+              }
+            ]
+          },
+          "warnings": []
+        },
+        {
+          "run": 3,
+          "performance": 0.95,
+          "seo": 1,
+          "lcp": 2888.5695000000005,
+          "cls": 0,
+          "tbt": 3,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 9.237
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 154.464
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-P",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,2,P",
+                "selector": "section.lp-section > div.lp-container > div.lp-static-hero-inner > p",
+                "boundingRect": {
+                  "top": 286,
+                  "bottom": 383,
+                  "left": 43,
+                  "right": 369,
+                  "width": 326,
+                  "height": 97
+                },
+                "snippet": "<p>",
+                "nodeLabel": "در اپ کالکیلو از غذا عکس بگیر؛ تخمین کالری و درشت‌مغذی‌ها را ببین، اندازه وعده و …"
+              }
+            ]
+          },
+          "warnings": []
+        }
+      ],
+      "median": {
+        "performance": 0.95,
+        "lcp": 2888.5695000000005,
+        "cls": 0,
+        "tbt": 4
+      }
+    },
+    {
+      "route": "/fa/calories/reference/apples-raw-with-skin-includes-foods-for-usda-s-food-distribution-program-171688/",
+      "runs": [
+        {
+          "run": 1,
+          "performance": 0.96,
+          "seo": 1,
+          "lcp": 2718.5573999999997,
+          "cls": 0,
+          "tbt": 32,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 3.867
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 105.329
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-P",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,2,P",
+                "selector": "section.lp-section > div.lp-container > div.lp-static-hero-inner > p",
+                "boundingRect": {
+                  "top": 286,
+                  "bottom": 383,
+                  "left": 43,
+                  "right": 369,
+                  "width": 326,
+                  "height": 97
+                },
+                "snippet": "<p>",
+                "nodeLabel": "سیب خام با پوست: ۵۲ کیلوکالری در ۱۰۰ گرم و ۰٫۲۶ گرم پروتئین. جدول مواد مغذی، مح…"
+              }
+            ]
+          },
+          "warnings": []
+        },
+        {
+          "run": 2,
+          "performance": 0.96,
+          "seo": 1,
+          "lcp": 2713.9930000000004,
+          "cls": 0,
+          "tbt": 35.99999999999909,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 3.399
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 102.358
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-P",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,2,P",
+                "selector": "section.lp-section > div.lp-container > div.lp-static-hero-inner > p",
+                "boundingRect": {
+                  "top": 286,
+                  "bottom": 383,
+                  "left": 43,
+                  "right": 369,
+                  "width": 326,
+                  "height": 97
+                },
+                "snippet": "<p>",
+                "nodeLabel": "سیب خام با پوست: ۵۲ کیلوکالری در ۱۰۰ گرم و ۰٫۲۶ گرم پروتئین. جدول مواد مغذی، مح…"
+              }
+            ]
+          },
+          "warnings": []
+        },
+        {
+          "run": 3,
+          "performance": 0.96,
+          "seo": 1,
+          "lcp": 2714.7398000000003,
+          "cls": 0,
+          "tbt": 21.5,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 3.251000001907349
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 111.59299999809265
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-P",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,2,P",
+                "selector": "section.lp-section > div.lp-container > div.lp-static-hero-inner > p",
+                "boundingRect": {
+                  "top": 286,
+                  "bottom": 383,
+                  "left": 43,
+                  "right": 369,
+                  "width": 326,
+                  "height": 97
+                },
+                "snippet": "<p>",
+                "nodeLabel": "سیب خام با پوست: ۵۲ کیلوکالری در ۱۰۰ گرم و ۰٫۲۶ گرم پروتئین. جدول مواد مغذی، مح…"
+              }
+            ]
+          },
+          "warnings": []
+        }
+      ],
+      "median": {
+        "performance": 0.96,
+        "lcp": 2714.7398000000003,
+        "cls": 0,
+        "tbt": 32
+      }
+    },
+    {
+      "route": "/fa/blog/healthy-snacks-for-busy-days-quick-portable-and-satisfying/",
+      "runs": [
+        {
+          "run": 1,
+          "performance": 0.96,
+          "seo": 1,
+          "lcp": 2722.5492499999996,
+          "cls": 0,
+          "tbt": 29,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 14.261
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 160.593
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-P",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,2,P",
+                "selector": "section.lp-section > div.lp-container > div.lp-static-hero-inner > p",
+                "boundingRect": {
+                  "top": 330,
+                  "bottom": 524,
+                  "left": 43,
+                  "right": 369,
+                  "width": 326,
+                  "height": 194
+                },
+                "snippet": "<p>",
+                "nodeLabel": "میان‌وعده برای همه ضروری نیست. اگر بین وعده‌ها گرسنه می‌شوید، آماده‌کردن یک خوراک س…"
+              }
+            ]
+          },
+          "warnings": []
+        },
+        {
+          "run": 2,
+          "performance": 0.96,
+          "seo": 1,
+          "lcp": 2721.1907500000007,
+          "cls": 0,
+          "tbt": 13,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 3.2359999980926513
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 109.34200000190735
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-P",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,2,P",
+                "selector": "section.lp-section > div.lp-container > div.lp-static-hero-inner > p",
+                "boundingRect": {
+                  "top": 330,
+                  "bottom": 524,
+                  "left": 43,
+                  "right": 369,
+                  "width": 326,
+                  "height": 194
+                },
+                "snippet": "<p>",
+                "nodeLabel": "میان‌وعده برای همه ضروری نیست. اگر بین وعده‌ها گرسنه می‌شوید، آماده‌کردن یک خوراک س…"
+              }
+            ]
+          },
+          "warnings": []
+        },
+        {
+          "run": 3,
+          "performance": 0.96,
+          "seo": 1,
+          "lcp": 2717.72725,
+          "cls": 0,
+          "tbt": 8,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 3.761
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 106.665
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-P",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,2,P",
+                "selector": "section.lp-section > div.lp-container > div.lp-static-hero-inner > p",
+                "boundingRect": {
+                  "top": 330,
+                  "bottom": 524,
+                  "left": 43,
+                  "right": 369,
+                  "width": 326,
+                  "height": 194
+                },
+                "snippet": "<p>",
+                "nodeLabel": "میان‌وعده برای همه ضروری نیست. اگر بین وعده‌ها گرسنه می‌شوید، آماده‌کردن یک خوراک س…"
+              }
+            ]
+          },
+          "warnings": []
+        }
+      ],
+      "median": {
+        "performance": 0.96,
+        "lcp": 2721.1907500000007,
+        "cls": 0,
+        "tbt": 13
+      }
+    },
+    {
+      "route": "/calorie-calculator/",
+      "runs": [
+        {
+          "run": 1,
+          "performance": 0.99,
+          "seo": 1,
+          "lcp": 2110.0314,
+          "cls": 0,
+          "tbt": 0,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 3.183
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 120.036
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-H1",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,1,H1",
+                "selector": "section.lp-section > div.lp-container > div.lp-calculator-hero-copy > h1",
+                "boundingRect": {
+                  "top": 144,
+                  "bottom": 370,
+                  "left": 14,
+                  "right": 398,
+                  "width": 384,
+                  "height": 226
+                },
+                "snippet": "<h1>",
+                "nodeLabel": "Daily Calorie Calculator for Your Weight Goal"
+              }
+            ]
+          },
+          "warnings": []
+        },
+        {
+          "run": 2,
+          "performance": 0.99,
+          "seo": 1,
+          "lcp": 2025.087,
+          "cls": 0,
+          "tbt": 22,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 8.51699999809265
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 185.06600000190735
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-H1",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,1,H1",
+                "selector": "section.lp-section > div.lp-container > div.lp-calculator-hero-copy > h1",
+                "boundingRect": {
+                  "top": 144,
+                  "bottom": 370,
+                  "left": 14,
+                  "right": 398,
+                  "width": 384,
+                  "height": 226
+                },
+                "snippet": "<h1>",
+                "nodeLabel": "Daily Calorie Calculator for Your Weight Goal"
+              }
+            ]
+          },
+          "warnings": []
+        },
+        {
+          "run": 3,
+          "performance": 0.99,
+          "seo": 1,
+          "lcp": 1960.9396,
+          "cls": 0,
+          "tbt": 1,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 3.887
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 125.4
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-H1",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,1,H1",
+                "selector": "section.lp-section > div.lp-container > div.lp-calculator-hero-copy > h1",
+                "boundingRect": {
+                  "top": 144,
+                  "bottom": 370,
+                  "left": 14,
+                  "right": 398,
+                  "width": 384,
+                  "height": 226
+                },
+                "snippet": "<h1>",
+                "nodeLabel": "Daily Calorie Calculator for Your Weight Goal"
+              }
+            ]
+          },
+          "warnings": []
+        }
+      ],
+      "median": {
+        "performance": 0.99,
+        "lcp": 2025.087,
+        "cls": 0,
+        "tbt": 1
+      }
+    },
+    {
+      "route": "/bmi-calculator/",
+      "runs": [
+        {
+          "run": 1,
+          "performance": 0.99,
+          "seo": 1,
+          "lcp": 1960.2655,
+          "cls": 0,
+          "tbt": 12,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 4.416
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 144.683
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-H1",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,1,H1",
+                "selector": "section.lp-section > div.lp-container > div.lp-calculator-hero-copy > h1",
+                "boundingRect": {
+                  "top": 144,
+                  "bottom": 370,
+                  "left": 14,
+                  "right": 398,
+                  "width": 384,
+                  "height": 226
+                },
+                "snippet": "<h1>",
+                "nodeLabel": "Know your BMI. Understand the number."
+              }
+            ]
+          },
+          "warnings": []
+        },
+        {
+          "run": 2,
+          "performance": 0.99,
+          "seo": 1,
+          "lcp": 2009.687,
+          "cls": 0,
+          "tbt": 32.5,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 2.995
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 197.365
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-H1",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,1,H1",
+                "selector": "section.lp-section > div.lp-container > div.lp-calculator-hero-copy > h1",
+                "boundingRect": {
+                  "top": 144,
+                  "bottom": 370,
+                  "left": 14,
+                  "right": 398,
+                  "width": 384,
+                  "height": 226
+                },
+                "snippet": "<h1>",
+                "nodeLabel": "Know your BMI. Understand the number."
+              }
+            ]
+          },
+          "warnings": []
+        },
+        {
+          "run": 3,
+          "performance": 0.99,
+          "seo": 1,
+          "lcp": 1968.8478,
+          "cls": 0,
+          "tbt": 3,
+          "lcpDetails": {
+            "type": "list",
+            "items": [
+              {
+                "type": "table",
+                "headings": [
+                  {
+                    "key": "label",
+                    "valueType": "text",
+                    "label": "Subpart"
+                  },
+                  {
+                    "key": "duration",
+                    "valueType": "ms",
+                    "label": "Duration"
+                  }
+                ],
+                "items": [
+                  {
+                    "subpart": "timeToFirstByte",
+                    "label": "Time to first byte",
+                    "duration": 4.782
+                  },
+                  {
+                    "subpart": "elementRenderDelay",
+                    "label": "Element render delay",
+                    "duration": 105.528
+                  }
+                ]
+              },
+              {
+                "type": "node",
+                "lhId": "page-0-H1",
+                "path": "1,HTML,1,BODY,0,DIV,0,DIV,1,MAIN,0,SECTION,0,DIV,0,DIV,1,H1",
+                "selector": "section.lp-section > div.lp-container > div.lp-calculator-hero-copy > h1",
+                "boundingRect": {
+                  "top": 144,
+                  "bottom": 370,
+                  "left": 14,
+                  "right": 398,
+                  "width": 384,
+                  "height": 226
+                },
+                "snippet": "<h1>",
+                "nodeLabel": "Know your BMI. Understand the number."
+              }
+            ]
+          },
+          "warnings": []
+        }
+      ],
+      "median": {
+        "performance": 0.99,
+        "lcp": 1968.8478,
+        "cls": 0,
+        "tbt": 12
+      }
+    }
+  ]
+}

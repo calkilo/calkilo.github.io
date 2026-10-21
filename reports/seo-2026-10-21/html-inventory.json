@@ -1,0 +1,24 @@
+{
+  "scope": "all local sitemap URLs; outgoing links checked against exported files; graph limited to sitemap pages",
+  "sitemaps": {
+    "sitemap.xml": 102,
+    "blog-sitemap.xml": 42,
+    "food-sitemap.xml": 7964
+  },
+  "unique": 8108,
+  "errors": [],
+  "duplicateTitles": {},
+  "duplicateDescriptions": {},
+  "brokenLinks": [],
+  "hreflangErrors": [],
+  "unreachableFromEnglishHome": [],
+  "maxDepth": 5,
+  "depthDistribution": {
+    "0": 1,
+    "1": 28,
+    "2": 63,
+    "3": 77,
+    "4": 1348,
+    "5": 6591
+  }
+}

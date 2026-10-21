@@ -22,7 +22,8 @@ for (const path of allPaths) {
   assert.equal(decode(html.match(/<link rel="canonical" href="([^"]+)"/)?.[1] || ''),`${SITE_URL}${path}`,path)
   assert.equal((html.match(/<h1[ >]/g)||[]).length,1,path)
   assert(!/<meta name="robots" content="[^"]*noindex/.test(html),path)
-  assert(!/hrefLang="(?:en|ar|it)"/i.test(html),`No invented translations: ${path}`)
+  // Navigation to a language home is not a translation of this food page.
+  assert(!/<link\b(?=[^>]*rel="alternate")(?=[^>]*hrefLang="(?:en|nl|ru|zh|ar|it)")[^>]*>/i.test(html),`No invented translations: ${path}`)
   const title = decode(html.match(/<title[^>]*>(.*?)<\/title>/s)?.[1] || '')
   const description = decode(html.match(/<meta name="description" content="([^"]+)"/)?.[1] || '')
   assert(title && !titles.has(title),`Duplicate/missing title: ${path}`); titles.add(title)

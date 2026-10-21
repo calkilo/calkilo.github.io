@@ -12,6 +12,7 @@ type ListKind = 'ol' | 'ul'
 interface MarkdownList {
   kind: ListKind
   items: string[]
+  start?: number
 }
 
 function isSafeHref(href: string): boolean {
@@ -85,7 +86,7 @@ function renderList(list: MarkdownList, key: string): ReactNode {
   const ListTag = list.kind
 
   return (
-    <ListTag key={key}>
+    <ListTag key={key} start={list.kind === 'ol' ? list.start : undefined}>
       {list.items.map((item, index) => (
         <li key={`${key}-${index}`}>{renderInline(item)}</li>
       ))}
@@ -174,7 +175,7 @@ export default function BlogMarkdown({ content, emptyLabel, tocLabel }: BlogMark
     }
 
     const unorderedMatch = /^[-*]\s+(.+)$/u.exec(trimmed)
-    const orderedMatch = /^\d+\.\s+(.+)$/u.exec(trimmed)
+    const orderedMatch = /^[0-9۰-۹٠-٩]+[.،)．]\s+(.+)$/u.exec(trimmed)
 
     if (unorderedMatch || orderedMatch) {
       flushParagraph()
@@ -182,7 +183,8 @@ export default function BlogMarkdown({ content, emptyLabel, tocLabel }: BlogMark
 
       if (!activeList || activeList.kind !== nextKind) {
         flushList()
-        activeList = { kind: nextKind, items: [] }
+        const digits = trimmed.split(/[.،)．]/)[0].replace(/[۰-۹]/g, d => String(d.charCodeAt(0) - 1776)).replace(/[٠-٩]/g, d => String(d.charCodeAt(0) - 1632))
+        activeList = { kind: nextKind, items: [], start: orderedMatch ? Number(digits) : undefined }
       }
 
       activeList.items.push((unorderedMatch || orderedMatch)?.[1] || '')

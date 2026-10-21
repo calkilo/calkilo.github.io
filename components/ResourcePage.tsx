@@ -281,6 +281,15 @@ export default function ResourcePage({ page, pageKey, lang }: ResourcePageProps)
         <section className="lp-static-content">
           <div className="lp-container lp-static-content-wrap">
             {language === 'fa' && <PersianSample />}
+            {page.path === '/fa/photo-calorie-calculator/' && <section className="lp-static-card">
+              <h2>مثال‌های آموزشی برای بررسی تخمین</h2>
+              <p>این مثال‌ها نمایشی‌اند و نتیجه آزمایش دقت یا خروجی واقعی اپ نیستند.</p>
+              <ul>
+                <li><Link href="/fa/examples/kebab-scan/">کباب و برنج: بررسی برنج و چربی غذا</Link></li>
+                <li><Link href="/fa/examples/pizza-scan/">پیتزا: بررسی اندازه برش و پنیر</Link></li>
+                <li><Link href="/fa/examples/burger-scan/">برگر: بررسی نان، سس و مخلفات</Link></li>
+              </ul>
+            </section>}
             <section className="lp-resource-card-grid">
               {page.highlights.map((highlight) => (
                 <article key={highlight.title} className="lp-static-card">

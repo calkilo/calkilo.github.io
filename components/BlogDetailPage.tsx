@@ -1,4 +1,4 @@
-import { localizeBlogTag } from '../lib/blog-copy'
+import { localizeBlogTag, localizeBlogTopic } from '../lib/blog-copy'
 import Link from 'next/link'
 import { useEffect, useMemo, useState } from 'react'
 import {
@@ -267,7 +267,7 @@ export default function BlogDetailPage({ alternateLanguagePaths, initialPost = n
                     {copy.published}: {publishedDate}
                   </time>
                 ) : null}
-                {post.topic ? <span>{post.topic}</span> : null}
+                {post.topic ? <span>{localizeBlogTopic(post.topic, language)}</span> : null}
                 {updatedDate && updatedDate !== publishedDate ? (
                   <time dateTime={post.updated_at || undefined}>{editorialCopy.updated}: {updatedDate}</time>
                 ) : null}
