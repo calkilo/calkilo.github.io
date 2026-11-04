@@ -1,0 +1,70 @@
+{
+  "checks": [
+    {
+      "route": "/",
+      "hero": true,
+      "storeLocale": true
+    },
+    {
+      "route": "/fa/",
+      "hero": true,
+      "storeLocale": true
+    },
+    {
+      "route": "/ar/",
+      "hero": true,
+      "storeLocale": true
+    },
+    {
+      "route": "/it/",
+      "hero": true,
+      "storeLocale": true
+    },
+    {
+      "route": "/nl/",
+      "hero": true,
+      "storeLocale": true
+    },
+    {
+      "route": "/ru/",
+      "hero": true,
+      "storeLocale": true
+    },
+    {
+      "route": "/zh/",
+      "hero": true,
+      "storeLocale": true
+    }
+  ],
+  "search": {
+    "status": "۲۱۱ نتیجه · کالری در ۱۰۰ گرم · صفحه ۱ از ۹",
+    "names": [
+      "Milk and cereal bar",
+      "Milk dessert bar, frozen, made from lowfat milk",
+      "Milk dessert, frozen, milk-fat free, chocolate",
+      "Milk shakes, thick chocolate",
+      "Milk shakes, thick vanilla",
+      "Milk substitutes, fluid, with lauric acid oil",
+      "Milk, buttermilk, dried",
+      "Milk, buttermilk, fluid, cultured, lowfat",
+      "Milk, buttermilk, fluid, cultured, reduced fat",
+      "Milk, buttermilk, fluid, whole",
+      "Milk, canned, condensed, sweetened",
+      "Milk, canned, evaporated, nonfat, with added vitamin A and vitamin D",
+      "Milk, canned, evaporated, with added vitamin A",
+      "Milk, canned, evaporated, with added vitamin D and without added vitamin A",
+      "Milk, chocolate beverage, hot cocoa, homemade",
+      "Milk, chocolate, fat free, with added vitamin A and vitamin D",
+      "Milk, chocolate, fluid, commercial, reduced fat, with added calcium",
+      "Milk, chocolate, fluid, commercial, reduced fat, with added vitamin A and vitamin D",
+      "Milk, chocolate, fluid, commercial, whole, with added vitamin A and vitamin D",
+      "Milk, chocolate, lowfat, reduced sugar",
+      "Milk, chocolate, lowfat, with added vitamin A and vitamin D",
+      "Milk, dry, nonfat, calcium reduced",
+      "Milk, dry, nonfat, instant, with added vitamin A and vitamin D",
+      "Milk, dry, nonfat, instant, without added vitamin A and vitamin D"
+    ]
+  },
+  "lazyNutrients": true,
+  "errors": []
+}

@@ -6,7 +6,7 @@ import Link from 'next/link'
 import FoodPortionCalculator from './FoodPortionCalculator'
 import { type CSSProperties } from 'react'
 import { APP_STORE_URL, getAndroidStoreLinks, getStoreSameAs } from '../lib/app-links'
-import { FOOD_CALORIE_PAGES, type FoodCaloriePageData } from '../lib/food-calorie-pages'
+import { FOOD_CALORIE_PAGES, FOOD_SERVING_GUIDES, type FoodCaloriePageData } from '../lib/food-calorie-pages'
 import { SITE_URL } from '../lib/seo'
 import { CALORIE_RELATED_LINKS_FA } from '../lib/seo-landing-pages'
 import { LANGUAGE_DISPLAY_FONT_FAMILIES, LANGUAGE_FONT_FAMILIES, type SiteLanguage } from '../lib/site-language'
@@ -36,11 +36,12 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
   const title = `کالری ${food.nameFa} در ۱۰۰ گرم و هر وعده | کالکیلو`
   const description = `کالری ${food.nameFa}: ${formatMacro(calories ?? 0)} کیلوکالری در ۱۰۰ گرم ${nutrition ? 'نمونه مرجع؛ جدول پروتئین، چربی و کربوهیدرات' : 'بر اساس تخمین آشپزی؛ وابسته به دستور غذا'}. محاسبه وزن وعده، روش آماده‌سازی و منبع عدد را ببینید.`
   const heading = `کالری ${food.nameFa} چقدر است؟`
-  const portions = food.slug === 'falafel'
-    ? [{ label: 'یک عدد با وزن فرضی ۲۰ گرم', grams: 20 }, { label: 'یک عدد با وزن فرضی ۳۰ گرم', grams: 30 }, { label: '۴ عدد ۲۵ گرمی، بدون نان و سس', grams: 100 }]
-    : food.slug === 'pizza'
-      ? [{ label: 'یک برش با وزن فرضی ۸۰ گرم', grams: 80 }, { label: 'یک برش با وزن فرضی ۱۲۰ گرم', grams: 120 }, { label: 'دو برش ۱۰۰ گرمی', grams: 200 }]
-      : []
+  const servingGuide = FOOD_SERVING_GUIDES[food.slug]
+  const relatedFoods = FOOD_CALORIE_PAGES.filter(item => item.slug !== food.slug)
+    .sort((a, b) => {
+      const rank = (slug: string) => servingGuide?.related.includes(slug) ? servingGuide.related.indexOf(slug) : 100
+      return rank(a.slug) - rank(b.slug) || Number(b.category === food.category) - Number(a.category === food.category)
+    }).slice(0, 6)
   const faqItems = [
     {
       question: `کالری ${food.nameFa} در هر 100 گرم چقدر است؟`,
@@ -48,7 +49,7 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
     },
     {
       question: `یک وعده ${food.nameFa} چند کالری دارد؟`,
-      answer: nutrition ? `نمونه ${formatMacro(nutrition.servingGrams)} گرمیِ منبع، ${formatMacro(nutrition.servingCalories)} کیلوکالری دارد. سس و کنارغذا جدا حساب می‌شوند.` : 'گوشت، نان یا برنج، کره و کنارغذا را با مقدار مصرفی مشخص کنید. وزن خام و پخته قابل جایگزینی نیستند.',
+      answer: nutrition ? `نمونه ${formatMacro(nutrition.servingGrams)} گرمیِ منبع، ${formatMacro(nutrition.servingCalories)} کیلوکالری دارد. سس و کنارغذا جدا حساب می‌شوند.` : `برای یک وعده فرضی ۲۰۰ گرمی از نمونه این صفحه، حدود ${formatMacro(Math.round((calories ?? 0) * 2))} کیلوکالری محاسبه می‌شود. اندازه وعده ثابت نیست؛ وزن غذای پخته و دستور آن را بررسی کنید و کنارغذا را جدا حساب کنید.`,
     },
     {
       question: `آیا Calkilo کالری ${food.nameFa} را از روی عکس تخمین می‌زند؟`,
@@ -157,7 +158,7 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
 
       <SiteHeader
         ctaHref="/fa/#download"
-        ctaLabel="رایگان امتحان کنید"
+        ctaLabel="دانلود کالکیلو"
         homeAriaLabel="Calkilo home"
         homeHref="/fa/"
         language={language}
@@ -180,12 +181,17 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
             <div className="lp-static-hero-inner">
               <nav className="food-breadcrumb" aria-label="مسیر صفحه"><Link href="/fa/">خانه</Link><span aria-hidden="true"> / </span><Link href="/fa/calories/">کالری غذاها</Link><span aria-hidden="true"> / </span><span>{food.nameFa}</span></nav>
               <h1>{heading}</h1>
-              {nutrition && portions.length > 0 && <section className="lp-food-answer" aria-label="کالری هر عدد یا برش">
-                <h2>{food.slug === 'falafel' ? 'هر عدد فلافل چند کالری دارد؟' : 'هر برش پیتزا چند کالری دارد؟'}</h2>
-                <p>در ۱۰۰ گرم نمونه مرجع، {formatMacro(nutrition.caloriesPer100g)} کیلوکالری وجود دارد. وزن‌های زیر مثال محاسباتی هستند؛ اندازه استاندارد هر قطعه یا برش نیستند.</p>
-                <ul className="lp-policy-list">{portions.map(portion => <li key={portion.grams}>{portion.label}: <strong>{formatMacro(Math.round(nutrition.caloriesPer100g * portion.grams / 100))} کیلوکالری</strong></li>)}</ul>
-                <p>فرمول: کالری در ۱۰۰ گرم × وزن مصرفی ÷ ۱۰۰. نان، نوشیدنی و سس اضافه جدا محاسبه می‌شوند. برای وزن واقعی، از جدول محاسبه وعده در ادامه استفاده کنید.</p>
-                <p><a href={nutrition.sourceUrl}>{nutrition.sourceLabel}</a> · مثال‌های وزن محاسبه‌شده در ۳ مهر ۱۴۰۵ (۲۵ سپتامبر ۲۰۲۶).</p>
+              {servingGuide && calories !== undefined && <section className="lp-food-answer" aria-labelledby="food-serving-title">
+                <h2 id="food-serving-title">{servingGuide.heading}</h2>
+                <p>هر ۱۰۰ گرم {food.nameFa} در {nutrition ? 'نمونه مرجع' : 'تخمین آشپزی این صفحه'} حدود <strong>{formatMacro(calories)} کیلوکالری</strong> دارد. وزن‌های زیر مثال محاسباتی هستند؛ اندازه استاندارد وعده، قطعه یا برش نیستند.</p>
+                <div className="reference-details"><table>
+                  <caption>کالری بر اساس وزن غذای آماده؛ بدون کنارغذاهای اضافه</caption>
+                  <thead><tr><th scope="col">نمونه وعده</th><th scope="col">وزن (گرم)</th><th scope="col">کیلوکالری تخمینی</th></tr></thead>
+                  <tbody>{servingGuide.portions.map(portion => <tr key={portion.grams}><th scope="row">{portion.label}</th><td>{formatMacro(portion.grams)}</td><td>{formatMacro(Math.round(calories * portion.grams / 100))}</td></tr>)}</tbody>
+                </table></div>
+                <p>{servingGuide.note}</p>
+                <p>فرمول: کالری در ۱۰۰ گرم × وزن مصرفی ÷ ۱۰۰. اعداد از مقدار منبع همین صفحه محاسبه شده‌اند و اندازه‌گیری وعده شما نیستند.</p>
+                <p><a href="#food-calculator">محاسبه با وزن دلخواه ↓</a> · <Link href="/fa/#online-calorie-counter">محاسبه رایگان کالری کل وعده و کنارغذاها ←</Link></p>
               </section>}
               {nutrition ? <section className="lp-food-answer" aria-label="ارزش غذایی و منبع">
                 <p className="lp-food-source">{nutrition.preparation}</p>
@@ -204,7 +210,8 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
                 <p className="lp-food-source">منبع: <a href={estimate.sourceUrl} target="_blank" rel="noreferrer">{estimate.sourceLabel}</a>. این مقدار تخمینی از یک منبع آشپزی است، نه اندازه‌گیری آزمایشگاهی. مقدار روغن، آب و نسبت مواد در غذای شما می‌تواند متفاوت باشد.</p>
               </section> : null}
               <p><Link href="/fa/calories/sources/">منابع بانک غذا و روش محاسبه ارزش غذایی</Link></p>
-              {reference ? <section className="food-nutrition-page"><h2>جدول کامل ارزش غذایی در ۱۰۰ گرم و وزن دلخواه</h2><p dir="ltr" lang="en">{reference.name}</p><ReferenceFoodNutrition food={reference} /><noscript><p>جدول مقدارهای ۱۰۰ گرم را نشان می‌دهد. برای وزن دلخواه، مقدار را در وزن ضرب و بر ۱۰۰ تقسیم کنید.</p></noscript></section> : calories !== undefined && <FoodPortionCalculator caloriesPer100g={calories} />}
+              <div id="food-calculator">{reference ? <section className="food-nutrition-page"><h2>جدول کامل ارزش غذایی در ۱۰۰ گرم و وزن دلخواه</h2><p dir="ltr" lang="en">{reference.name}</p><ReferenceFoodNutrition food={reference} /><noscript><p>جدول مقدارهای ۱۰۰ گرم را نشان می‌دهد. برای وزن دلخواه، مقدار را در وزن ضرب و بر ۱۰۰ تقسیم کنید.</p></noscript></section> : calories !== undefined && <FoodPortionCalculator caloriesPer100g={calories} />}</div>
+              <p><Link href="/fa/#online-calorie-counter">کالری غذا و کنارغذاها را رایگان و بدون نصب جمع بزنید ←</Link></p>
 
               <p>برای بررسی غذای خود، عکس را داخل اپ تحلیل کنید. دانلود رایگان؛ دارای خرید درون‌برنامه‌ای.</p>
               <div className="lp-resource-actions">
@@ -278,7 +285,7 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
               </div>
             </section>
 
-            <section className="lp-static-card"><h2>کالری غذاهای مرتبط</h2><div className="food-directory-grid">{FOOD_CALORIE_PAGES.filter(item => item.slug !== food.slug).sort((a,b) => Number(b.category === food.category)-Number(a.category === food.category)).slice(0,6).map(item => <Link className="food-directory-card" key={item.slug} href={`/fa/calories/${item.slug}/`}><h3>کالری {item.nameFa}</h3><p>{formatMacro(item.nutrition?.caloriesPer100g ?? item.estimate?.caloriesPer100g ?? 0)} کیلوکالری در ۱۰۰ گرم</p></Link>)}</div><p><Link href="/fa/calories/">همه گروه‌ها و جست‌وجوی غذا ←</Link></p></section>
+            <section className="lp-static-card"><h2>کالری غذاهای مرتبط</h2><div className="food-directory-grid">{relatedFoods.map(item => <Link className="food-directory-card" key={item.slug} href={`/fa/calories/${item.slug}/`}><h3>کالری {item.nameFa}</h3><p>{formatMacro(item.nutrition?.caloriesPer100g ?? item.estimate?.caloriesPer100g ?? 0)} کیلوکالری در ۱۰۰ گرم</p></Link>)}</div><p><Link href="/fa/calories/">همه گروه‌ها و جست‌وجوی غذا ←</Link></p></section>
             <section className="lp-static-card">
               <h2>صفحه‌های مرتبط کالری با عکس</h2>
               <div className="lp-resource-related-grid">

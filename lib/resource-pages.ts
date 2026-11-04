@@ -863,6 +863,14 @@ export const LOCALIZED_RESOURCE_PAGES: Partial<
       ],
       faqs: [
         {
+          question: 'Il calcolo delle calorie da foto è gratis?',
+          answer: 'Il download di Calkilo è gratuito e sono previsti acquisti in-app. Controlla nell’app le scansioni disponibili e le condizioni di crediti o abbonamenti: il download gratuito non garantisce analisi gratuite illimitate.',
+        },
+        {
+          question: 'Posso caricare una foto direttamente su questa pagina?',
+          answer: 'No. Questa è una guida: la foto si analizza nell’app Calkilo con una connessione internet. Qui non è disponibile un analizzatore di foto nel browser.',
+        },
+        {
           question: 'Calkilo calcola le calorie da una foto?',
           answer:
             'Sì. Calkilo usa la foto del pasto per stimare calorie e informazioni nutrizionali, poi permette di rivedere il risultato.',
@@ -886,28 +894,35 @@ export const LOCALIZED_RESOURCE_PAGES: Partial<
     'ai-calorie-tracker': {
       language: 'it',
       path: '/it/ai-calorie-tracker/',
-      title: 'Diario alimentare: calorie e macro giornaliere | Calkilo',
+      title: 'App contacalorie AI: diario alimentare e macro | Calkilo',
       description:
         'Organizza colazione, pranzo, cena e spuntini nel diario Calkilo. Controlla calorie, proteine, carboidrati e grassi. Download gratuito; acquisti in-app.',
       heading: 'Il diario alimentare per seguire calorie e macro ogni giorno',
       intro:
-        'Calkilo combina foto del cibo, stime AI, diario alimentare, macro e pianificazione dei pasti. È pensato per chi vuole tracciare meglio senza passare troppo tempo su inserimenti manuali.',
-      keywords: ['app contacalorie ai', 'calcolo calorie ai', 'ai calorie tracker', 'app nutrizione ai'],
+        'Registra i pasti nel diario alimentare Calkilo e consulta il riepilogo giornaliero di calorie, proteine, carboidrati e grassi. Le stime da foto aiutano a inserire i pasti; il diario serve a ritrovarli e seguire il totale della giornata.',
+      keywords: ['app contacalorie ai', 'diario alimentare app', 'calorie giornaliere', 'diario calorie e macro'],
       highlights: [
         {
-          title: 'Meno inserimento manuale',
-          body: 'Parti da una foto e rivedi la stima prima di salvare il pasto.',
+          title: 'Pasti in un unico diario',
+          body: 'Registra colazione, pranzo, cena e spuntini per ritrovare le voci della giornata.',
         },
         {
           title: 'Calorie e macro insieme',
           body: 'Tieni sotto controllo energia, proteine, carboidrati e grassi nello stesso flusso.',
         },
         {
-          title: 'Obiettivi e pianificazione',
-          body: 'Collega il diario alimentare a obiettivi, ricette e suggerimenti più pratici.',
+          title: 'Riepilogo della giornata',
+          body: 'Consulta i totali registrati e gli obiettivi mostrati nell’app, distinguendo il singolo pasto dall’intera giornata.',
         },
       ],
       sections: [
+        {
+          title: 'Download gratuito, diario e funzioni a pagamento',
+          paragraphs: [
+            'Calkilo si scarica gratuitamente e prevede acquisti in-app. Verifica nella versione installata quali funzioni sono incluse e le condizioni di eventuali crediti o abbonamenti prima di iniziare.',
+            'Il download gratuito non implica scansioni illimitate o l’accesso gratuito a tutte le funzioni del diario. Questa pagina presenta l’app: non conserva un diario alimentare nel browser.',
+          ],
+        },
         {
           title: 'Perché scegliere un contacalorie AI',
           paragraphs: [
@@ -918,7 +933,7 @@ export const LOCALIZED_RESOURCE_PAGES: Partial<
             'Registrazione più rapida dei pasti',
             'Supporto per piatti misti e foto del cibo',
             'Macro oltre alle calorie',
-            'Tracking più facile da mantenere nel tempo',
+            'Una routine di registrazione più semplice da mantenere',
           ],
         },
         {
@@ -962,6 +977,14 @@ export const LOCALIZED_RESOURCE_PAGES: Partial<
         },
       ],
       faqs: [
+        {
+          question: 'Il diario alimentare Calkilo è gratis?',
+          answer: 'L’app si scarica gratuitamente e include acquisti in-app. Le funzioni accessibili e le condizioni di crediti o abbonamenti vanno verificate nella versione installata; non tutte le funzioni sono necessariamente gratuite.',
+        },
+        {
+          question: 'Che differenza c’è tra calorie del pasto e totale giornaliero?',
+          answer: 'La stima da foto riguarda il pasto fotografato. Il riepilogo giornaliero riunisce i pasti registrati: controlla anche spuntini, bevande e condimenti per evitare voci mancanti o doppie.',
+        },
         {
           question: 'Calkilo è un’app contacalorie AI?',
           answer:
@@ -1018,7 +1041,7 @@ const LOCALIZED_RESOURCE_LINKS: Partial<Record<SiteLanguage, ReadonlyArray<Resou
     },
     {
       href: '/it/ai-calorie-tracker/',
-      label: 'App contacalorie AI da foto',
+      label: 'Diario alimentare AI: calorie e macro',
       description: 'Registra i pasti nel diario e monitora calorie, proteine, carboidrati e grassi.',
     },
     {
@@ -1029,7 +1052,7 @@ const LOCALIZED_RESOURCE_LINKS: Partial<Record<SiteLanguage, ReadonlyArray<Resou
     {
       href: '/faq/',
       label: 'FAQ',
-      description: 'Risposte su abbonamenti, privacy, sincronizzazione e food logging AI.',
+      description: 'Risposte in inglese su abbonamenti, privacy, sincronizzazione e registrazione dei pasti con AI.',
     },
   ],
 }

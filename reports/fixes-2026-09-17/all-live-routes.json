@@ -1,0 +1,11 @@
+{
+  "release": "/var/www/calkilo-landing/releases/baebb0fe493b47fbdc2b94154cc9d3252173cea1-35254082550-1",
+  "method": "HTTPS HEAD through public Cloudflare; no redirects followed",
+  "routes": 8379,
+  "seconds": 192.8089156150818,
+  "statusCounts": {
+    "200": 8139,
+    "301": 240
+  },
+  "issues": []
+}

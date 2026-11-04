@@ -1,0 +1,34 @@
+const fs=require('fs'); const {createRequire}=require('module'); const req=createRequire('/tmp/calkilo-audit-runtime/package.json');
+const {chromium}=req('playwright'); const {default:AxeBuilder}=req('@axe-core/playwright');
+const dir=__dirname;const base='https://calkilo.com';
+const blog=JSON.parse(fs.readFileSync('data/blog-manifest.json')); 
+const blogURL=fs.readFileSync('public/blog-sitemap.xml','utf8').match(/<loc>(.*?)<\/loc>/)[1];
+const foodURL=fs.readFileSync('public/food-sitemap.xml','utf8').match(/<loc>([^<]*\/reference\/[^<]*)<\/loc>/)[1];
+const routes=['/','/fa/','/ar/','/it/','/nl/','/ru/','/zh/','/contact/','/fa/contact/','/pricing/','/features/','/faq/','/calorie-calculator/','/bmi-calculator/','/uber-eats-nutrition-calculator/','/food-page-analyze/','/fa/calories/','/fa/calories/pizza/','/fa/calories/ghormeh-sabzi/','/fa/calories/category/dairy-eggs/','/fa/calories/category/dairy-eggs/page/2/',new URL(foodURL).pathname,'/blog/','/fa/blog/',new URL(blogURL).pathname,'/fa/photo-calorie-calculator/','/privacy-policy/','/account-deletion/','/dark/','/fa/dark/'];
+(async()=>{
+const browser=await chromium.launch({channel:'chrome',headless:true,args:['--no-proxy-server','--disable-quic','--host-resolver-rules=MAP calkilo.com 104.21.42.237, MAP www.calkilo.com 104.21.42.237']});
+const ctx=await browser.newContext({reducedMotion:'reduce'});await ctx.route(/google-analytics|googletagmanager/,r=>r.abort());const page=await ctx.newPage();page.setDefaultTimeout(12000);
+const result={date:new Date().toISOString(),base,browser:browser.version(),note:'Live Cloudflare edge pinned to current DNS IP to avoid stale local DNS; analytics blocked; reduced motion',matrix:[],errors:[],interactions:[]};
+page.on('pageerror',e=>result.errors.push({url:page.url(),message:e.message}));
+for(const route of routes) for(const width of [390,1440]){
+try{await page.setViewportSize({width,height:900}); const response=await page.goto(base+route,{waitUntil:'networkidle',timeout:30000});await page.evaluate(()=>document.fonts.ready);
+const data=await page.evaluate(()=>({finalURL:location.href,title:document.title,lang:document.documentElement.lang,dir:document.documentElement.dir,canonical:document.querySelector('[rel=canonical]')?.href,overflow:document.documentElement.scrollWidth>innerWidth+1,h1:[...document.querySelectorAll('h1')].map(x=>x.textContent),brokenImages:[...document.images].filter(i=>i.complete&&!i.naturalWidth).map(i=>i.src),smallTargets:[...document.querySelectorAll('a,button,select,input')].filter(e=>{const r=e.getBoundingClientRect();return r.width>0&&r.height>0&&(r.width<24||r.height<24)}).slice(0,15).map(e=>({text:e.textContent.trim().slice(0,60),tag:e.tagName,height:e.getBoundingClientRect().height,width:e.getBoundingClientRect().width}))}));
+const axe=await new AxeBuilder({page}).withTags(['wcag2a','wcag2aa','wcag21aa','wcag22aa']).analyze();
+result.matrix.push({route,width,status:response.status(),...data,violations:axe.violations.map(v=>({id:v.id,impact:v.impact,help:v.help,nodes:v.nodes.map(n=>({target:n.target,summary:n.failureSummary}))}))});
+if(['/','/fa/','/ar/','/fa/calories/','/calorie-calculator/','/contact/','/fa/calories/category/dairy-eggs/'].includes(route)) await page.screenshot({path:`${dir}/${route.replace(/[^a-z]+/g,'-')}-${width}.png`,fullPage:true});
+}catch(e){result.matrix.push({route,width,error:e.message})}
+fs.writeFileSync(dir+'/browser.json',JSON.stringify(result,null,2));
+}
+const check=async(name,fn)=>{try{result.interactions.push({name,passed:!!await fn()})}catch(e){result.interactions.push({name,passed:false,error:e.message})}};
+await page.setViewportSize({width:390,height:844});await page.goto(base+'/fa/');
+await check('Mobile menu opens and Escape restores focus',async()=>{const b=page.locator('.lp-menu-toggle');await b.click();const open=await page.locator('#mobile-navigation').isVisible();await page.keyboard.press('Escape');return open&&await b.evaluate(e=>e.getAttribute('aria-expanded')==='false'&&document.activeElement===e)});
+await check('Download anchor clears fixed header',async()=>{await page.locator('.lp-topbar-actions a').click();await page.waitForTimeout(300);return page.locator('#download').evaluate(e=>e.getBoundingClientRect().top>=document.querySelector('header').getBoundingClientRect().bottom-2)});
+await page.goto(base+'/');await check('Language switch sets Persian RTL',async()=>{await page.locator('.lp-lang select').selectOption('fa');await page.waitForURL(base+'/fa/');return await page.locator('html').getAttribute('dir')==='rtl'});
+await page.goto(base+'/fa/calories/');await check('Food search finds dish',async()=>{await page.locator('#food-search').fill('قورمه');return await page.locator('.food-directory-card').count()===1});
+await page.goto(base+'/fa/calories/ghormeh-sabzi/');await check('Persian portion digits accepted',async()=>{await page.locator('#portion-grams').fill('۲۵۰');return (await page.locator('#portion-result').innerText()).includes('۴۵۰')});await check('Negative portion rejected',async()=>{await page.locator('#portion-grams').fill('-10');return await page.locator('#portion-grams').getAttribute('aria-invalid')==='true'});
+await page.goto(base+'/bmi-calculator/');await check('BMI calculation 68 kg / 170 cm',async()=>{await page.getByRole('spinbutton',{name:'Height cm'}).fill('170');await page.getByRole('spinbutton',{name:'Weight kg'}).fill('68');await page.getByRole('button',{name:'Calculate BMI',exact:true}).click();return (await page.locator('.lp-bmi-result').innerText()).includes('23.5')});
+await page.goto(base+'/calorie-calculator/');await check('Calorie wizard completes',async()=>{await page.getByRole('button',{name:'Continue',exact:true}).click();await page.getByRole('button',{name:'Continue',exact:true}).click();await page.getByRole('button',{name:'Calculate my calories'}).click();return (await page.locator('main').innerText()).includes('1,682')});
+await page.goto(base+'/food-page-analyze/');await check('Invalid URL rejected without analysis request',async()=>{await page.getByRole('textbox',{name:'Food page URL'}).fill('invalid');await page.getByRole('button',{name:'Analyze',exact:true}).click();return (await page.locator('main').innerText()).includes('Invalid URL')});
+for(const route of ['/','/fa/','/ar/','/fa/calories/','/fa/calories/category/dairy-eggs/','/calorie-calculator/']){await page.setViewportSize({width:320,height:800});await page.goto(base+route);await check('320px overflow '+route,()=>page.evaluate(()=>document.documentElement.scrollWidth<=innerWidth+1))}
+fs.writeFileSync(dir+'/browser.json',JSON.stringify(result,null,2));console.log(JSON.stringify({cases:result.matrix.length,issues:result.matrix.filter(x=>x.error||x.overflow||x.brokenImages?.length||x.violations?.length),errors:result.errors,interactions:result.interactions},null,2));await browser.close();
+})().catch(e=>{console.error(e);process.exitCode=1});

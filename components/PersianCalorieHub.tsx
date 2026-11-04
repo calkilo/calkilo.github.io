@@ -2,7 +2,7 @@ import { trackUiEvent } from '../lib/analytics'
 import { useRef, useState } from 'react'
 import Link from 'next/link'
 import { FOOD_CALORIE_PAGES } from '../lib/food-calorie-pages'
-import { normalizePersianInput } from './FoodPortionCalculator'
+import { matchesCalculatorFood, parseFoodWeight } from '../lib/food-calculator'
 
 const format = (value: number) => new Intl.NumberFormat('fa-IR', { maximumFractionDigits: 1 }).format(value)
 
@@ -12,28 +12,28 @@ export default function PersianCalorieHub() {
   const [slug, setSlug] = useState('rice')
   const [grams, setGrams] = useState('100')
   const [items, setItems] = useState<{ name: string; grams: number; calories: number }[]>([])
-  const food = FOOD_CALORIE_PAGES.find(item => item.slug === slug)!
-  const weight = Number(normalizePersianInput(grams))
-  const valid = grams.trim() !== '' && Number.isFinite(weight) && weight > 0 && weight <= 5000
-  const calories = (food.nutrition?.caloriesPer100g ?? food.estimate!.caloriesPer100g) * weight / 100
-  const normalized = query.replace(/ي/g, 'ی').replace(/ك/g, 'ک').trim()
-  const matches = FOOD_CALORIE_PAGES.filter(item => item.nameFa.includes(normalized))
+  const matches = FOOD_CALORIE_PAGES.filter(item => matchesCalculatorFood(item, query))
+  const food = matches.find(item => item.slug === slug) ?? matches[0]
+  const weight = parseFoodWeight(grams)
+  const valid = weight !== null
+  const calories = food && valid ? (food.nutrition?.caloriesPer100g ?? food.estimate!.caloriesPer100g) * weight / 100 : 0
   return <section className="lp-section" id="online-calorie-counter" dir="rtl" aria-labelledby="online-counter-title">
     <div className="lp-container"><div className="lp-static-card">
       <h2 id="online-counter-title">کالری شمار آنلاین غذا؛ بدون نصب و رایگان</h2>
       <p>غذا را پیدا کنید، وزن آماده مصرف را وارد کنید و کالری وعده‌ها را جمع بزنید. این فهرست فقط تا زمان باز بودن صفحه نگه داشته می‌شود و با بارگذاری دوباره پاک می‌شود.</p>
       <div className="food-filters">
         <label htmlFor="hub-search">جست‌وجوی غذای ایرانی<input id="hub-search" type="search" value={query} onChange={e => setQuery(e.target.value)} placeholder="برنج، فلافل، پیتزا…" /></label>
-        <label htmlFor="hub-food">انتخاب غذا<select id="hub-food" value={slug} onChange={e => setSlug(e.target.value)}>
-          {!matches.some(item => item.slug === slug) && <option value={slug}>{food.nameFa} (انتخاب فعلی)</option>}
+        <label htmlFor="hub-food">انتخاب غذا<select id="hub-food" value={food?.slug ?? ''} disabled={!food} onChange={e => setSlug(e.target.value)}>
+          {!food && <option value="">غذایی پیدا نشد</option>}
           {matches.map(item => <option key={item.slug} value={item.slug}>{item.nameFa}</option>)}
         </select></label>
         <label htmlFor="hub-grams">وزن غذای آماده (گرم)<input id="hub-grams" inputMode="decimal" value={grams} onChange={e => setGrams(e.target.value)} aria-invalid={!valid} aria-describedby="hub-result" /></label>
       </div>
       {!matches.length && <p role="status">غذایی پیدا نشد؛ نام کوتاه‌تر را امتحان کنید یا بانک کامل غذا را ببینید.</p>}
-      <p>{food.nutrition?.preparation ?? food.estimate?.preparation} <Link href={`/fa/calories/${slug}/`}>منبع و ارزش غذایی {food.nameFa} ←</Link></p>
-      <p><output id="hub-result" aria-live="polite">{valid ? `${format(calories)} کیلوکالری تخمینی برای ${format(weight)} گرم ${food.nameFa}` : 'وزن باید بیشتر از صفر و حداکثر ۵۰۰۰ گرم باشد.'}</output></p>
-      <button type="button" className="lp-btn lp-btn--solid" disabled={!valid} onClick={() => {
+      {food && <p>{food.nutrition?.preparation ?? food.estimate?.preparation} <Link href={`/fa/calories/${food.slug}/`}>منبع و ارزش غذایی {food.nameFa} ←</Link></p>}
+      <p><output id="hub-result" aria-live="polite">{!food ? 'برای محاسبه، یک غذای موجود را جست‌وجو و انتخاب کنید.' : valid ? `${format(calories)} کیلوکالری تخمینی برای ${format(weight)} گرم ${food.nameFa}` : 'وزن باید بیشتر از صفر و حداکثر ۵۰۰۰ گرم باشد.'}</output></p>
+      <button type="button" className="lp-btn lp-btn--solid" disabled={!valid || !food} onClick={() => {
+        if (!food || weight === null) return
         setItems(current => [...current, { name: food.nameFa, grams: weight, calories }])
         if (!hasTrackedCompletion.current) {
           trackUiEvent('calculator_complete', 'online_calorie_counter', { calculator: 'food_portion' })
@@ -45,6 +45,11 @@ export default function PersianCalorieHub() {
         <p role="status"><strong>جمع: {format(items.reduce((sum, item) => sum + item.calories, 0))} کیلوکالری تخمینی</strong></p>
       </>}
       <p>دستور غذا، روغن و سس می‌توانند نتیجه را تغییر دهند. عدد مرجع را فقط برای غذای مشابه به کار ببرید و کنارغذاها را جدا اضافه کنید.</p>
+      <details>
+        <summary>روش محاسبه کالری غذا و تفاوت آن با نیاز روزانه</summary>
+        <p>کالری وعده = کالری در ۱۰۰ گرم × وزن غذای آماده ÷ ۱۰۰. برای مثال، ۲۰۰ گرم برنج پخته از نمونه ۱۳۰ کیلوکالری، ۲۶۰ کیلوکالری دارد؛ روغن و خورشت را جدا حساب کنید.</p>
+        <p>این ابزار کالری غذای انتخاب‌شده را جمع می‌زند و نیاز انرژی روزانه بدن را محاسبه نمی‌کند. محاسبه با وزن در مرورگر رایگان و بدون نصب است؛ تحلیل عکس و نگهداری سابقه روزانه در اپ انجام می‌شود و شرایط دسترسی آن متفاوت است.</p>
+      </details>
       <div className="fa-guide-links">
         <Link href="/fa/calories/">بانک کامل غذا و جدول ماکروها ←</Link>
         <Link href="/calorie-calculator/">محاسبه نیاز روزانه و TDEE (انگلیسی) ←</Link>

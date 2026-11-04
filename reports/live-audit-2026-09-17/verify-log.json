@@ -1,0 +1,69 @@
+{
+  "footers": [
+    {
+      "route": "/",
+      "styles": {
+        "bg": "rgb(18, 18, 18)",
+        "color": "rgb(114, 232, 154)",
+        "class": "lp-footer",
+        "body": "lp-page lp-page--light"
+      },
+      "violations": []
+    },
+    {
+      "route": "/fa/",
+      "styles": {
+        "bg": "rgb(19, 38, 27)",
+        "color": "rgb(132, 229, 160)",
+        "class": "lp-footer",
+        "body": "lp-page lp-page--light"
+      },
+      "violations": []
+    },
+    {
+      "route": "/dark/",
+      "styles": {
+        "bg": "rgb(18, 18, 18)",
+        "color": "rgb(114, 232, 154)",
+        "class": "lp-footer",
+        "body": "lp-page lp-page--light"
+      },
+      "violations": []
+    }
+  ],
+  "reference": [
+    {
+      "name": "Database switch ready",
+      "ms": 1024
+    },
+    {
+      "query": "برنج پخته",
+      "status": "۲۱ نتیجه · کالری در ۱۰۰ گرم · صفحه ۱ از ۱",
+      "results": 21
+    },
+    {
+      "query": "عدس",
+      "status": "۹ نتیجه · کالری در ۱۰۰ گرم · صفحه ۱ از ۱",
+      "results": 9
+    },
+    {
+      "query": "شیر",
+      "status": "۱٬۰۲۵ نتیجه · کالری در ۱۰۰ گرم · صفحه ۱ از ۴۳",
+      "results": 24
+    },
+    {
+      "query": "rice",
+      "status": "۱۳۲ نتیجه · کالری در ۱۰۰ گرم · صفحه ۱ از ۶",
+      "results": 24
+    }
+  ],
+  "referenceResource": [
+    {
+      "name": "https://calkilo.com/data/usda-foods.json",
+      "transferSize": 395919,
+      "encodedBodySize": 395619,
+      "decodedBodySize": 2646358,
+      "duration": 780.4000000003725
+    }
+  ]
+}

@@ -164,3 +164,48 @@ export const FOOD_CALORIE_PAGES: FoodCaloriePageData[] = [
 export function getFoodCaloriePage(slug: string): FoodCaloriePageData | undefined {
   return FOOD_CALORIE_PAGES.find((food) => food.slug === slug)
 }
+
+// Example weights only: these are not standardized servings or new nutrition data.
+export const FOOD_SERVING_GUIDES: Record<string, {
+  heading: string
+  portions: { label: string; grams: number }[]
+  note: string
+  related: string[]
+}> = {
+  falafel: {
+    heading: 'هر عدد فلافل چند کالری دارد؟',
+    portions: [{ label: 'یک عدد با وزن فرضی ۲۰ گرم', grams: 20 }, { label: 'یک عدد با وزن فرضی ۳۰ گرم', grams: 30 }, { label: '۴ عدد ۲۵ گرمی، بدون نان و سس', grams: 100 }],
+    note: 'وزن و روغن جذب‌شده در هر قطعه متفاوت است. برای ساندویچ فلافل، نان و سس را جدا حساب کنید.',
+    related: ['hamburger', 'kotlet', 'kuku-sibzamini'],
+  },
+  pizza: {
+    heading: 'هر برش پیتزا چند کالری دارد؟',
+    portions: [{ label: 'یک برش با وزن فرضی ۸۰ گرم', grams: 80 }, { label: 'یک برش با وزن فرضی ۱۲۰ گرم', grams: 120 }, { label: 'دو برش ۱۰۰ گرمی', grams: 200 }],
+    note: 'این محاسبه برای پیتزای پنیر مرجع است. وزن برش، خمیر، پنیر و تاپینگ اضافه را با غذای خود تطبیق دهید.',
+    related: ['hamburger', 'falafel'],
+  },
+  'adas-polo': {
+    heading: 'کالری عدس پلو در وزن‌های مختلف',
+    portions: [{ label: 'وعده فرضی ۱۵۰ گرمی', grams: 150 }, { label: 'وعده فرضی ۲۰۰ گرمی', grams: 200 }, { label: 'وعده فرضی ۲۵۰ گرمی', grams: 250 }],
+    note: 'مقدار کشمش، گوشت و روغن در دستورهای عدس پلو یکسان نیست. وزن را پس از پخت اندازه بگیرید؛ قاشق یا کفگیر بدون وزن مشخص، واحد ثابتی نیست.',
+    related: ['rice', 'loobia-polo', 'dampokhtak', 'tahdig-rice'],
+  },
+  'ghormeh-sabzi': {
+    heading: 'کالری قورمه سبزی (قرمه سبزی) بدون برنج',
+    portions: [{ label: 'خورشت با وزن فرضی ۱۵۰ گرم', grams: 150 }, { label: 'خورشت با وزن فرضی ۲۰۰ گرم', grams: 200 }, { label: 'خورشت با وزن فرضی ۲۵۰ گرم', grams: 250 }],
+    note: 'این تخمین فقط برای خورشت است. برنج، ته‌دیگ و نوشیدنی را جدا حساب کنید. نسبت گوشت و لوبیا، روغن سبزی و آب خورشت، مقدار هر ۱۰۰ گرم را تغییر می‌دهد.',
+    related: ['rice', 'gheymeh', 'fesenjan', 'tahdig-rice'],
+  },
+  fesenjan: {
+    heading: 'کالری فسنجان (فسنجون) بدون برنج',
+    portions: [{ label: 'خورشت با وزن فرضی ۱۵۰ گرم', grams: 150 }, { label: 'خورشت با وزن فرضی ۲۰۰ گرم', grams: 200 }, { label: 'خورشت با وزن فرضی ۲۵۰ گرم', grams: 250 }],
+    note: 'گردو، نوع و مقدار گوشت، رب انار و شکر افزوده در دستورهای فسنجان متفاوت‌اند. وزن خورشت آماده را وارد کنید و برنج را جدا به جمع وعده اضافه کنید.',
+    related: ['rice', 'ghormeh-sabzi', 'gheymeh', 'tahdig-potato'],
+  },
+  'kabab-tabei': {
+    heading: 'کالری کباب تابه‌ای در وزن‌های مختلف',
+    portions: [{ label: 'وعده فرضی ۱۵۰ گرمی', grams: 150 }, { label: 'وعده فرضی ۲۰۰ گرمی', grams: 200 }, { label: 'وعده فرضی ۲۵۰ گرمی', grams: 250 }],
+    note: 'تخمین شامل نمونه گوشت، پیاز و گوجه است و برنج را شامل نمی‌شود. چربی گوشت، روغن تابه و آب باقی‌مانده بر مقدار هر ۱۰۰ گرم اثر دارند؛ وزن گوشت خام را وارد نکنید.',
+    related: ['rice', 'koobideh', 'kabab-barg', 'joojeh-kebab'],
+  },
+}

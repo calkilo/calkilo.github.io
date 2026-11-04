@@ -1,0 +1,53 @@
+{
+  "count": 234,
+  "issues": [
+    {
+      "url": "https://calkilo.com/missing-audit-route/",
+      "status": 404,
+      "seconds": 0.332832,
+      "ttfb": 0.332608,
+      "bytes": 11677,
+      "transferBytes": 2882,
+      "headers": {
+        "date": "Thu, 17 Sep 2026 17:11:42 GMT",
+        "content-type": "text/html",
+        "server": "cloudflare",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "vary": "accept-encoding",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=yL6O9A31V9Qv98edcvYXWB2horoLcp5r5VjaZSZxrIQ8BWBBYDNblgBeONXadMfz72ojfFWfiuF9hZUaMX%2FRFZqZltCcnw39fHXxNOpkbMLVhYahwJHqkseuds2isQ%3D%3D\"}]}",
+        "cf-cache-status": "DYNAMIC",
+        "content-encoding": "gzip",
+        "cf-ray": "a3c9bb4b8d4c20e6-SOF",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "title": null,
+      "canonical": "https://calkilo.com/404/",
+      "metaRefresh": null,
+      "robots": "noindex,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1"
+    },
+    {
+      "url": "https://calkilo.com/contact",
+      "status": 301,
+      "seconds": 0.304044,
+      "ttfb": 0.303994,
+      "bytes": 178,
+      "transferBytes": 178,
+      "headers": {
+        "date": "Thu, 17 Sep 2026 17:11:43 GMT",
+        "content-type": "text/html",
+        "location": "https://calkilo.com/contact/",
+        "server": "cloudflare",
+        "nel": "{\"report_to\":\"cf-nel\",\"success_fraction\":0.0,\"max_age\":604800}",
+        "cache-control": "no-cache",
+        "cf-cache-status": "DYNAMIC",
+        "report-to": "{\"group\":\"cf-nel\",\"max_age\":604800,\"endpoints\":[{\"url\":\"https://a.nel.cloudflare.com/report/v4?s=0abjBlGhD3E6NQqqA%2BEEDSFZdlud75A1%2B%2F2SIHUnAMhUzYiCQiXNUs7LFC6iXGMpP8tvJQHc4xRoKsY3XFAx%2FIS0DPYOa%2FEYKK4B6kcTXqxier5XdmbHnb7hp4d4qg%3D%3D\"}]}",
+        "cf-ray": "a3c9bb4ef8f78dfc-SOF",
+        "alt-svc": "h3=\":443\"; ma=86400"
+      },
+      "title": "301 Moved Permanently",
+      "canonical": null,
+      "metaRefresh": null,
+      "robots": null
+    }
+  ]
+}

@@ -1,14 +1,11 @@
 import { useState } from 'react'
-
-export function normalizePersianInput(value: string) {
-  return value.replace(/[۰-۹]/g, digit => String('۰۱۲۳۴۵۶۷۸۹'.indexOf(digit)))
-    .replace(/[٠-٩]/g, digit => String('٠١٢٣٤٥٦٧٨٩'.indexOf(digit))).replace(/٫/g, '.')
-}
+import { parseFoodWeight } from '../lib/food-calculator'
+export { normalizePersianInput } from '../lib/food-calculator'
 
 export default function FoodPortionCalculator({ caloriesPer100g }: { caloriesPer100g: number }) {
   const [grams, setGrams] = useState('100')
-  const weight = Number(normalizePersianInput(grams))
-  const valid = grams.trim() !== '' && Number.isFinite(weight) && weight > 0 && weight <= 5000
+  const weight = parseFoodWeight(grams)
+  const valid = weight !== null
   return <section className="food-portion" aria-labelledby="portion-title">
     <div><h2 id="portion-title">کالری وعده شما</h2><p>وزن غذای آماده را وارد کنید؛ نتیجه بر اساس نمونه همین صفحه است.</p></div>
     <label htmlFor="portion-grams">وزن وعده (گرم)

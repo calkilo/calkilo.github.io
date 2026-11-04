@@ -1,0 +1,371 @@
+[
+  {
+    "route": "/",
+    "width": 390,
+    "section": null,
+    "screenshot": "view---390-top.png",
+    "pageHeight": 17230,
+    "ctaLinks": [
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "Try for free",
+        "url": "https://calkilo.com/#download"
+      },
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "",
+        "url": "https://play.google.com/store/apps/details?id=com.calkilo.mobile&hl=fa"
+      },
+      {
+        "text": "Choose Monthly",
+        "url": "https://calkilo.com/#download"
+      },
+      {
+        "text": "Choose Yearly",
+        "url": "https://calkilo.com/#download"
+      },
+      {
+        "text": "Pricing",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "Read guide",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "",
+        "url": "https://play.google.com/store/apps/details?id=com.calkilo.mobile&hl=fa"
+      },
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "width": 1440,
+    "section": null,
+    "screenshot": "view---1440-top.png",
+    "pageHeight": 10390,
+    "ctaLinks": [
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "Try for free",
+        "url": "https://calkilo.com/#download"
+      },
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "",
+        "url": "https://play.google.com/store/apps/details?id=com.calkilo.mobile&hl=fa"
+      },
+      {
+        "text": "Choose Monthly",
+        "url": "https://calkilo.com/#download"
+      },
+      {
+        "text": "Choose Yearly",
+        "url": "https://calkilo.com/#download"
+      },
+      {
+        "text": "Pricing",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "Read guide",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "",
+        "url": "https://play.google.com/store/apps/details?id=com.calkilo.mobile&hl=fa"
+      },
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      }
+    ]
+  },
+  {
+    "route": "/fa/",
+    "width": 390,
+    "section": null,
+    "screenshot": "view--fa--390-top.png",
+    "pageHeight": 17805,
+    "ctaLinks": [
+      {
+        "text": "اشتراک",
+        "url": "https://calkilo.com/fa/#pricing"
+      },
+      {
+        "text": "دانلود کالکیلو",
+        "url": "https://calkilo.com/fa/#download"
+      },
+      {
+        "text": "اشتراک",
+        "url": "https://calkilo.com/fa/#pricing"
+      },
+      {
+        "text": "دریافت ازبازار",
+        "url": "https://cafebazaar.ir/app/com.calkilo.mobile"
+      },
+      {
+        "text": "دریافت ازمایکت",
+        "url": "https://myket.ir/app/com.calkilo.mobile"
+      },
+      {
+        "text": "انتخاب ماهانه",
+        "url": "https://calkilo.com/fa/#download"
+      },
+      {
+        "text": "انتخاب سالانه",
+        "url": "https://calkilo.com/fa/#download"
+      },
+      {
+        "text": "اشتراک",
+        "url": "https://calkilo.com/fa/#pricing"
+      },
+      {
+        "text": "خواندن راهنما",
+        "url": "https://calkilo.com/fa/#pricing"
+      },
+      {
+        "text": "دریافت ازبازار",
+        "url": "https://cafebazaar.ir/app/com.calkilo.mobile"
+      },
+      {
+        "text": "دریافت ازمایکت",
+        "url": "https://myket.ir/app/com.calkilo.mobile"
+      },
+      {
+        "text": "اشتراک",
+        "url": "https://calkilo.com/fa/#pricing"
+      }
+    ]
+  },
+  {
+    "route": "/ar/",
+    "width": 390,
+    "section": null,
+    "screenshot": "view--ar--390-top.png",
+    "pageHeight": 13944,
+    "ctaLinks": [
+      {
+        "text": "الخطط",
+        "url": "https://calkilo.com/ar/#pricing"
+      },
+      {
+        "text": "جرب مجاناً",
+        "url": "https://calkilo.com/ar/#download"
+      },
+      {
+        "text": "الخطط",
+        "url": "https://calkilo.com/ar/#pricing"
+      },
+      {
+        "text": "",
+        "url": "https://play.google.com/store/apps/details?id=com.calkilo.mobile&hl=fa"
+      },
+      {
+        "text": "اختر الشهري",
+        "url": "https://calkilo.com/ar/#download"
+      },
+      {
+        "text": "اختر السنوي",
+        "url": "https://calkilo.com/ar/#download"
+      },
+      {
+        "text": "",
+        "url": "https://play.google.com/store/apps/details?id=com.calkilo.mobile&hl=fa"
+      },
+      {
+        "text": "الخطط",
+        "url": "https://calkilo.com/ar/#pricing"
+      }
+    ]
+  },
+  {
+    "route": "/fa/calories/",
+    "width": 390,
+    "section": null,
+    "screenshot": "view--fa-calories--390-top.png",
+    "pageHeight": 13139,
+    "ctaLinks": [
+      {
+        "text": "انتخاب طرح",
+        "url": "https://calkilo.com/fa/#pricing"
+      },
+      {
+        "text": "دانلود کالکیلو",
+        "url": "https://calkilo.com/fa/#download"
+      },
+      {
+        "text": "انتخاب طرح",
+        "url": "https://calkilo.com/fa/#pricing"
+      },
+      {
+        "text": "انتخاب طرح",
+        "url": "https://calkilo.com/fa/#pricing"
+      }
+    ]
+  },
+  {
+    "route": "/fa/calories/category/dairy-eggs/",
+    "width": 390,
+    "section": null,
+    "screenshot": "view--fa-calories-category-dairy-eggs--390-top.png",
+    "pageHeight": 15052,
+    "ctaLinks": [
+      {
+        "text": "انتخاب طرح",
+        "url": "https://calkilo.com/fa/#pricing"
+      },
+      {
+        "text": "دانلود کالکیلو",
+        "url": "https://calkilo.com/fa/#download"
+      },
+      {
+        "text": "انتخاب طرح",
+        "url": "https://calkilo.com/fa/#pricing"
+      },
+      {
+        "text": "انتخاب طرح",
+        "url": "https://calkilo.com/fa/#pricing"
+      }
+    ]
+  },
+  {
+    "route": "/contact/",
+    "width": 390,
+    "section": null,
+    "screenshot": "view--contact--390-top.png",
+    "pageHeight": 3014,
+    "ctaLinks": [
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "Try for free",
+        "url": "https://calkilo.com/#download"
+      },
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "section": "#pricing",
+    "screenshot": "view---390-pricing.png",
+    "pageHeight": 17220,
+    "ctaLinks": [
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "Try for free",
+        "url": "https://calkilo.com/#download"
+      },
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "",
+        "url": "https://play.google.com/store/apps/details?id=com.calkilo.mobile&hl=fa"
+      },
+      {
+        "text": "Choose Monthly",
+        "url": "https://calkilo.com/#download"
+      },
+      {
+        "text": "Choose Yearly",
+        "url": "https://calkilo.com/#download"
+      },
+      {
+        "text": "Pricing",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "Read guide",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "",
+        "url": "https://play.google.com/store/apps/details?id=com.calkilo.mobile&hl=fa"
+      },
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "width": 390,
+    "section": "#download",
+    "screenshot": "view---390-download.png",
+    "pageHeight": 17220,
+    "ctaLinks": [
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "Try for free",
+        "url": "https://calkilo.com/#download"
+      },
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "",
+        "url": "https://play.google.com/store/apps/details?id=com.calkilo.mobile&hl=fa"
+      },
+      {
+        "text": "Choose Monthly",
+        "url": "https://calkilo.com/#download"
+      },
+      {
+        "text": "Choose Yearly",
+        "url": "https://calkilo.com/#download"
+      },
+      {
+        "text": "Pricing",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "Read guide",
+        "url": "https://calkilo.com/pricing/"
+      },
+      {
+        "text": "",
+        "url": "https://play.google.com/store/apps/details?id=com.calkilo.mobile&hl=fa"
+      },
+      {
+        "text": "Choose Plan",
+        "url": "https://calkilo.com/pricing/"
+      }
+    ]
+  }
+]

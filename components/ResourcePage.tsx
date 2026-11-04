@@ -72,7 +72,19 @@ export default function ResourcePage({ page, pageKey, lang }: ResourcePageProps)
   const androidStoreLinks = getAndroidStoreLinks(language)
   const storeSameAs = getStoreSameAs(language)
   const alternateLanguages = pageKey ? getResourceAlternateLanguages(pageKey) : undefined
-  const proofCopy = PRODUCT_PROOF_COPY[language as keyof typeof PRODUCT_PROOF_COPY] ?? PRODUCT_PROOF_COPY.en
+  const isItalianTracker = language === 'it' && pageKey === 'ai-calorie-tracker'
+  const isItalianGuide = language === 'it' && (isItalianTracker || pageKey === 'photo-calorie-calculator')
+  const proofCopy = isItalianTracker ? {
+    kicker: 'Dal singolo pasto al riepilogo giornaliero',
+    title: 'Rivedi i pasti prima di confrontare i totali',
+    body: 'Nel diario, ogni pasto contribuisce al totale della giornata. Controlla la porzione di ciascuna voce, includi spuntini e bevande e rivedi calorie e macronutrienti insieme.',
+    steps: ['Registra colazione, pranzo, cena e spuntini', 'Controlla porzioni e ingredienti di ogni pasto', 'Consulta il riepilogo di calorie e macronutrienti'],
+    result: 'Esempio di un pasto nel diario',
+    note: 'Valori illustrativi di un solo pasto, non un totale giornaliero né un obiettivo personale. Non sono il risultato di un’analisi reale.',
+  } : PRODUCT_PROOF_COPY[language as keyof typeof PRODUCT_PROOF_COPY] ?? PRODUCT_PROOF_COPY.en
+  const nutrientLabels = language === 'it'
+    ? ['Calorie', 'Proteine', 'Carboidrati', 'Grassi']
+    : ['Calories', 'Protein', 'Carbs', 'Fat']
 
   const localizedCorePages = CORE_SITE_LINKS.map((link) => {
     if (link.href === '/features/') {
@@ -235,7 +247,7 @@ export default function ResourcePage({ page, pageKey, lang }: ResourcePageProps)
 
       <SiteHeader
         ctaHref={toLocalizedPath('/#download', language)}
-        ctaLabel={t('Try for free')}
+        ctaLabel={isItalianGuide ? 'Scarica Calkilo' : t('Try for free')}
         homeAriaLabel="Calkilo home"
         homeHref={toLocalizedPath('/', language)}
         language={language}
@@ -253,6 +265,12 @@ export default function ResourcePage({ page, pageKey, lang }: ResourcePageProps)
               <h1>{page.heading}</h1>
               <p>{page.intro}</p>
               {language === 'fa' && <p>تحلیل عکس داخل اپ انجام می‌شود. دانلود رایگان؛ دارای خرید درون‌برنامه‌ای.</p>}
+              {isItalianGuide && <>
+                <p>Download gratuito su iPhone e Android; acquisti in-app. L’analisi delle foto avviene nell’app e richiede internet. Verifica scansioni disponibili, crediti e abbonamenti prima dell’uso.</p>
+                <p><Link href={isItalianTracker ? '/it/photo-calorie-calculator/' : '/it/ai-calorie-tracker/'}>
+                  {isItalianTracker ? 'Vuoi stimare un singolo pasto? Leggi la guida alle calorie da foto.' : 'Vuoi seguire tutta la giornata? Scopri il diario alimentare e le macro.'}
+                </Link></p>
+              </>}
               <div className="lp-resource-actions">
                 {androidStoreLinks.map((store, index) => (
                   <a
@@ -313,17 +331,17 @@ export default function ResourcePage({ page, pageKey, lang }: ResourcePageProps)
               <div className="lp-resource-proof-visual">
                 <Image
                   src="/assets/hero-main.png"
-                  alt={language === 'it' ? 'Esempio di foto chiara di un pasto' : 'Example of a clear food photo for calorie estimation'}
+                  alt={language === 'it' ? 'Illustrazione di Calkilo per il controllo di pasti e calorie' : 'Example of a clear food photo for calorie estimation'}
                   width={760}
                   height={571}
                 />
                 <div className="lp-resource-proof-result">
                   <strong>{proofCopy.result}</strong>
                   <dl>
-                    <div><dt>Calories</dt><dd>640 kcal</dd></div>
-                    <div><dt>Protein</dt><dd>32 g</dd></div>
-                    <div><dt>Carbs</dt><dd>68 g</dd></div>
-                    <div><dt>Fat</dt><dd>26 g</dd></div>
+                    <div><dt>{nutrientLabels[0]}</dt><dd>640 kcal</dd></div>
+                    <div><dt>{nutrientLabels[1]}</dt><dd>32 g</dd></div>
+                    <div><dt>{nutrientLabels[2]}</dt><dd>68 g</dd></div>
+                    <div><dt>{nutrientLabels[3]}</dt><dd>26 g</dd></div>
                   </dl>
                   <small>{proofCopy.note}</small>
                 </div>

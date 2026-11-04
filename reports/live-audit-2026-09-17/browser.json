@@ -1,0 +1,4580 @@
+{
+  "date": "2026-09-17T17:10:35.820Z",
+  "base": "https://calkilo.com",
+  "browser": "152.0.7977.84",
+  "note": "Live Cloudflare edge pinned to current DNS IP to avoid stale local DNS; analytics blocked; reduced motion",
+  "matrix": [
+    {
+      "route": "/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/",
+      "title": "AI Calorie Tracker & Photo Food Calorie Counter | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/",
+      "overflow": false,
+      "h1": [
+        "AI Calorie Tracker for Food Photos"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 23,
+          "width": 84.75
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 23,
+          "width": 69.40625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 23,
+          "width": 40.546875
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 23,
+          "width": 76.90625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "About Calkilo",
+          "tag": "A",
+          "height": 23,
+          "width": 129.125
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 23,
+          "width": 176.0625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 23,
+          "width": 175.265625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 23,
+          "width": 237.71875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/",
+      "title": "AI Calorie Tracker & Photo Food Calorie Counter | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/",
+      "overflow": false,
+      "h1": [
+        "AI Calorie Tracker for Food Photos"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 23,
+          "width": 84.75
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 23,
+          "width": 69.40625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 23,
+          "width": 40.546875
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.609375
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 23,
+          "width": 76.90625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "About Calkilo",
+          "tag": "A",
+          "height": 23,
+          "width": 129.125
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.609375
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 23,
+          "width": 176.0625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 23,
+          "width": 175.265625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.609375
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/",
+      "title": "کالری شمار آنلاین غذا با دانلود رایگان | کالکیلو",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/",
+      "overflow": false,
+      "h1": [
+        "کالری شمار آنلاین برای غذای روزانه"
+      ],
+      "brokenImages": [],
+      "smallTargets": [],
+      "violations": []
+    },
+    {
+      "route": "/fa/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/",
+      "title": "کالری شمار آنلاین غذا با دانلود رایگان | کالکیلو",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/",
+      "overflow": false,
+      "h1": [
+        "کالری شمار آنلاین برای غذای روزانه"
+      ],
+      "brokenImages": [],
+      "smallTargets": [],
+      "violations": []
+    },
+    {
+      "route": "/ar/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/ar/",
+      "title": "Calkilo | تطبيق تتبع السعرات والتغذية بالذكاء الاصطناعي",
+      "lang": "ar",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/ar/",
+      "overflow": false,
+      "h1": [
+        "قدّر السعرات بـ الذكاء الاصطناعي"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "قراءة المقال",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "قراءة المقال",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "قراءة المقال",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "الميزات",
+          "tag": "A",
+          "height": 17,
+          "width": 42.421875
+        },
+        {
+          "text": "الخطط",
+          "tag": "A",
+          "height": 17,
+          "width": 37.59375
+        },
+        {
+          "text": "المدونة",
+          "tag": "A",
+          "height": 17,
+          "width": 42.421875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 110.734375
+        },
+        {
+          "text": "سياسة الخصوصية",
+          "tag": "A",
+          "height": 17,
+          "width": 109.296875
+        },
+        {
+          "text": "شروط الخدمة",
+          "tag": "A",
+          "height": 17,
+          "width": 81.109375
+        },
+        {
+          "text": "حذف الحساب والبيانات",
+          "tag": "A",
+          "height": 17,
+          "width": 135.171875
+        },
+        {
+          "text": "الشروط والأحكام",
+          "tag": "A",
+          "height": 17,
+          "width": 97.1875
+        },
+        {
+          "text": "الأسئلة الشائعة",
+          "tag": "A",
+          "height": 17,
+          "width": 95.546875
+        },
+        {
+          "text": "اتصل بنا",
+          "tag": "A",
+          "height": 17,
+          "width": 46.8125
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 112.421875
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 151.65625
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/ar/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/ar/",
+      "title": "Calkilo | تطبيق تتبع السعرات والتغذية بالذكاء الاصطناعي",
+      "lang": "ar",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/ar/",
+      "overflow": false,
+      "h1": [
+        "قدّر السعرات بـ الذكاء الاصطناعي"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "قراءة المقال",
+          "tag": "A",
+          "height": 18,
+          "width": 378.65625
+        },
+        {
+          "text": "قراءة المقال",
+          "tag": "A",
+          "height": 18,
+          "width": 378.671875
+        },
+        {
+          "text": "قراءة المقال",
+          "tag": "A",
+          "height": 18,
+          "width": 378.65625
+        },
+        {
+          "text": "الميزات",
+          "tag": "A",
+          "height": 17,
+          "width": 42.421875
+        },
+        {
+          "text": "الخطط",
+          "tag": "A",
+          "height": 17,
+          "width": 37.59375
+        },
+        {
+          "text": "المدونة",
+          "tag": "A",
+          "height": 17,
+          "width": 42.421875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 110.734375
+        },
+        {
+          "text": "سياسة الخصوصية",
+          "tag": "A",
+          "height": 17,
+          "width": 109.296875
+        },
+        {
+          "text": "شروط الخدمة",
+          "tag": "A",
+          "height": 17,
+          "width": 81.109375
+        },
+        {
+          "text": "حذف الحساب والبيانات",
+          "tag": "A",
+          "height": 17,
+          "width": 135.171875
+        },
+        {
+          "text": "الشروط والأحكام",
+          "tag": "A",
+          "height": 17,
+          "width": 97.1875
+        },
+        {
+          "text": "الأسئلة الشائعة",
+          "tag": "A",
+          "height": 17,
+          "width": 95.546875
+        },
+        {
+          "text": "اتصل بنا",
+          "tag": "A",
+          "height": 17,
+          "width": 46.8125
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 112.421875
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 151.65625
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/it/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/it/",
+      "title": "Calcolo calorie AI da foto | Calkilo",
+      "lang": "it",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/it/",
+      "overflow": false,
+      "h1": [
+        "Calcolo calorie AI da foto"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Funzioni",
+          "tag": "A",
+          "height": 23,
+          "width": 81.671875
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "Prezzi",
+          "tag": "A",
+          "height": 23,
+          "width": 59.484375
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 23,
+          "width": 40.546875
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "Contatto",
+          "tag": "A",
+          "height": 23,
+          "width": 83.671875
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "Calcolo calorie da foto con AI",
+          "tag": "A",
+          "height": 23,
+          "width": 284.625
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "App contacalorie AI da foto",
+          "tag": "A",
+          "height": 23,
+          "width": 264.40625
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "Calcolo calorie con foto gratis",
+          "tag": "A",
+          "height": 23,
+          "width": 289.828125
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "Come l’AI stima le calorie",
+          "tag": "A",
+          "height": 23,
+          "width": 246.359375
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/it/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/it/",
+      "title": "Calcolo calorie AI da foto | Calkilo",
+      "lang": "it",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/it/",
+      "overflow": false,
+      "h1": [
+        "Calcolo calorie AI da foto"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Funzioni",
+          "tag": "A",
+          "height": 23,
+          "width": 81.671875
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "Prezzi",
+          "tag": "A",
+          "height": 23,
+          "width": 59.484375
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 23,
+          "width": 40.546875
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 197.609375
+        },
+        {
+          "text": "Contatto",
+          "tag": "A",
+          "height": 23,
+          "width": 83.671875
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 197.609375
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 197.609375
+        },
+        {
+          "text": "Calkilo in italiano",
+          "tag": "A",
+          "height": 23,
+          "width": 164.765625
+        },
+        {
+          "text": "Leggi guida",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 23,
+          "width": 40.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/nl/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/nl/",
+      "title": "Calkilo | AI-calorietracker en voedingsapp",
+      "lang": "nl",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/nl/",
+      "overflow": false,
+      "h1": [
+        "Schat calorieen met AI"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Lees artikel",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Lees artikel",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Lees artikel",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Functies",
+          "tag": "A",
+          "height": 17,
+          "width": 56.34375
+        },
+        {
+          "text": "Kies plan",
+          "tag": "A",
+          "height": 17,
+          "width": 60
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacybeleid",
+          "tag": "A",
+          "height": 17,
+          "width": 88.515625
+        },
+        {
+          "text": "Servicevoorwaarden",
+          "tag": "A",
+          "height": 17,
+          "width": 134.78125
+        },
+        {
+          "text": "Account en gegevens verwijderen",
+          "tag": "A",
+          "height": 17,
+          "width": 223.078125
+        },
+        {
+          "text": "Algemene voorwaarden",
+          "tag": "A",
+          "height": 17,
+          "width": 155.734375
+        },
+        {
+          "text": "Veelgestelde vragen",
+          "tag": "A",
+          "height": 17,
+          "width": 134.859375
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/nl/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/nl/",
+      "title": "Calkilo | AI-calorietracker en voedingsapp",
+      "lang": "nl",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/nl/",
+      "overflow": false,
+      "h1": [
+        "Schat calorieen met AI"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Lees artikel",
+          "tag": "A",
+          "height": 18,
+          "width": 378.65625
+        },
+        {
+          "text": "Lees artikel",
+          "tag": "A",
+          "height": 18,
+          "width": 378.671875
+        },
+        {
+          "text": "Lees artikel",
+          "tag": "A",
+          "height": 18,
+          "width": 378.65625
+        },
+        {
+          "text": "Functies",
+          "tag": "A",
+          "height": 17,
+          "width": 56.34375
+        },
+        {
+          "text": "Kies plan",
+          "tag": "A",
+          "height": 17,
+          "width": 60
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacybeleid",
+          "tag": "A",
+          "height": 17,
+          "width": 88.515625
+        },
+        {
+          "text": "Servicevoorwaarden",
+          "tag": "A",
+          "height": 17,
+          "width": 134.78125
+        },
+        {
+          "text": "Account en gegevens verwijderen",
+          "tag": "A",
+          "height": 17,
+          "width": 223.078125
+        },
+        {
+          "text": "Algemene voorwaarden",
+          "tag": "A",
+          "height": 17,
+          "width": 155.734375
+        },
+        {
+          "text": "Veelgestelde vragen",
+          "tag": "A",
+          "height": 17,
+          "width": 134.859375
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/ru/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/ru/",
+      "title": "Calkilo | AI-трекер калорий и питания",
+      "lang": "ru",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/ru/",
+      "overflow": false,
+      "h1": [
+        "Оценивайте калории с помощью AI"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Читать статью",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Читать статью",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Читать статью",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Функции",
+          "tag": "A",
+          "height": 17,
+          "width": 61.359375
+        },
+        {
+          "text": "Тарифы",
+          "tag": "A",
+          "height": 17,
+          "width": 54
+        },
+        {
+          "text": "Блог",
+          "tag": "A",
+          "height": 17,
+          "width": 31.9375
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Политика конфиденциальности",
+          "tag": "A",
+          "height": 17,
+          "width": 219.546875
+        },
+        {
+          "text": "Условия использования",
+          "tag": "A",
+          "height": 17,
+          "width": 164.953125
+        },
+        {
+          "text": "Удалить аккаунт и данные",
+          "tag": "A",
+          "height": 17,
+          "width": 181.984375
+        },
+        {
+          "text": "Правила и условия",
+          "tag": "A",
+          "height": 17,
+          "width": 131.53125
+        },
+        {
+          "text": "Частые вопросы",
+          "tag": "A",
+          "height": 17,
+          "width": 114.828125
+        },
+        {
+          "text": "Контакты",
+          "tag": "A",
+          "height": 17,
+          "width": 65.265625
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/ru/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/ru/",
+      "title": "Calkilo | AI-трекер калорий и питания",
+      "lang": "ru",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/ru/",
+      "overflow": false,
+      "h1": [
+        "Оценивайте калории с помощью AI"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Читать статью",
+          "tag": "A",
+          "height": 18,
+          "width": 378.65625
+        },
+        {
+          "text": "Читать статью",
+          "tag": "A",
+          "height": 18,
+          "width": 378.671875
+        },
+        {
+          "text": "Читать статью",
+          "tag": "A",
+          "height": 18,
+          "width": 378.65625
+        },
+        {
+          "text": "Функции",
+          "tag": "A",
+          "height": 17,
+          "width": 61.359375
+        },
+        {
+          "text": "Тарифы",
+          "tag": "A",
+          "height": 17,
+          "width": 54
+        },
+        {
+          "text": "Блог",
+          "tag": "A",
+          "height": 17,
+          "width": 31.9375
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Политика конфиденциальности",
+          "tag": "A",
+          "height": 17,
+          "width": 219.546875
+        },
+        {
+          "text": "Условия использования",
+          "tag": "A",
+          "height": 17,
+          "width": 164.953125
+        },
+        {
+          "text": "Удалить аккаунт и данные",
+          "tag": "A",
+          "height": 17,
+          "width": 181.984375
+        },
+        {
+          "text": "Правила и условия",
+          "tag": "A",
+          "height": 17,
+          "width": 131.53125
+        },
+        {
+          "text": "Частые вопросы",
+          "tag": "A",
+          "height": 17,
+          "width": 114.828125
+        },
+        {
+          "text": "Контакты",
+          "tag": "A",
+          "height": 17,
+          "width": 65.265625
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/zh/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/zh/",
+      "title": "Calkilo | AI 卡路里追踪与营养应用",
+      "lang": "zh",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/zh/",
+      "overflow": false,
+      "h1": [
+        "使用 AI 估算卡路里"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "阅读文章",
+          "tag": "A",
+          "height": 21,
+          "width": 324
+        },
+        {
+          "text": "让人坚持的简单热量记录习惯",
+          "tag": "A",
+          "height": 22,
+          "width": 249.984375
+        },
+        {
+          "text": "阅读文章",
+          "tag": "A",
+          "height": 21,
+          "width": 324
+        },
+        {
+          "text": "阅读文章",
+          "tag": "A",
+          "height": 21,
+          "width": 324
+        },
+        {
+          "text": "功能",
+          "tag": "A",
+          "height": 17,
+          "width": 29.390625
+        },
+        {
+          "text": "选择计划",
+          "tag": "A",
+          "height": 17,
+          "width": 58.765625
+        },
+        {
+          "text": "博客",
+          "tag": "A",
+          "height": 17,
+          "width": 29.390625
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "隐私政策",
+          "tag": "A",
+          "height": 17,
+          "width": 58.765625
+        },
+        {
+          "text": "服务条款",
+          "tag": "A",
+          "height": 17,
+          "width": 58.765625
+        },
+        {
+          "text": "删除账户和数据",
+          "tag": "A",
+          "height": 17,
+          "width": 102.828125
+        },
+        {
+          "text": "条款与条件",
+          "tag": "A",
+          "height": 17,
+          "width": 73.453125
+        },
+        {
+          "text": "常见问题",
+          "tag": "A",
+          "height": 17,
+          "width": 58.765625
+        },
+        {
+          "text": "联系",
+          "tag": "A",
+          "height": 17,
+          "width": 29.390625
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/zh/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/zh/",
+      "title": "Calkilo | AI 卡路里追踪与营养应用",
+      "lang": "zh",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/zh/",
+      "overflow": false,
+      "h1": [
+        "使用 AI 估算卡路里"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "阅读文章",
+          "tag": "A",
+          "height": 21,
+          "width": 378.65625
+        },
+        {
+          "text": "阅读文章",
+          "tag": "A",
+          "height": 21,
+          "width": 378.671875
+        },
+        {
+          "text": "阅读文章",
+          "tag": "A",
+          "height": 21,
+          "width": 378.65625
+        },
+        {
+          "text": "功能",
+          "tag": "A",
+          "height": 17,
+          "width": 29.390625
+        },
+        {
+          "text": "选择计划",
+          "tag": "A",
+          "height": 17,
+          "width": 58.765625
+        },
+        {
+          "text": "博客",
+          "tag": "A",
+          "height": 17,
+          "width": 29.390625
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "隐私政策",
+          "tag": "A",
+          "height": 17,
+          "width": 58.765625
+        },
+        {
+          "text": "服务条款",
+          "tag": "A",
+          "height": 17,
+          "width": 58.765625
+        },
+        {
+          "text": "删除账户和数据",
+          "tag": "A",
+          "height": 17,
+          "width": 102.828125
+        },
+        {
+          "text": "条款与条件",
+          "tag": "A",
+          "height": 17,
+          "width": 73.453125
+        },
+        {
+          "text": "常见问题",
+          "tag": "A",
+          "height": 17,
+          "width": 58.765625
+        },
+        {
+          "text": "联系",
+          "tag": "A",
+          "height": 17,
+          "width": 29.390625
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/contact/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/contact/",
+      "title": "Contact Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/contact/",
+      "overflow": false,
+      "h1": [
+        "Contact Us"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "support@calkilo.com",
+          "tag": "A",
+          "height": 18,
+          "width": 152.09375
+        },
+        {
+          "text": "support@calkilo.com",
+          "tag": "A",
+          "height": 17,
+          "width": 324
+        },
+        {
+          "text": "privacy@calkilo.com",
+          "tag": "A",
+          "height": 17,
+          "width": 324
+        },
+        {
+          "text": "Open account deletion page",
+          "tag": "A",
+          "height": 17,
+          "width": 324
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Choose Plan",
+          "tag": "A",
+          "height": 17,
+          "width": 82.75
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Delete Account & Data",
+          "tag": "A",
+          "height": 17,
+          "width": 150
+        },
+        {
+          "text": "Terms & Conditions",
+          "tag": "A",
+          "height": 17,
+          "width": 129.5625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/contact/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/contact/",
+      "title": "Contact Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/contact/",
+      "overflow": false,
+      "h1": [
+        "Contact Us"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "support@calkilo.com",
+          "tag": "A",
+          "height": 18,
+          "width": 152.09375
+        },
+        {
+          "text": "support@calkilo.com",
+          "tag": "A",
+          "height": 17,
+          "width": 491.953125
+        },
+        {
+          "text": "privacy@calkilo.com",
+          "tag": "A",
+          "height": 17,
+          "width": 491.953125
+        },
+        {
+          "text": "Open account deletion page",
+          "tag": "A",
+          "height": 17,
+          "width": 491.953125
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Choose Plan",
+          "tag": "A",
+          "height": 17,
+          "width": 82.75
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Delete Account & Data",
+          "tag": "A",
+          "height": 17,
+          "width": 150
+        },
+        {
+          "text": "Terms & Conditions",
+          "tag": "A",
+          "height": 17,
+          "width": 129.5625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/contact/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/contact/",
+      "title": "تماس با Calkilo",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/contact/",
+      "overflow": false,
+      "h1": [
+        "تماس با ما"
+      ],
+      "brokenImages": [],
+      "smallTargets": [],
+      "violations": []
+    },
+    {
+      "route": "/fa/contact/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/contact/",
+      "title": "تماس با Calkilo",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/contact/",
+      "overflow": false,
+      "h1": [
+        "تماس با ما"
+      ],
+      "brokenImages": [],
+      "smallTargets": [],
+      "violations": []
+    },
+    {
+      "route": "/pricing/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/pricing/",
+      "title": "Calkilo Pricing | Monthly and Yearly Plans",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/pricing/",
+      "overflow": false,
+      "h1": [
+        "Calkilo pricing for monthly and yearly premium plans"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 21,
+          "width": 72.765625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 21,
+          "width": 34.015625
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 21,
+          "width": 65.9375
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 21,
+          "width": 118.53125
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Choose Plan",
+          "tag": "A",
+          "height": 17,
+          "width": 82.75
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Delete Account & Data",
+          "tag": "A",
+          "height": 17,
+          "width": 150
+        },
+        {
+          "text": "Terms & Conditions",
+          "tag": "A",
+          "height": 17,
+          "width": 129.5625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/pricing/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/pricing/",
+      "title": "Calkilo Pricing | Monthly and Yearly Plans",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/pricing/",
+      "overflow": false,
+      "h1": [
+        "Calkilo pricing for monthly and yearly premium plans"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 21,
+          "width": 72.765625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 21,
+          "width": 34.015625
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 21,
+          "width": 65.9375
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 21,
+          "width": 118.53125
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Choose Plan",
+          "tag": "A",
+          "height": 17,
+          "width": 82.75
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Delete Account & Data",
+          "tag": "A",
+          "height": 17,
+          "width": 150
+        },
+        {
+          "text": "Terms & Conditions",
+          "tag": "A",
+          "height": 17,
+          "width": 129.5625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/features/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/features/",
+      "title": "Calkilo Features | AI Calorie Tracking, Macros & Meal Plans",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/features/",
+      "overflow": false,
+      "h1": [
+        "Calkilo features for faster calorie and macro tracking"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 21,
+          "width": 58.109375
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 21,
+          "width": 34.015625
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 21,
+          "width": 65.9375
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 21,
+          "width": 146.5625
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 21,
+          "width": 200.59375
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Choose Plan",
+          "tag": "A",
+          "height": 17,
+          "width": 82.75
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Delete Account & Data",
+          "tag": "A",
+          "height": 17,
+          "width": 150
+        },
+        {
+          "text": "Terms & Conditions",
+          "tag": "A",
+          "height": 17,
+          "width": 129.5625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/features/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/features/",
+      "title": "Calkilo Features | AI Calorie Tracking, Macros & Meal Plans",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/features/",
+      "overflow": false,
+      "h1": [
+        "Calkilo features for faster calorie and macro tracking"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 21,
+          "width": 58.109375
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 21,
+          "width": 34.015625
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 21,
+          "width": 65.9375
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 21,
+          "width": 146.5625
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Choose Plan",
+          "tag": "A",
+          "height": 17,
+          "width": 82.75
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Delete Account & Data",
+          "tag": "A",
+          "height": 17,
+          "width": 150
+        },
+        {
+          "text": "Terms & Conditions",
+          "tag": "A",
+          "height": 17,
+          "width": 129.5625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/faq/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/faq/",
+      "title": "Calkilo FAQ | AI Calorie Tracker Questions Answered",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/faq/",
+      "overflow": false,
+      "h1": [
+        "Frequently Asked Questions About Calkilo"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 21,
+          "width": 72.765625
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 21,
+          "width": 58.109375
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 21,
+          "width": 65.9375
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 21,
+          "width": 147.765625
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 21,
+          "width": 146.5625
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 21,
+          "width": 200.59375
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 21,
+          "width": 118.53125
+        },
+        {
+          "text": "Calorie Counter for Persian Food",
+          "tag": "A",
+          "height": 21,
+          "width": 268.171875
+        },
+        {
+          "text": "AI Meal Planner for Weight Loss",
+          "tag": "A",
+          "height": 21,
+          "width": 260.34375
+        },
+        {
+          "text": "Calkilo vs MyFitnessPal",
+          "tag": "A",
+          "height": 21,
+          "width": 193.140625
+        },
+        {
+          "text": "Uber Eats Nutrition Calculator",
+          "tag": "A",
+          "height": 21,
+          "width": 247.078125
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 17,
+          "width": 45.703125
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/faq/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/faq/",
+      "title": "Calkilo FAQ | AI Calorie Tracker Questions Answered",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/faq/",
+      "overflow": false,
+      "h1": [
+        "Frequently Asked Questions About Calkilo"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 21,
+          "width": 72.765625
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 21,
+          "width": 58.109375
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 21,
+          "width": 65.9375
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 21,
+          "width": 147.765625
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 21,
+          "width": 146.5625
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 21,
+          "width": 118.53125
+        },
+        {
+          "text": "Calkilo vs MyFitnessPal",
+          "tag": "A",
+          "height": 21,
+          "width": 193.140625
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 17,
+          "width": 45.703125
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 94.78125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/calorie-calculator/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/calorie-calculator/",
+      "title": "Calorie Calculator by Goal Date | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/calorie-calculator/",
+      "overflow": false,
+      "h1": [
+        "Daily Calorie Calculator for Your Weight Goal"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "See how AI calorie tracking works",
+          "tag": "A",
+          "height": 16,
+          "width": 612
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 17,
+          "width": 45.703125
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 94.78125
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Account Deletion",
+          "tag": "A",
+          "height": 17,
+          "width": 113.328125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/calorie-calculator/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/calorie-calculator/",
+      "title": "Calorie Calculator by Goal Date | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/calorie-calculator/",
+      "overflow": false,
+      "h1": [
+        "Daily Calorie Calculator for Your Weight Goal"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "See how AI calorie tracking works",
+          "tag": "A",
+          "height": 16,
+          "width": 422.40625
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 17,
+          "width": 45.703125
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 94.78125
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Account Deletion",
+          "tag": "A",
+          "height": 17,
+          "width": 113.328125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/bmi-calculator/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/bmi-calculator/",
+      "title": "Free BMI Calculator & Healthy Weight Range | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/bmi-calculator/",
+      "overflow": false,
+      "h1": [
+        "Know your BMI. Understand the number."
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Review CDC adult BMI categories",
+          "tag": "A",
+          "height": 16,
+          "width": 264
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 17,
+          "width": 45.703125
+        },
+        {
+          "text": "BMI Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 96.46875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 94.78125
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Account Deletion",
+          "tag": "A",
+          "height": 17,
+          "width": 113.328125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/bmi-calculator/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/bmi-calculator/",
+      "title": "Free BMI Calculator & Healthy Weight Range | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/bmi-calculator/",
+      "overflow": false,
+      "h1": [
+        "Know your BMI. Understand the number."
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Review CDC adult BMI categories",
+          "tag": "A",
+          "height": 16,
+          "width": 422.40625
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 17,
+          "width": 45.703125
+        },
+        {
+          "text": "BMI Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 96.46875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 94.78125
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Account Deletion",
+          "tag": "A",
+          "height": 17,
+          "width": 113.328125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/uber-eats-nutrition-calculator/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/uber-eats-nutrition-calculator/",
+      "title": "Uber Eats Nutrition Facts Calculator | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/uber-eats-nutrition-calculator/",
+      "overflow": false,
+      "h1": [
+        "Uber Eats nutrition facts from a share link"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Home",
+          "tag": "A",
+          "height": 17,
+          "width": 39.234375
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 17,
+          "width": 45.703125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 94.78125
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Account Deletion",
+          "tag": "A",
+          "height": 17,
+          "width": 113.328125
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/uber-eats-nutrition-calculator/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/uber-eats-nutrition-calculator/",
+      "title": "Uber Eats Nutrition Facts Calculator | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/uber-eats-nutrition-calculator/",
+      "overflow": false,
+      "h1": [
+        "Uber Eats nutrition facts from a share link"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Home",
+          "tag": "A",
+          "height": 17,
+          "width": 39.234375
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 17,
+          "width": 45.703125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 94.78125
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Account Deletion",
+          "tag": "A",
+          "height": 17,
+          "width": 113.328125
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/food-page-analyze/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/food-page-analyze/",
+      "title": "Food Page Analyzer | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/food-page-analyze/",
+      "overflow": false,
+      "h1": [
+        "Analyze a restaurant food page"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Home",
+          "tag": "A",
+          "height": 17,
+          "width": 39.234375
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 17,
+          "width": 45.703125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 94.78125
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Account Deletion",
+          "tag": "A",
+          "height": 17,
+          "width": 113.328125
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/food-page-analyze/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/food-page-analyze/",
+      "title": "Food Page Analyzer | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/food-page-analyze/",
+      "overflow": false,
+      "h1": [
+        "Analyze a restaurant food page"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Home",
+          "tag": "A",
+          "height": 17,
+          "width": 39.234375
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 17,
+          "width": 45.703125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 94.78125
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Account Deletion",
+          "tag": "A",
+          "height": 17,
+          "width": 113.328125
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/calories/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/calories/",
+      "title": "بانک کالری غذا | جدول ارزش غذایی ۷٬۷۹۳ نمونه و غذاهای ایرانی",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/calories/",
+      "overflow": false,
+      "h1": [
+        "بانک کالری و ارزش غذایی"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "خانه",
+          "tag": "A",
+          "height": 23,
+          "width": 24.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/calories/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/calories/",
+      "title": "بانک کالری غذا | جدول ارزش غذایی ۷٬۷۹۳ نمونه و غذاهای ایرانی",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/calories/",
+      "overflow": false,
+      "h1": [
+        "بانک کالری و ارزش غذایی"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "خانه",
+          "tag": "A",
+          "height": 23,
+          "width": 24.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/calories/pizza/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/calories/pizza/",
+      "title": "کالری پیتزا در ۱۰۰ گرم و هر وعده | کالکیلو",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/calories/pizza/",
+      "overflow": false,
+      "h1": [
+        "کالری پیتزا چقدر است؟"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "خانه",
+          "tag": "A",
+          "height": 23,
+          "width": 24.546875
+        },
+        {
+          "text": "کالری غذاها",
+          "tag": "A",
+          "height": 23,
+          "width": 65.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/calories/pizza/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/calories/pizza/",
+      "title": "کالری پیتزا در ۱۰۰ گرم و هر وعده | کالکیلو",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/calories/pizza/",
+      "overflow": false,
+      "h1": [
+        "کالری پیتزا چقدر است؟"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "خانه",
+          "tag": "A",
+          "height": 23,
+          "width": 24.546875
+        },
+        {
+          "text": "کالری غذاها",
+          "tag": "A",
+          "height": 23,
+          "width": 65.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/calories/ghormeh-sabzi/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/calories/ghormeh-sabzi/",
+      "title": "کالری قورمه سبزی در ۱۰۰ گرم و هر وعده | کالکیلو",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/calories/ghormeh-sabzi/",
+      "overflow": false,
+      "h1": [
+        "کالری قورمه سبزی چقدر است؟"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "خانه",
+          "tag": "A",
+          "height": 23,
+          "width": 24.546875
+        },
+        {
+          "text": "کالری غذاها",
+          "tag": "A",
+          "height": 23,
+          "width": 65.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/calories/ghormeh-sabzi/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/calories/ghormeh-sabzi/",
+      "title": "کالری قورمه سبزی در ۱۰۰ گرم و هر وعده | کالکیلو",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/calories/ghormeh-sabzi/",
+      "overflow": false,
+      "h1": [
+        "کالری قورمه سبزی چقدر است؟"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "خانه",
+          "tag": "A",
+          "height": 23,
+          "width": 24.546875
+        },
+        {
+          "text": "کالری غذاها",
+          "tag": "A",
+          "height": 23,
+          "width": 65.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/calories/category/dairy-eggs/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/calories/category/dairy-eggs/",
+      "title": "کالری شیر، ماست، پنیر و تخم‌مرغ | کالکیلو",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/calories/category/dairy-eggs/",
+      "overflow": false,
+      "h1": [
+        "کالری شیر، ماست، پنیر و تخم‌مرغ"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "خانه",
+          "tag": "A",
+          "height": 23,
+          "width": 24.546875
+        },
+        {
+          "text": "بانک کالری غذا",
+          "tag": "A",
+          "height": 23,
+          "width": 81.703125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/calories/category/dairy-eggs/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/calories/category/dairy-eggs/",
+      "title": "کالری شیر، ماست، پنیر و تخم‌مرغ | کالکیلو",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/calories/category/dairy-eggs/",
+      "overflow": false,
+      "h1": [
+        "کالری شیر، ماست، پنیر و تخم‌مرغ"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "خانه",
+          "tag": "A",
+          "height": 23,
+          "width": 24.546875
+        },
+        {
+          "text": "بانک کالری غذا",
+          "tag": "A",
+          "height": 23,
+          "width": 81.703125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/calories/category/dairy-eggs/page/2/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/calories/category/dairy-eggs/page/2/",
+      "title": "کالری شیر، ماست، پنیر و تخم‌مرغ؛ صفحه ۲ | کالکیلو",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/calories/category/dairy-eggs/page/2/",
+      "overflow": false,
+      "h1": [
+        "کالری شیر، ماست، پنیر و تخم‌مرغ؛ صفحه ۲"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "خانه",
+          "tag": "A",
+          "height": 23,
+          "width": 24.546875
+        },
+        {
+          "text": "بانک کالری غذا",
+          "tag": "A",
+          "height": 23,
+          "width": 81.703125
+        },
+        {
+          "text": "لبنیات و تخم‌مرغ",
+          "tag": "A",
+          "height": 23,
+          "width": 94.625
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/calories/category/dairy-eggs/page/2/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/calories/category/dairy-eggs/page/2/",
+      "title": "کالری شیر، ماست، پنیر و تخم‌مرغ؛ صفحه ۲ | کالکیلو",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/calories/category/dairy-eggs/page/2/",
+      "overflow": false,
+      "h1": [
+        "کالری شیر، ماست، پنیر و تخم‌مرغ؛ صفحه ۲"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "خانه",
+          "tag": "A",
+          "height": 23,
+          "width": 24.546875
+        },
+        {
+          "text": "بانک کالری غذا",
+          "tag": "A",
+          "height": 23,
+          "width": 81.703125
+        },
+        {
+          "text": "لبنیات و تخم‌مرغ",
+          "tag": "A",
+          "height": 23,
+          "width": 94.625
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/calories/reference/applebee-s-9-oz-house-sirloin-steak-169831/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/calories/reference/applebee-s-9-oz-house-sirloin-steak-169831/",
+      "title": "کالری APPLEBEE'S, 9 oz house sirloin steak | USDA 169831",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/calories/reference/applebee-s-9-oz-house-sirloin-steak-169831/",
+      "overflow": false,
+      "h1": [
+        "کالری و ارزش غذایی APPLEBEE'S, 9 oz house sirloin steak"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "خانه",
+          "tag": "A",
+          "height": 23,
+          "width": 24.546875
+        },
+        {
+          "text": "بانک کالری غذا",
+          "tag": "A",
+          "height": 23,
+          "width": 81.703125
+        },
+        {
+          "text": "غذای رستورانی",
+          "tag": "A",
+          "height": 23,
+          "width": 80.09375
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/calories/reference/applebee-s-9-oz-house-sirloin-steak-169831/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/calories/reference/applebee-s-9-oz-house-sirloin-steak-169831/",
+      "title": "کالری APPLEBEE'S, 9 oz house sirloin steak | USDA 169831",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/calories/reference/applebee-s-9-oz-house-sirloin-steak-169831/",
+      "overflow": false,
+      "h1": [
+        "کالری و ارزش غذایی APPLEBEE'S, 9 oz house sirloin steak"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "خانه",
+          "tag": "A",
+          "height": 23,
+          "width": 24.546875
+        },
+        {
+          "text": "بانک کالری غذا",
+          "tag": "A",
+          "height": 23,
+          "width": 81.703125
+        },
+        {
+          "text": "غذای رستورانی",
+          "tag": "A",
+          "height": 23,
+          "width": 80.09375
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/blog/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/blog/",
+      "title": "Calkilo Blog | Nutrition and AI Calorie Tracking Guides",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/blog/",
+      "overflow": false,
+      "h1": [
+        "Calkilo blog"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Choose Plan",
+          "tag": "A",
+          "height": 17,
+          "width": 82.75
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Delete Account & Data",
+          "tag": "A",
+          "height": 17,
+          "width": 150
+        },
+        {
+          "text": "Terms & Conditions",
+          "tag": "A",
+          "height": 17,
+          "width": 129.5625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/blog/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/blog/",
+      "title": "Calkilo Blog | Nutrition and AI Calorie Tracking Guides",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/blog/",
+      "overflow": false,
+      "h1": [
+        "Calkilo blog"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 268
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 268
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 268
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 268
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 268
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Choose Plan",
+          "tag": "A",
+          "height": 17,
+          "width": 82.75
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Delete Account & Data",
+          "tag": "A",
+          "height": 17,
+          "width": 150
+        },
+        {
+          "text": "Terms & Conditions",
+          "tag": "A",
+          "height": 17,
+          "width": 129.5625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/blog/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/blog/",
+      "title": "بلاگ Calkilo | راهنماهای تغذیه و کالری شماری هوش مصنوعی",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/blog/",
+      "overflow": false,
+      "h1": [
+        "بلاگ Calkilo"
+      ],
+      "brokenImages": [],
+      "smallTargets": [],
+      "violations": []
+    },
+    {
+      "route": "/fa/blog/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/blog/",
+      "title": "بلاگ Calkilo | راهنماهای تغذیه و کالری شماری هوش مصنوعی",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/blog/",
+      "overflow": false,
+      "h1": [
+        "بلاگ Calkilo"
+      ],
+      "brokenImages": [],
+      "smallTargets": [],
+      "violations": []
+    },
+    {
+      "route": "/blog/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/blog/",
+      "title": "Calkilo Blog | Nutrition and AI Calorie Tracking Guides",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/blog/",
+      "overflow": false,
+      "h1": [
+        "Calkilo blog"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 324
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Choose Plan",
+          "tag": "A",
+          "height": 17,
+          "width": 82.75
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Delete Account & Data",
+          "tag": "A",
+          "height": 17,
+          "width": 150
+        },
+        {
+          "text": "Terms & Conditions",
+          "tag": "A",
+          "height": 17,
+          "width": 129.5625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/blog/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/blog/",
+      "title": "Calkilo Blog | Nutrition and AI Calorie Tracking Guides",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/blog/",
+      "overflow": false,
+      "h1": [
+        "Calkilo blog"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 268
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 268
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 268
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 268
+        },
+        {
+          "text": "Read article",
+          "tag": "A",
+          "height": 18,
+          "width": 268
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Choose Plan",
+          "tag": "A",
+          "height": 17,
+          "width": 82.75
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Delete Account & Data",
+          "tag": "A",
+          "height": 17,
+          "width": 150
+        },
+        {
+          "text": "Terms & Conditions",
+          "tag": "A",
+          "height": 17,
+          "width": 129.5625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/photo-calorie-calculator/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/photo-calorie-calculator/",
+      "title": "کالری شمار با عکس رایگان | محاسبه کالری غذا با هوش مصنوعی - Calkilo",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/photo-calorie-calculator/",
+      "overflow": false,
+      "h1": [
+        "کالری شمار با عکس رایگان"
+      ],
+      "brokenImages": [],
+      "smallTargets": [],
+      "violations": []
+    },
+    {
+      "route": "/fa/photo-calorie-calculator/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/photo-calorie-calculator/",
+      "title": "کالری شمار با عکس رایگان | محاسبه کالری غذا با هوش مصنوعی - Calkilo",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/photo-calorie-calculator/",
+      "overflow": false,
+      "h1": [
+        "کالری شمار با عکس رایگان"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "داده USDA برای برنج پخته",
+          "tag": "A",
+          "height": 19,
+          "width": 122.34375
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/privacy-policy/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/privacy-policy/",
+      "title": "Calkilo Privacy Policy",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/privacy-policy/",
+      "overflow": false,
+      "h1": [
+        "Privacy Policy"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Choose Plan",
+          "tag": "A",
+          "height": 17,
+          "width": 82.75
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Delete Account & Data",
+          "tag": "A",
+          "height": 17,
+          "width": 150
+        },
+        {
+          "text": "Terms & Conditions",
+          "tag": "A",
+          "height": 17,
+          "width": 129.5625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 94.78125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/privacy-policy/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/privacy-policy/",
+      "title": "Calkilo Privacy Policy",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/privacy-policy/",
+      "overflow": false,
+      "h1": [
+        "Privacy Policy"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Choose Plan",
+          "tag": "A",
+          "height": 17,
+          "width": 82.75
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Delete Account & Data",
+          "tag": "A",
+          "height": 17,
+          "width": 150
+        },
+        {
+          "text": "Terms & Conditions",
+          "tag": "A",
+          "height": 17,
+          "width": 129.5625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 94.78125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/account-deletion/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/account-deletion/",
+      "title": "Request Account & Data Deletion | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/account-deletion/",
+      "overflow": false,
+      "h1": [
+        "Request Account & Data Deletion"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 18,
+          "width": 97.59375
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 18,
+          "width": 56.09375
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Choose Plan",
+          "tag": "A",
+          "height": 17,
+          "width": 82.75
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Delete Account & Data",
+          "tag": "A",
+          "height": 17,
+          "width": 150
+        },
+        {
+          "text": "Terms & Conditions",
+          "tag": "A",
+          "height": 17,
+          "width": 129.5625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 94.78125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/account-deletion/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/account-deletion/",
+      "title": "Request Account & Data Deletion | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/account-deletion/",
+      "overflow": false,
+      "h1": [
+        "Request Account & Data Deletion"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 18,
+          "width": 97.59375
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 18,
+          "width": 56.09375
+        },
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 17,
+          "width": 57.625
+        },
+        {
+          "text": "Choose Plan",
+          "tag": "A",
+          "height": 17,
+          "width": 82.75
+        },
+        {
+          "text": "Blog",
+          "tag": "A",
+          "height": 17,
+          "width": 29.671875
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 117.5
+        },
+        {
+          "text": "Privacy Policy",
+          "tag": "A",
+          "height": 17,
+          "width": 91.546875
+        },
+        {
+          "text": "Terms of Service",
+          "tag": "A",
+          "height": 17,
+          "width": 111.140625
+        },
+        {
+          "text": "Delete Account & Data",
+          "tag": "A",
+          "height": 17,
+          "width": 150
+        },
+        {
+          "text": "Terms & Conditions",
+          "tag": "A",
+          "height": 17,
+          "width": 129.5625
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 17,
+          "width": 27.53125
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 17,
+          "width": 52.546875
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 116.78125
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 17,
+          "width": 160.21875
+        },
+        {
+          "text": "Macro Tracker",
+          "tag": "A",
+          "height": 17,
+          "width": 94.78125
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/dark/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/dark/",
+      "title": "AI Calorie Tracker & Photo Food Calorie Counter | Calkilo | Dark Theme",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/",
+      "overflow": false,
+      "h1": [
+        "AI Calorie Tracker for Food Photos"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 23,
+          "width": 84.75
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 23,
+          "width": 69.40625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 23,
+          "width": 40.546875
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 23,
+          "width": 76.90625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "About Calkilo",
+          "tag": "A",
+          "height": 23,
+          "width": 129.125
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 23,
+          "width": 176.0625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 23,
+          "width": 175.265625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 312
+        },
+        {
+          "text": "Photo Calorie Calculator",
+          "tag": "A",
+          "height": 23,
+          "width": 237.71875
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/dark/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/dark/",
+      "title": "AI Calorie Tracker & Photo Food Calorie Counter | Calkilo | Dark Theme",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/",
+      "overflow": false,
+      "h1": [
+        "AI Calorie Tracker for Food Photos"
+      ],
+      "brokenImages": [],
+      "smallTargets": [
+        {
+          "text": "Features",
+          "tag": "A",
+          "height": 23,
+          "width": 84.75
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "Pricing",
+          "tag": "A",
+          "height": 23,
+          "width": 69.40625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "FAQ",
+          "tag": "A",
+          "height": 23,
+          "width": 40.546875
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.609375
+        },
+        {
+          "text": "Contact",
+          "tag": "A",
+          "height": 23,
+          "width": 76.90625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "About Calkilo",
+          "tag": "A",
+          "height": 23,
+          "width": 129.125
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.609375
+        },
+        {
+          "text": "Calorie Calculator",
+          "tag": "A",
+          "height": 23,
+          "width": 176.0625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "AI Calorie Tracker",
+          "tag": "A",
+          "height": 23,
+          "width": 175.265625
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.59375
+        },
+        {
+          "text": "Read guide",
+          "tag": "A",
+          "height": 18,
+          "width": 197.609375
+        }
+      ],
+      "violations": []
+    },
+    {
+      "route": "/fa/dark/",
+      "width": 390,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/dark/",
+      "title": "کالری شمار آنلاین غذا با دانلود رایگان | کالکیلو | حالت تیره",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/",
+      "overflow": false,
+      "h1": [
+        "کالری شمار آنلاین برای غذای روزانه"
+      ],
+      "brokenImages": [],
+      "smallTargets": [],
+      "violations": []
+    },
+    {
+      "route": "/fa/dark/",
+      "width": 1440,
+      "status": 200,
+      "finalURL": "https://calkilo.com/fa/dark/",
+      "title": "کالری شمار آنلاین غذا با دانلود رایگان | کالکیلو | حالت تیره",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/",
+      "overflow": false,
+      "h1": [
+        "کالری شمار آنلاین برای غذای روزانه"
+      ],
+      "brokenImages": [],
+      "smallTargets": [],
+      "violations": []
+    }
+  ],
+  "errors": [],
+  "interactions": [
+    {
+      "name": "Mobile menu opens and Escape restores focus",
+      "passed": true
+    },
+    {
+      "name": "Download anchor clears fixed header",
+      "passed": true
+    },
+    {
+      "name": "Language switch sets Persian RTL",
+      "passed": true
+    },
+    {
+      "name": "Food search finds dish",
+      "passed": true
+    },
+    {
+      "name": "Persian portion digits accepted",
+      "passed": true
+    },
+    {
+      "name": "Negative portion rejected",
+      "passed": true
+    },
+    {
+      "name": "BMI calculation 68 kg / 170 cm",
+      "passed": true
+    },
+    {
+      "name": "Calorie wizard completes",
+      "passed": true
+    },
+    {
+      "name": "Invalid URL rejected without analysis request",
+      "passed": true
+    },
+    {
+      "name": "320px overflow /",
+      "passed": true
+    },
+    {
+      "name": "320px overflow /fa/",
+      "passed": true
+    },
+    {
+      "name": "320px overflow /ar/",
+      "passed": true
+    },
+    {
+      "name": "320px overflow /fa/calories/",
+      "passed": true
+    },
+    {
+      "name": "320px overflow /fa/calories/category/dairy-eggs/",
+      "passed": true
+    },
+    {
+      "name": "320px overflow /calorie-calculator/",
+      "passed": true
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "date": "2026-09-17T17:42:03.893Z",
+  "base": "https://calkilo.com",
+  "browser": "152.0.7977.84",
+  "note": "Live Cloudflare edge pinned to current DNS IP to avoid stale local DNS; analytics blocked; reduced motion",
+  "matrix": [],
+  "errors": [],
+  "interactions": [
+    {
+      "name": "Mobile menu opens and Escape restores focus",
+      "passed": true
+    },
+    {
+      "name": "Download anchor clears fixed header",
+      "passed": true
+    },
+    {
+      "name": "Language switch sets Persian RTL",
+      "passed": true
+    },
+    {
+      "name": "Food search finds dish",
+      "passed": true
+    },
+    {
+      "name": "Persian portion digits accepted",
+      "passed": true
+    },
+    {
+      "name": "Negative portion rejected",
+      "passed": true
+    },
+    {
+      "name": "BMI calculation 68 kg / 170 cm",
+      "passed": true
+    },
+    {
+      "name": "Calorie wizard completes",
+      "passed": true
+    },
+    {
+      "name": "Invalid URL rejected without analysis request",
+      "passed": true
+    },
+    {
+      "name": "320px overflow /",
+      "passed": true
+    },
+    {
+      "name": "320px overflow /fa/",
+      "passed": true
+    },
+    {
+      "name": "320px overflow /ar/",
+      "passed": true
+    },
+    {
+      "name": "320px overflow /fa/calories/",
+      "passed": true
+    },
+    {
+      "name": "320px overflow /fa/calories/category/dairy-eggs/",
+      "passed": true
+    },
+    {
+      "name": "320px overflow /calorie-calculator/",
+      "passed": true
+    }
+  ]
+}
