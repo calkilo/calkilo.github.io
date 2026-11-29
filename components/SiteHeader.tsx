@@ -66,13 +66,13 @@ export default function SiteHeader({
       if (!event.currentTarget.contains(event.relatedTarget as Node)) setMenuOpen(false)
     }} className={`lp-topbar${isScrolled ? ' is-scrolled' : ''}`}>
       <div className="lp-container lp-topbar-inner">
-        <Link className="lp-logo" href={homeHref} aria-label={homeAriaLabel}>
+        <Link prefetch={false} className="lp-logo" href={homeHref} aria-label={homeAriaLabel}>
           <BrandLogo />
         </Link>
 
         <nav className="lp-nav" aria-label={navAriaLabel}>
           {navigationItems.map((item) => (
-            <Link
+            <Link prefetch={false}
               key={item.key}
               href={item.href}
               className={item.isActive ? 'is-active' : undefined}
@@ -87,7 +87,7 @@ export default function SiteHeader({
           <button ref={menuButton} className="lp-menu-toggle" type="button" aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(!menuOpen)}>
             {language === 'fa' ? (menuOpen ? 'بستن' : 'منو') : (menuOpen ? 'Close' : 'Menu')}
           </button>
-          <Link className="lp-btn lp-btn--solid" href={ctaHref}>
+          <Link prefetch={false} className="lp-btn lp-btn--solid" href={ctaHref}>
             {language === 'fa' ? 'دانلود کالکیلو' : ctaLabel}
           </Link>
           <label className="lp-lang" aria-label={languageLabel}>
@@ -118,7 +118,7 @@ export default function SiteHeader({
         </div>
       </div>
       <nav id="mobile-navigation" className="lp-mobile-nav" hidden={!menuOpen} aria-label={language === 'fa' ? 'ناوبری موبایل' : navAriaLabel}>
-        {navigationItems.map(item => <Link key={item.key} href={item.href} onClick={closeMenu}>{item.label}</Link>)}
+        {navigationItems.map(item => <Link prefetch={false} key={item.key} href={item.href} onClick={closeMenu}>{item.label}</Link>)}
       </nav>
     </header>
   )

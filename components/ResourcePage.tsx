@@ -1,3 +1,5 @@
+import { getLocalizedResourceLinks } from "../lib/resource-links"
+import { assetUrl } from "../lib/assets"
 import StoreLogo from './StoreLogo'
 import Link from 'next/link'
 import PersianSample from './PersianSample'
@@ -16,9 +18,6 @@ import {
   toLocalizedPath,
 } from '../lib/site-language'
 import {
-  getLocalizedResourceLinks,
-  getResourceAlternateLanguages,
-  getResourcePathForLanguage,
   type ResourcePageDefinition,
   type ResourcePageKey,
 } from '../lib/resource-pages'
@@ -32,6 +31,7 @@ interface ResourcePageProps {
   page: ResourcePageDefinition
   pageKey?: ResourcePageKey
   lang?: string
+  alternateLanguages?: Array<{ lang: SiteLanguage; path: string }>
 }
 
 const PRODUCT_PROOF_COPY = {
@@ -61,7 +61,7 @@ const PRODUCT_PROOF_COPY = {
   },
 } as const
 
-export default function ResourcePage({ page, pageKey, lang }: ResourcePageProps) {
+export default function ResourcePage({ page, pageKey, lang, alternateLanguages }: ResourcePageProps) {
   const router = useRouter()
   const language = page.language ?? normalizeSiteLanguage(lang) ?? DEFAULT_LANGUAGE
   const languageDisplayFontFamily = LANGUAGE_DISPLAY_FONT_FAMILIES[language]
@@ -71,7 +71,6 @@ export default function ResourcePage({ page, pageKey, lang }: ResourcePageProps)
   const localizedResourceLinks = getLocalizedResourceLinks(language)
   const androidStoreLinks = getAndroidStoreLinks(language)
   const storeSameAs = getStoreSameAs(language)
-  const alternateLanguages = pageKey ? getResourceAlternateLanguages(pageKey) : undefined
   const isItalianTracker = language === 'it' && pageKey === 'ai-calorie-tracker'
   const isItalianGuide = language === 'it' && (isItalianTracker || pageKey === 'photo-calorie-calculator')
   const proofCopy = isItalianTracker ? {
@@ -216,7 +215,7 @@ export default function ResourcePage({ page, pageKey, lang }: ResourcePageProps)
   ] as const
 
   const handleLanguageChange = (nextLanguage: SiteLanguage) => {
-    const nextPath = pageKey ? getResourcePathForLanguage(pageKey, nextLanguage) : null
+    const nextPath = alternateLanguages?.find(alternate => alternate.lang === nextLanguage)?.path
 
     void router.push(nextPath ?? toLocalizedPath('/', nextLanguage))
   }
@@ -265,9 +264,10 @@ export default function ResourcePage({ page, pageKey, lang }: ResourcePageProps)
               <h1>{page.heading}</h1>
               <p>{page.intro}</p>
               {language === 'fa' && <p>تحلیل عکس داخل اپ انجام می‌شود. دانلود رایگان؛ دارای خرید درون‌برنامه‌ای.</p>}
+              {language === 'fa' && <p><Link prefetch={false} href="/fa/#online-calorie-counter">محاسبه آنلاین کالری غذا بدون نصب؛ بر اساس وزن غذا ←</Link></p>}
               {isItalianGuide && <>
                 <p>Download gratuito su iPhone e Android; acquisti in-app. L’analisi delle foto avviene nell’app e richiede internet. Verifica scansioni disponibili, crediti e abbonamenti prima dell’uso.</p>
-                <p><Link href={isItalianTracker ? '/it/photo-calorie-calculator/' : '/it/ai-calorie-tracker/'}>
+                <p><Link prefetch={false} href={isItalianTracker ? '/it/photo-calorie-calculator/' : '/it/ai-calorie-tracker/'}>
                   {isItalianTracker ? 'Vuoi stimare un singolo pasto? Leggi la guida alle calorie da foto.' : 'Vuoi seguire tutta la giornata? Scopri il diario alimentare e le macro.'}
                 </Link></p>
               </>}
@@ -303,9 +303,9 @@ export default function ResourcePage({ page, pageKey, lang }: ResourcePageProps)
               <h2>مثال‌های آموزشی برای بررسی تخمین</h2>
               <p>این مثال‌ها نمایشی‌اند و نتیجه آزمایش دقت یا خروجی واقعی اپ نیستند.</p>
               <ul>
-                <li><Link href="/fa/examples/kebab-scan/">کباب و برنج: بررسی برنج و چربی غذا</Link></li>
-                <li><Link href="/fa/examples/pizza-scan/">پیتزا: بررسی اندازه برش و پنیر</Link></li>
-                <li><Link href="/fa/examples/burger-scan/">برگر: بررسی نان، سس و مخلفات</Link></li>
+                <li><Link prefetch={false} href="/fa/examples/kebab-scan/">کباب و برنج: بررسی برنج و چربی غذا</Link></li>
+                <li><Link prefetch={false} href="/fa/examples/pizza-scan/">پیتزا: بررسی اندازه برش و پنیر</Link></li>
+                <li><Link prefetch={false} href="/fa/examples/burger-scan/">برگر: بررسی نان، سس و مخلفات</Link></li>
               </ul>
             </section>}
             <section className="lp-resource-card-grid">
@@ -330,10 +330,12 @@ export default function ResourcePage({ page, pageKey, lang }: ResourcePageProps)
               </div>
               <div className="lp-resource-proof-visual">
                 <Image
-                  src="/assets/hero-main.png"
+                  src={assetUrl("/assets/hero-main.webp")}
+                  loading="lazy"
+                  sizes="(max-width: 760px) calc(100vw - 48px), 520px"
                   alt={language === 'it' ? 'Illustrazione di Calkilo per il controllo di pasti e calorie' : 'Example of a clear food photo for calorie estimation'}
                   width={760}
-                  height={571}
+                  height={480}
                 />
                 <div className="lp-resource-proof-result">
                   <strong>{proofCopy.result}</strong>
@@ -382,7 +384,7 @@ export default function ResourcePage({ page, pageKey, lang }: ResourcePageProps)
                 {relatedPages.map((resource) => (
                   <article key={resource.href} className="lp-resource-related-card">
                     <h3>
-                      <Link href={resource.href}>{resource.label}</Link>
+                      <Link prefetch={false} href={resource.href}>{resource.label}</Link>
                     </h3>
                     <p>{resource.description}</p>
                   </article>

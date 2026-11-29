@@ -46,7 +46,7 @@ export default function SiteFooter({
     <footer className="lp-footer" id={id}>
       <div className="lp-container lp-footer-grid">
         <section>
-          <Link className="lp-logo" href={homeHref} aria-label={homeAriaLabel}>
+          <Link prefetch={false} className="lp-logo" href={homeHref} aria-label={homeAriaLabel}>
             <BrandLogo />
           </Link>
           <p>{description}</p>
@@ -68,7 +68,7 @@ export default function SiteFooter({
             <ul>
               {section.links.map((link) => (
                 <li key={link.label}>
-                  <Link href={link.href}>{link.label}</Link>
+                  <Link prefetch={false} href={link.href}>{link.label}</Link>
                 </li>
               ))}
             </ul>

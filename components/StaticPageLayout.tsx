@@ -1,7 +1,7 @@
 import { useRouter } from 'next/router'
 import { type CSSProperties, type ReactNode } from 'react'
 import { getBlogCopy } from '../lib/blog-copy'
-import { RESOURCE_LINKS } from '../lib/resource-pages'
+import { RESOURCE_LINKS } from '../lib/resource-links'
 import { translateStaticPageText } from '../lib/static-page-translations'
 import {
   buildAlternateLanguagePaths,

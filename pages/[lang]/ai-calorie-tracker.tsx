@@ -1,39 +1,24 @@
-import { GetStaticPaths, GetStaticProps } from 'next'
-import ResourcePage from '../../components/ResourcePage'
-import { getResourceLocalizedLanguages, getResourcePage } from '../../lib/resource-pages'
-import { normalizeSiteLanguage } from '../../lib/site-language'
+import type { GetStaticPaths, GetStaticProps, InferGetStaticPropsType } from "next"
+import ResourcePage from "../../components/ResourcePage"
+import { getResourcePage, getResourceAlternateLanguages, getResourceLocalizedLanguages, type ResourcePageDefinition } from "../../lib/resource-pages"
+import { normalizeSiteLanguage, type SiteLanguage } from "../../lib/site-language"
 
-export const getStaticPaths: GetStaticPaths = async () => {
-  const paths = getResourceLocalizedLanguages('ai-calorie-tracker').map((lang) => ({
-    params: { lang },
-  }))
-
-  return {
-    paths,
-    fallback: false,
-  }
+interface Props {
+  lang: SiteLanguage
+  page: ResourcePageDefinition
+  alternateLanguages: Array<{ lang: SiteLanguage; path: string }>
 }
 
-export const getStaticProps: GetStaticProps = async ({ params }) => {
-  return {
-    props: {
-      lang: params?.lang || 'en',
-    },
-  }
+export const getStaticPaths: GetStaticPaths = async () => ({
+  paths: getResourceLocalizedLanguages("ai-calorie-tracker").map(lang => ({ params: { lang } })),
+  fallback: false,
+})
+
+export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
+  const lang = normalizeSiteLanguage(params?.lang)
+  return { props: { lang, page: getResourcePage("ai-calorie-tracker", lang), alternateLanguages: getResourceAlternateLanguages("ai-calorie-tracker") } }
 }
 
-interface LocalizedResourcePageProps {
-  lang?: string
-}
-
-export default function LocalizedAiCalorieTrackerPage({ lang }: LocalizedResourcePageProps) {
-  const language = normalizeSiteLanguage(lang)
-
-  return (
-    <ResourcePage
-      page={getResourcePage('ai-calorie-tracker', language)}
-      pageKey="ai-calorie-tracker"
-      lang={language}
-    />
-  )
+export default function Page(props: InferGetStaticPropsType<typeof getStaticProps>) {
+  return <ResourcePage {...props} pageKey="ai-calorie-tracker" />
 }

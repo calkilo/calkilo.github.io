@@ -1,6 +1,6 @@
 import { useRouter } from 'next/router'
 import { type CSSProperties, type FormEvent, type ReactNode, useState } from 'react'
-import { RESOURCE_LINKS } from '../lib/resource-pages'
+import { RESOURCE_LINKS } from '../lib/resource-links'
 import {
   LANGUAGE_DISPLAY_FONT_FAMILIES,
   LANGUAGE_FONT_FAMILIES,

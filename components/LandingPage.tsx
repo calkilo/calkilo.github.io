@@ -6,7 +6,7 @@ import { useRouter } from 'next/router'
 import { useCallback, useEffect, useMemo, useState, type CSSProperties, type ImgHTMLAttributes } from 'react'
 import { APP_STORE_URL, getAndroidStoreLinks, getStoreSameAs, GOOGLE_PLAY_URL } from '../lib/app-links'
 import { type BlogListStatus, type BlogPost } from '../lib/blog'
-import { getLocalizedResourceLinks } from '../lib/resource-pages'
+import { getLocalizedResourceLinks } from '../lib/resource-links'
 import { SITE_URL } from '../lib/seo'
 import { CORE_SITE_LINKS, ENGLISH_POPULAR_PAGE_LINKS, type SitePageLink } from '../lib/site-pages'
 import { CALKILO_PRICING, getUsdPricingDisplay, PRICING_FAQ_ANSWER } from '../lib/pricing'
@@ -84,7 +84,7 @@ const FIGMA_ASSETS = {
   integrationFitbit: '/assets/Fitbit.png',
   integrationSamsungHealth: '/assets/Samsung%20Health.png',
   headetLogo: '/assets/header-logo.png',
-  AppStore:'/assets/appstore.png',
+  AppStore:'/assets/appstore.svg',
   GooglePlay: '/assets/google-play.png',
 } as const
 

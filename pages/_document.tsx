@@ -35,8 +35,8 @@ export default class AppDocument extends Document<AppDocumentProps> {
       <Html lang={language} dir={direction}>
         <Head>
           <meta name="color-scheme" content="light dark" />
-          {language === 'fa' && <link rel="preload" href={assetUrl('/fonts/vazir/Vazir-Regular.woff2')} as="font" type="font/woff2" crossOrigin="anonymous" />}
-          {language === 'fa' && <link rel="preload" href={assetUrl('/fonts/vazir/Vazir-Bold.woff2')} as="font" type="font/woff2" crossOrigin="anonymous" />}
+          {language === 'fa' && <link rel="preload" href={assetUrl('/fonts/vazir/Vazir-Regular-web.woff2')} as="font" type="font/woff2" crossOrigin="anonymous" />}
+          {language === 'fa' && <link rel="preload" href={assetUrl('/fonts/vazir/Vazir-Bold-web.woff2')} as="font" type="font/woff2" crossOrigin="anonymous" />}
         </Head>
         <body>
           <Main />

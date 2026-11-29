@@ -21,7 +21,7 @@ export default function BlogCard({ language, post, priority = false, variant = '
 
   return (
     <article className={`lp-blog-card lp-blog-card--${variant}`}>
-      <Link className="lp-blog-card-media" href={detailPath} aria-label={`${copy.readArticle}: ${post.title}`}>
+      <Link className="lp-blog-card-media" href={detailPath} aria-label={`Calkilo — ${post.is_featured ? `${copy.featured}: ` : ''}${copy.readArticle}: ${post.title}`}>
         <BlogImage alt={imageAlt} className="lp-blog-card-image" loading={priority ? 'eager' : 'lazy'} src={post.image_url} />
         {post.is_featured ? <span className="lp-blog-featured">{copy.featured}</span> : null}
       </Link>

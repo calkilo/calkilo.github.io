@@ -4749,7 +4749,7 @@ html { scroll-behavior: auto; }
  .lp-page[lang='fa'] .lp-topbar .lp-brand-mark-icon { background: #f5f8ef; border-radius: 8px; padding: 2px; }
 }
 .lp-brand-mark-icon { background: #f5f8ef; border-radius: 8px; padding: 2px; }
-.lp-page[lang='fa'] .lp-topbar .lp-brand-text span:last-child { color: #087938; }
+.lp-page[lang='fa'] .lp-topbar .lp-brand-text span:last-child { color: var(--lp-accent-text); }
 
 .lp-page[lang='fa'] .lp-footer { background: #13261b; color: #edf4eb; }
 .lp-page[lang='fa'] .lp-footer a, .lp-page[lang='fa'] .lp-footer .lp-logo { color: #edf4eb; }

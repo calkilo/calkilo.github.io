@@ -1,4 +1,4 @@
-import { GUIDE_LINKS } from './resource-pages'
+import { GUIDE_LINKS } from './resource-links'
 
 export interface SitePageLink {
   href: string

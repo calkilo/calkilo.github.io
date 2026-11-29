@@ -1,6 +1,11 @@
-import ResourcePage from '../components/ResourcePage'
-import { RESOURCE_PAGES } from '../lib/resource-pages'
+import type { InferGetStaticPropsType } from "next"
+import ResourcePage from "../components/ResourcePage"
+import { getResourcePage, getResourceAlternateLanguages } from "../lib/resource-pages"
 
-export default function MacroTrackerPage() {
-  return <ResourcePage page={RESOURCE_PAGES['macro-tracker']} pageKey="macro-tracker" />
+export function getStaticProps() {
+  return { props: { page: getResourcePage("macro-tracker"), alternateLanguages: getResourceAlternateLanguages("macro-tracker") } }
+}
+
+export default function Page(props: InferGetStaticPropsType<typeof getStaticProps>) {
+  return <ResourcePage {...props} pageKey="macro-tracker" />
 }

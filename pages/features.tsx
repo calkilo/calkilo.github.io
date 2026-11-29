@@ -1,7 +1,7 @@
 import Link from 'next/link'
 import StaticPageLayout from '../components/StaticPageLayout'
 import { APP_STORE_URL, GOOGLE_PLAY_URL } from '../lib/app-links'
-import { GUIDE_LINKS } from '../lib/resource-pages'
+import { GUIDE_LINKS } from '../lib/resource-links'
 import { SITE_URL } from '../lib/seo'
 import { CORE_SITE_LINKS } from '../lib/site-pages'
 

@@ -1,39 +1,24 @@
-import { GetStaticPaths, GetStaticProps } from 'next'
-import ResourcePage from '../../components/ResourcePage'
-import { getResourceLocalizedLanguages, getResourcePage } from '../../lib/resource-pages'
-import { normalizeSiteLanguage } from '../../lib/site-language'
+import type { GetStaticPaths, GetStaticProps, InferGetStaticPropsType } from "next"
+import ResourcePage from "../../components/ResourcePage"
+import { getResourcePage, getResourceAlternateLanguages, getResourceLocalizedLanguages, type ResourcePageDefinition } from "../../lib/resource-pages"
+import { normalizeSiteLanguage, type SiteLanguage } from "../../lib/site-language"
 
-export const getStaticPaths: GetStaticPaths = async () => {
-  const paths = getResourceLocalizedLanguages('photo-calorie-calculator').map((lang) => ({
-    params: { lang },
-  }))
-
-  return {
-    paths,
-    fallback: false,
-  }
+interface Props {
+  lang: SiteLanguage
+  page: ResourcePageDefinition
+  alternateLanguages: Array<{ lang: SiteLanguage; path: string }>
 }
 
-export const getStaticProps: GetStaticProps = async ({ params }) => {
-  return {
-    props: {
-      lang: params?.lang || 'en',
-    },
-  }
+export const getStaticPaths: GetStaticPaths = async () => ({
+  paths: getResourceLocalizedLanguages("photo-calorie-calculator").map(lang => ({ params: { lang } })),
+  fallback: false,
+})
+
+export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
+  const lang = normalizeSiteLanguage(params?.lang)
+  return { props: { lang, page: getResourcePage("photo-calorie-calculator", lang), alternateLanguages: getResourceAlternateLanguages("photo-calorie-calculator") } }
 }
 
-interface LocalizedResourcePageProps {
-  lang?: string
-}
-
-export default function LocalizedPhotoCalorieCalculatorPage({ lang }: LocalizedResourcePageProps) {
-  const language = normalizeSiteLanguage(lang)
-
-  return (
-    <ResourcePage
-      page={getResourcePage('photo-calorie-calculator', language)}
-      pageKey="photo-calorie-calculator"
-      lang={language}
-    />
-  )
+export default function Page(props: InferGetStaticPropsType<typeof getStaticProps>) {
+  return <ResourcePage {...props} pageKey="photo-calorie-calculator" />
 }

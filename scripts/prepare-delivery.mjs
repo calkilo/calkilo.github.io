@@ -31,13 +31,20 @@ async function walk(dir) {
         }
       }
     }
+    // Generate compact display assets while retaining the original/social images.
+    if (path === 'public/assets/hero-main.png' || path === 'public/assets/stores/myket.png') {
+      const result = await sharp(buffer).resize({ width: path.endsWith('myket.png') ? 80 : 760, withoutEnlargement: true }).webp({ quality: 76, effort: 5 }).toBuffer({ resolveWithObject: true })
+      const optimizedFile = `${hash(result.data)}.webp`
+      await writeFile(`${assetRoot}/versioned/${optimizedFile}`, result.data)
+      assets[('/' + path.slice(7)).replace(/\.png$/, '.webp')] = { url: `/assets/versioned/${optimizedFile}`, width: result.info.width, height: result.info.height }
+    }
     const file=`${hash(buffer)}${extname(path).toLowerCase()}`
     await writeFile(`${assetRoot}/versioned/${file}`,buffer)
     assets['/'+path.slice(7).replaceAll(' ','%20')]={url:`/assets/versioned/${file}`,...(width?{width,height}:{})}
     // The hero is discovered in the document head. Supply smaller AVIF variants
     // at every existing responsive width without changing the layout dimensions.
     if (/^9d9b949.*\.webp$/.test(entry.name)) {
-      const avif = await sharp(path).avif({ quality: 55, effort: 5 }).toBuffer()
+      const avif = await sharp(path).avif({ quality: 45, effort: 6 }).toBuffer()
       const avifFile = `${hash(avif)}.avif`
       await writeFile(`${assetRoot}/versioned/${avifFile}`, avif)
       assets[('/'+path.slice(7)).replace(/\.webp$/, '.avif')] = { url: `/assets/versioned/${avifFile}`, width, height }
@@ -47,7 +54,7 @@ async function walk(dir) {
 await walk(assetRoot)
 await walk('public/fonts')
 await writeFile('data/asset-manifest.json',JSON.stringify(assets)+'\n')
-await writeFile('styles/delivery-fonts.css', [400,700].map(weight => `@font-face { font-family: Vazir; src: url('${assets[`/fonts/vazir/Vazir-${weight === 400 ? 'Regular' : 'Bold'}.woff2`].url}') format('woff2'); font-style: normal; font-weight: ${weight}; font-display: swap; }`).join('\n')+'\n')
+await writeFile('styles/delivery-fonts.css', [400,700].map(weight => `@font-face { font-family: Vazir; src: url('${assets[`/fonts/vazir/Vazir-${weight === 400 ? 'Regular' : 'Bold'}-web.woff2`].url}') format('woff2'); font-style: normal; font-weight: ${weight}; font-display: swap; }`).join('\n')+'\n')
 
 const {foods}=JSON.parse(await readFile('public/data/usda-foods.json','utf8'))
 const categories=[...new Set(foods.map(f=>f.category))]
