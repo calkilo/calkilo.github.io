@@ -1,0 +1,10 @@
+[Unit]
+Description=Reclaim old unused Docker images and check disk headroom
+After=docker.service
+
+[Service]
+Type=oneshot
+ExecStart=/usr/local/sbin/calkilo-image-maintenance
+TimeoutStartSec=10min
+Nice=10
+IOSchedulingClass=idle

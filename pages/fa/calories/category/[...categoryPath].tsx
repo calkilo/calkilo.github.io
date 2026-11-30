@@ -3,7 +3,7 @@ import Link from 'next/link'
 import StaticPageLayout from '../../../../components/StaticPageLayout'
 import FoodBreadcrumbs from '../../../../components/FoodBreadcrumbs'
 import { getCategoryPages, getCategoryFoods, referenceCategories } from '../../../../lib/food-reference-server'
-import { FOOD_CATEGORY_PAGE_SIZE, foodCategoryPath, referenceFoodPath } from '../../../../lib/food-reference-routes.mjs'
+import { FOOD_CATEGORY_PAGE_SIZE, foodCategoryPath, isIndexableFoodCategory, referenceFoodPath } from '../../../../lib/food-reference-routes.mjs'
 import { foodDisplayName, foodBreadcrumbSchema, formatFoodNumber as format } from '../../../../lib/food-seo'
 import type { ReferenceFood } from '../../../../lib/food-reference'
 import { SITE_URL } from '../../../../lib/seo'
@@ -20,12 +20,13 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
 }
 export default function FoodCategoryPage({ category,page,foods }: Props) {
   const path = foodCategoryPath(category.slug,page)
+  const isIndexable = page === 1 && isIndexableFoodCategory(category.slug)
   const pages = Math.ceil(category.count/FOOD_CATEGORY_PAGE_SIZE)
   const heading = `${category.title}${page>1 ? `؛ صفحه ${format(page)}` : ''}`
   const description = `${format(category.count)} نمونه در گروه ${category.name}؛ صفحه ${format(page)} از ${format(pages)}. کالری و پروتئین در ۱۰۰ گرم، جدول ارزش غذایی و محاسبه وزن هر غذا با منبع USDA.`
   const breadcrumbs = [{name:'خانه',path:'/fa/'},{name:'بانک کالری غذا',path:'/fa/calories/'},{name:category.name,path:foodCategoryPath(category.slug)},...(page>1 ? [{name:`صفحه ${format(page)}`,path}] : [])]
   const pageNumbers = Array.from({ length:pages },(_,i)=>i+1)
-  return <StaticPageLayout lang="fa" hasLocalizedVersions={false} path={path.slice(3)} title={`${heading} | کالکیلو`} heading={heading} description={description} intro={description} jsonLd={[
+  return <StaticPageLayout lang="fa" hasLocalizedVersions={false} noindex={!isIndexable} path={path.slice(3)} title={`${heading} | کالکیلو`} heading={heading} description={description} intro={description} jsonLd={[
     foodBreadcrumbSchema(breadcrumbs),
     { '@context':'https://schema.org', '@type':'CollectionPage', name:heading, url:`${SITE_URL}${path}`, inLanguage:'fa', mainEntity:{ '@type':'ItemList', numberOfItems:foods.length, itemListElement:foods.map((food,i)=>({ '@type':'ListItem', position:(page-1)*FOOD_CATEGORY_PAGE_SIZE+i+1, name:foodDisplayName(food), url:`${SITE_URL}${referenceFoodPath(food)}` })) } },
   ]}>

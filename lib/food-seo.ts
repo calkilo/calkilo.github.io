@@ -2,7 +2,8 @@ import names from '../data/food-reference-names-fa.json'
 import { SITE_URL } from './seo'
 import { REFERENCE_NUTRIENTS, type ReferenceFood } from './food-reference'
 export const formatFoodNumber = (n: number) => new Intl.NumberFormat('fa-IR', { maximumFractionDigits: 2 }).format(n)
-export function foodDisplayName(food: Pick<ReferenceFood, 'id'|'name'>) { return (names as Record<string,string>)[food.id] || food.name }
+export function hasPersianFoodName(food: Pick<ReferenceFood, 'id'>) { return Boolean((names as Record<string,string>)[String(food.id)]) }
+export function foodDisplayName(food: Pick<ReferenceFood, 'id'|'name'>) { return (names as Record<string,string>)[String(food.id)] || food.name }
 export function foodBreadcrumbSchema(items: { name: string; path: string }[]) {
   return { '@context':'https://schema.org', '@type':'BreadcrumbList', itemListElement: items.map((item,i) => ({ '@type':'ListItem', position:i+1, name:item.name, item:`${SITE_URL}${item.path}` })) }
 }

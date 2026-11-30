@@ -1,0 +1,27 @@
+{
+  "total": 8108,
+  "statuses": {
+    "local": 8108
+  },
+  "issues": {
+    "duplicateTitles": [],
+    "duplicateDescriptions": []
+  },
+  "issueCounts": {
+    "duplicateTitles": 0,
+    "duplicateDescriptions": 0
+  },
+  "unreachable": [],
+  "depths": {
+    "0": 1,
+    "1": 28,
+    "2": 63,
+    "3": 77,
+    "4": 1348,
+    "5": 6591
+  },
+  "linkedNotInInventory": [
+    "https://calkilo.com/fa/snappfood-nutrition-calculator/"
+  ],
+  "linkedMissingInLocalExport": []
+}

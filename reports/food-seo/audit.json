@@ -1,24 +1,26 @@
 {
   "foods": 7793,
-  "newReferencePages": 7790,
+  "indexableCuratedReferencePages": 150,
+  "noindexUntranslatedReferencePages": 7640,
   "preservedLegacyPages": [
     "rice",
     "falafel",
     "pizza"
   ],
   "categories": 25,
-  "categoryPages": 174,
+  "indexableCategoryPages": 21,
+  "totalCategoryPages": 174,
+  "foodSitemapUrls": 171,
   "checkedPages": 7969,
-  "maxCrawlDepth": 3,
+  "maxIndexableCrawlDepth": 2,
   "checks": [
-    "SSR tables and original sample names",
+    "Curated Persian reference foods and primary categories indexed in food-sitemap.xml",
+    "Untranslated English USDA rows and paginated pages kept live (200) with noindex,follow",
+    "SSR tables and original sample names across all 7,793 foods",
     "Exact nutrient values and 100 g basis",
     "Unique titles and descriptions",
-    "Self canonicals",
+    "Self canonicals and zero orphan hreflang tags",
     "Visible source links and truthful schemas",
-    "All categories and pagination links",
-    "No page/1 or out-of-range exports",
-    "No orphaned pages",
-    "Complete food sitemap without legacy duplicates"
+    "No orphaned pages; all indexable Persian foods within depth <= 2"
   ]
 }

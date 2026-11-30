@@ -1,0 +1,204 @@
+{
+  "pages": [
+    {
+      "route": "/",
+      "title": "AI Calorie Tracker & Photo Food Calorie Counter | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/",
+      "h1": 1,
+      "overflow": false,
+      "broken": [],
+      "fonts": []
+    },
+    {
+      "route": "/fa/",
+      "title": "کالری شمار آنلاین رایگان | محاسبه کالری غذا و وعده - کالکیلو",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/",
+      "h1": 1,
+      "overflow": false,
+      "broken": [],
+      "fonts": [
+        {
+          "family": "Vazir",
+          "status": "loaded"
+        },
+        {
+          "family": "Vazir",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "route": "/fa/photo-calorie-calculator/",
+      "title": "کالری شمار با عکس؛ دانلود رایگان | محاسبه کالری غذا با هوش مصنوعی - Calkilo",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/photo-calorie-calculator/",
+      "h1": 1,
+      "overflow": false,
+      "broken": [],
+      "fonts": [
+        {
+          "family": "Vazir",
+          "status": "loaded"
+        },
+        {
+          "family": "Vazir",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "route": "/fa/ai-calorie-tracker/",
+      "title": "ثبت روزانه کالری و ماکروها در اپ | کالکیلو",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/ai-calorie-tracker/",
+      "h1": 1,
+      "overflow": false,
+      "broken": [],
+      "fonts": [
+        {
+          "family": "Vazir",
+          "status": "loaded"
+        },
+        {
+          "family": "Vazir",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "route": "/fa/macro-tracker/",
+      "title": "برنامه پیگیری ماکرو و کالری | کالکیلو",
+      "lang": "fa",
+      "dir": "rtl",
+      "canonical": "https://calkilo.com/fa/macro-tracker/",
+      "h1": 1,
+      "overflow": false,
+      "broken": [],
+      "fonts": [
+        {
+          "family": "Vazir",
+          "status": "loaded"
+        },
+        {
+          "family": "Vazir",
+          "status": "loaded"
+        }
+      ]
+    },
+    {
+      "route": "/it/photo-calorie-calculator/",
+      "title": "Calcolo calorie da foto con AI: come funziona | Calkilo",
+      "lang": "it",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/it/photo-calorie-calculator/",
+      "h1": 1,
+      "overflow": false,
+      "broken": [],
+      "fonts": []
+    },
+    {
+      "route": "/it/ai-calorie-tracker/",
+      "title": "App contacalorie AI: diario alimentare e macro | Calkilo",
+      "lang": "it",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/it/ai-calorie-tracker/",
+      "h1": 1,
+      "overflow": false,
+      "broken": [],
+      "fonts": []
+    },
+    {
+      "route": "/photo-calorie-calculator/",
+      "title": "Photo Calorie Calculator – Estimate Food Calories with AI | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/photo-calorie-calculator/",
+      "h1": 1,
+      "overflow": false,
+      "broken": [],
+      "fonts": []
+    },
+    {
+      "route": "/ai-calorie-tracker/",
+      "title": "AI Calorie Tracker App | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/ai-calorie-tracker/",
+      "h1": 1,
+      "overflow": false,
+      "broken": [],
+      "fonts": []
+    },
+    {
+      "route": "/macro-tracker/",
+      "title": "Macro Tracker App with AI Food Logging | Calkilo",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/macro-tracker/",
+      "h1": 1,
+      "overflow": false,
+      "broken": [],
+      "fonts": []
+    },
+    {
+      "route": "/faq/",
+      "title": "Calkilo FAQ | AI Calorie Tracker Questions Answered",
+      "lang": "en",
+      "dir": "ltr",
+      "canonical": "https://calkilo.com/faq/",
+      "h1": 1,
+      "overflow": false,
+      "broken": [],
+      "fonts": []
+    }
+  ],
+  "redirects": [
+    {
+      "from": "/fa/calorie-counter-with-photo/",
+      "to": "/fa/photo-calorie-calculator/"
+    },
+    {
+      "from": "/fa/free-photo-calorie-calculator/",
+      "to": "/fa/photo-calorie-calculator/"
+    },
+    {
+      "from": "/fa/ai-calorie-calculator/",
+      "to": "/fa/photo-calorie-calculator/"
+    },
+    {
+      "from": "/fa/food-calorie-scanner/",
+      "to": "/fa/photo-calorie-calculator/"
+    },
+    {
+      "from": "/it/calcolo-calorie-con-foto-gratis/",
+      "to": "/it/photo-calorie-calculator/"
+    },
+    {
+      "from": "/it/intelligenza-artificiale-calorie/",
+      "to": "/it/photo-calorie-calculator/"
+    },
+    {
+      "from": "/photo-calorie-counter/",
+      "to": "/photo-calorie-calculator/"
+    },
+    {
+      "from": "/it/calcolo-calorie-con-foto/",
+      "to": "/it/photo-calorie-calculator/"
+    },
+    {
+      "from": "/it/calcolo-calorie-foto-gratis/",
+      "to": "/it/photo-calorie-calculator/"
+    },
+    {
+      "from": "/zh/blog/practical-high-protein-meal-planning-simple-strategies-and-sample-day/",
+      "to": "/zh/blog/practical-high-protein-meal-planning-build-balanced-sustainable-meals/"
+    }
+  ],
+  "errors": []
+}

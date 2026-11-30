@@ -1,0 +1,56 @@
+[
+  {
+    "before": {
+      "score": 93.0,
+      "lcp": 3172.0657250000004,
+      "bytes": 414196,
+      "cls": 0,
+      "tbt": 32
+    },
+    "after": {
+      "score": 95.0,
+      "lcp": 2935.3008,
+      "bytes": 351308,
+      "cls": 0,
+      "tbt": 33.5
+    },
+    "route": "/fa/",
+    "transferReductionPercent": 15.183150006277224
+  },
+  {
+    "before": {
+      "score": 95.0,
+      "lcp": 2896.46005,
+      "bytes": 411669,
+      "cls": 0,
+      "tbt": 0
+    },
+    "after": {
+      "score": 97.0,
+      "lcp": 2579.8152,
+      "bytes": 290693,
+      "cls": 0,
+      "tbt": 0
+    },
+    "route": "/fa/photo-calorie-calculator/",
+    "transferReductionPercent": 29.38671602671078
+  },
+  {
+    "before": {
+      "score": 98.0,
+      "lcp": 2336.4982,
+      "bytes": 482191,
+      "cls": 0,
+      "tbt": 0
+    },
+    "after": {
+      "score": 99.0,
+      "lcp": 2263.0437999999995,
+      "bytes": 296373,
+      "cls": 0,
+      "tbt": 0
+    },
+    "route": "/it/photo-calorie-calculator/",
+    "transferReductionPercent": 38.53618172052153
+  }
+]

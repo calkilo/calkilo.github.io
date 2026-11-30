@@ -1,0 +1,19 @@
+.grid { display: grid; gap: 1rem; align-items: start; grid-template-columns: repeat(2,minmax(0,1fr)); }
+.card { background: var(--lp-card); border: 1px solid var(--lp-border); border-radius: 20px; padding: clamp(18px,3vw,32px); line-height: 1.8; overflow-wrap: anywhere; }
+.card h2, .card h3 { margin: 0 0 .5rem; }
+.card p { margin: .65rem 0; }
+.card label { display: block; margin-top: 1rem; font-weight: 700; }
+.card input { width: 100%; box-sizing: border-box; border: 1px solid var(--lp-border); border-radius: 10px; background: var(--lp-surface-soft); padding: .85rem; font: inherit; }
+.card button { font-family: inherit; cursor: pointer; }
+.card button:disabled { cursor: wait; opacity: .65; }
+.card a, .fill { color: #126137; text-decoration: underline; }
+.fill { border: 0; background: none; padding: .5rem 0; }
+.metrics { clear: both; display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: .5rem; }
+.metrics div { background: var(--lp-surface-soft); border-radius: 12px; padding: .6rem .85rem; }
+.metrics dt { font-size: .87rem; }
+.metrics dd { margin: 0; font-weight: bold; }
+.card summary { cursor: pointer; font-weight: bold; }
+.card ul { padding-inline-start: 1.3rem; }
+.photo { float: inline-end; object-fit: cover; border-radius: 12px; margin-inline-start: .75rem; }
+.error { color: #96241c; background: #fff2f0; padding: .65rem; border-radius: 8px; }
+@media(max-width: 780px) { .grid { grid-template-columns: minmax(0,1fr); } }

@@ -1,130 +1,466 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://calkilo.com/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/" />
   </url>
   <url>
     <loc>https://calkilo.com/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/contact/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/contact/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/contact/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/contact/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/contact/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/contact/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/contact/" />
   </url>
   <url>
     <loc>https://calkilo.com/account-deletion/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/account-deletion/" />
   </url>
   <url>
     <loc>https://calkilo.com/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/privacy-policy/" />
   </url>
   <url>
     <loc>https://calkilo.com/terms-of-service/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/terms-of-service/" />
   </url>
   <url>
     <loc>https://calkilo.com/terms-and-conditions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/terms-and-conditions/" />
   </url>
   <url>
     <loc>https://calkilo.com/nl/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/" />
   </url>
   <url>
     <loc>https://calkilo.com/nl/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/contact/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/contact/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/contact/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/contact/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/contact/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/contact/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/contact/" />
   </url>
   <url>
     <loc>https://calkilo.com/nl/account-deletion/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/account-deletion/" />
   </url>
   <url>
     <loc>https://calkilo.com/nl/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/privacy-policy/" />
   </url>
   <url>
     <loc>https://calkilo.com/nl/terms-of-service/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/terms-of-service/" />
   </url>
   <url>
     <loc>https://calkilo.com/nl/terms-and-conditions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/terms-and-conditions/" />
   </url>
   <url>
     <loc>https://calkilo.com/ru/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/" />
   </url>
   <url>
     <loc>https://calkilo.com/ru/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/contact/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/contact/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/contact/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/contact/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/contact/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/contact/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/contact/" />
   </url>
   <url>
     <loc>https://calkilo.com/ru/account-deletion/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/account-deletion/" />
   </url>
   <url>
     <loc>https://calkilo.com/ru/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/privacy-policy/" />
   </url>
   <url>
     <loc>https://calkilo.com/ru/terms-of-service/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/terms-of-service/" />
   </url>
   <url>
     <loc>https://calkilo.com/ru/terms-and-conditions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/terms-and-conditions/" />
   </url>
   <url>
     <loc>https://calkilo.com/zh/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/" />
   </url>
   <url>
     <loc>https://calkilo.com/zh/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/contact/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/contact/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/contact/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/contact/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/contact/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/contact/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/contact/" />
   </url>
   <url>
     <loc>https://calkilo.com/zh/account-deletion/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/account-deletion/" />
   </url>
   <url>
     <loc>https://calkilo.com/zh/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/privacy-policy/" />
   </url>
   <url>
     <loc>https://calkilo.com/zh/terms-of-service/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/terms-of-service/" />
   </url>
   <url>
     <loc>https://calkilo.com/zh/terms-and-conditions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/terms-and-conditions/" />
   </url>
   <url>
     <loc>https://calkilo.com/ar/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/" />
   </url>
   <url>
     <loc>https://calkilo.com/ar/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/contact/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/contact/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/contact/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/contact/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/contact/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/contact/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/contact/" />
   </url>
   <url>
     <loc>https://calkilo.com/ar/account-deletion/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/account-deletion/" />
   </url>
   <url>
     <loc>https://calkilo.com/ar/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/privacy-policy/" />
   </url>
   <url>
     <loc>https://calkilo.com/ar/terms-of-service/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/terms-of-service/" />
   </url>
   <url>
     <loc>https://calkilo.com/ar/terms-and-conditions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/terms-and-conditions/" />
   </url>
   <url>
     <loc>https://calkilo.com/fa/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/" />
   </url>
   <url>
     <loc>https://calkilo.com/fa/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/contact/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/contact/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/contact/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/contact/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/contact/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/contact/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/contact/" />
   </url>
   <url>
     <loc>https://calkilo.com/fa/account-deletion/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/account-deletion/" />
   </url>
   <url>
     <loc>https://calkilo.com/fa/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/privacy-policy/" />
   </url>
   <url>
     <loc>https://calkilo.com/fa/terms-of-service/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/terms-of-service/" />
   </url>
   <url>
     <loc>https://calkilo.com/fa/terms-and-conditions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/terms-and-conditions/" />
   </url>
   <url>
     <loc>https://calkilo.com/it/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/" />
   </url>
   <url>
     <loc>https://calkilo.com/it/contact/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/contact/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/contact/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/contact/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/contact/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/contact/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/contact/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/contact/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/contact/" />
   </url>
   <url>
     <loc>https://calkilo.com/it/account-deletion/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/account-deletion/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/account-deletion/" />
   </url>
   <url>
     <loc>https://calkilo.com/it/privacy-policy/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/privacy-policy/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/privacy-policy/" />
   </url>
   <url>
     <loc>https://calkilo.com/it/terms-of-service/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/terms-of-service/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/terms-of-service/" />
   </url>
   <url>
     <loc>https://calkilo.com/it/terms-and-conditions/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="nl" href="https://calkilo.com/nl/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="ru" href="https://calkilo.com/ru/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="zh" href="https://calkilo.com/zh/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="ar" href="https://calkilo.com/ar/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/terms-and-conditions/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/terms-and-conditions/" />
   </url>
   <url>
     <loc>https://calkilo.com/features/</loc>
@@ -134,18 +470,35 @@
   </url>
   <url>
     <loc>https://calkilo.com/ai-calorie-tracker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/ai-calorie-tracker/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/ai-calorie-tracker/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/ai-calorie-tracker/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/ai-calorie-tracker/" />
   </url>
   <url>
     <loc>https://calkilo.com/calorie-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/calorie-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/calorie-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/calorie-calculator/" />
   </url>
   <url>
     <loc>https://calkilo.com/bmi-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/bmi-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/bmi-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/bmi-calculator/" />
   </url>
   <url>
     <loc>https://calkilo.com/photo-calorie-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/photo-calorie-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/photo-calorie-calculator/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/photo-calorie-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/photo-calorie-calculator/" />
   </url>
   <url>
     <loc>https://calkilo.com/macro-tracker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/macro-tracker/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/macro-tracker/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/macro-tracker/" />
   </url>
   <url>
     <loc>https://calkilo.com/faq/</loc>
@@ -164,6 +517,21 @@
   </url>
   <url>
     <loc>https://calkilo.com/uber-eats-nutrition-calculator/</loc>
+  </url>
+  <url>
+    <loc>https://calkilo.com/fa/calorie-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/calorie-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/calorie-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/calorie-calculator/" />
+  </url>
+  <url>
+    <loc>https://calkilo.com/fa/bmi-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/bmi-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/bmi-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/bmi-calculator/" />
+  </url>
+  <url>
+    <loc>https://calkilo.com/fa/snappfood-nutrition-calculator/</loc>
   </url>
   <url>
     <loc>https://calkilo.com/fa/calories/</loc>
@@ -269,9 +637,17 @@
   </url>
   <url>
     <loc>https://calkilo.com/fa/ai-calorie-tracker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/ai-calorie-tracker/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/ai-calorie-tracker/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/ai-calorie-tracker/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/ai-calorie-tracker/" />
   </url>
   <url>
     <loc>https://calkilo.com/fa/photo-calorie-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/photo-calorie-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/photo-calorie-calculator/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/photo-calorie-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/photo-calorie-calculator/" />
   </url>
   <url>
     <loc>https://calkilo.com/fa/calories/pizza/</loc>
@@ -299,11 +675,22 @@
   </url>
   <url>
     <loc>https://calkilo.com/fa/macro-tracker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/macro-tracker/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/macro-tracker/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/macro-tracker/" />
   </url>
   <url>
     <loc>https://calkilo.com/it/ai-calorie-tracker/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/ai-calorie-tracker/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/ai-calorie-tracker/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/ai-calorie-tracker/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/ai-calorie-tracker/" />
   </url>
   <url>
     <loc>https://calkilo.com/it/photo-calorie-calculator/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/photo-calorie-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/photo-calorie-calculator/" />
+    <xhtml:link rel="alternate" hreflang="it" href="https://calkilo.com/it/photo-calorie-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/photo-calorie-calculator/" />
   </url>
 </urlset>

@@ -2,7 +2,7 @@ import { applyBlogEditorial } from '../lib/blog-editorial.mjs'
 import { writeFoodSitemap } from './food-seo-catalogue.mjs'
 import { mkdir, readFile, writeFile } from 'node:fs/promises'
 import { fileURLToPath } from 'node:url'
-import { LLMS_SECTIONS, SITE_LANGUAGES, SITE_URL, STATIC_INDEXABLE_PATHS, absoluteUrl } from './site-content.mjs'
+import { LLMS_SECTIONS, SITE_LANGUAGES, SITE_URL, STATIC_ALTERNATE_CLUSTERS, STATIC_INDEXABLE_PATHS, absoluteUrl } from './site-content.mjs'
 
 const apiUrl = (
   process.env.NEXT_PUBLIC_BLOG_API_BASE_URL ||
@@ -291,15 +291,33 @@ function buildBlogSitemap(manifestLanguages) {
 }
 
 function buildStaticSitemap() {
-  const entries = STATIC_INDEXABLE_PATHS.map((path) => [
-    '  <url>',
-    `    <loc>${escapeXml(absoluteUrl(path))}</loc>`,
-    '  </url>',
-  ].join('\n'))
+  const clusterByPath = new Map()
+  for (const cluster of STATIC_ALTERNATE_CLUSTERS) {
+    for (const entry of cluster) clusterByPath.set(entry.path, cluster)
+  }
+
+  const entries = STATIC_INDEXABLE_PATHS.map((path) => {
+    const cluster = clusterByPath.get(path)
+    const alternateLines = []
+    if (cluster && cluster.length > 1) {
+      for (const alt of cluster) {
+        alternateLines.push(`    <xhtml:link rel="alternate" hreflang="${alt.lang}" href="${escapeXml(absoluteUrl(alt.path))}" />`)
+      }
+      const xDefault = cluster.find((alt) => alt.lang === 'en') || cluster[0]
+      alternateLines.push(`    <xhtml:link rel="alternate" hreflang="x-default" href="${escapeXml(absoluteUrl(xDefault.path))}" />`)
+    }
+
+    return [
+      '  <url>',
+      `    <loc>${escapeXml(absoluteUrl(path))}</loc>`,
+      ...alternateLines,
+      '  </url>',
+    ].join('\n')
+  })
 
   return [
     '<?xml version="1.0" encoding="UTF-8"?>',
-    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
     ...entries,
     '</urlset>',
     '',

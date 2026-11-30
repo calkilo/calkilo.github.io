@@ -44,7 +44,7 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
     }).slice(0, 6)
   const faqItems = [
     {
-      question: `کالری ${food.nameFa} در هر 100 گرم چقدر است؟`,
+      question: `کالری ${food.nameFa} در هر ۱۰۰ گرم چقدر است؟`,
       answer: nutrition ? `در نمونه مرجع، هر ۱۰۰ گرم حدود ${formatMacro(nutrition.caloriesPer100g)} کیلوکالری دارد. این مقدار به ترکیب مشخص منبع مربوط است.` : `تخمین منبع آشپزی برای نمونه این صفحه ${formatMacro(calories || 0)} کیلوکالری در ۱۰۰ گرم است؛ مقدار واقعی با دستور غذا تغییر می‌کند.`,
     },
     {
@@ -52,9 +52,9 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
       answer: nutrition ? `نمونه ${formatMacro(nutrition.servingGrams)} گرمیِ منبع، ${formatMacro(nutrition.servingCalories)} کیلوکالری دارد. سس و کنارغذا جدا حساب می‌شوند.` : `برای یک وعده فرضی ۲۰۰ گرمی از نمونه این صفحه، حدود ${formatMacro(Math.round((calories ?? 0) * 2))} کیلوکالری محاسبه می‌شود. اندازه وعده ثابت نیست؛ وزن غذای پخته و دستور آن را بررسی کنید و کنارغذا را جدا حساب کنید.`,
     },
     {
-      question: `آیا Calkilo کالری ${food.nameFa} را از روی عکس تخمین می‌زند؟`,
+      question: `آیا کالکیلو کالری ${food.nameFa} را از روی عکس تخمین می‌زند؟`,
       answer:
-        'بله. می‌توانید از غذای خود عکس بگیرید و Calkilo کالری، پروتئین، چربی و کربوهیدرات را به صورت تخمینی نمایش می‌دهد.',
+        'بله. می‌توانید از غذای خود در اپ کالکیلو عکس بگیرید تا کالری، پروتئین، چربی و کربوهیدرات به صورت تخمینی نمایش داده شود و پیش از ثبت مقدار آن را بررسی کنید.',
     },
   ]
   const jsonLd = [
@@ -159,16 +159,17 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
       <SiteHeader
         ctaHref="/fa/#download"
         ctaLabel="دانلود کالکیلو"
-        homeAriaLabel="Calkilo home"
+        homeAriaLabel="صفحه اصلی کالکیلو"
         homeHref="/fa/"
         language={language}
         languageLabel="زبان"
-        navAriaLabel="Main navigation"
+        navAriaLabel="ناوبری اصلی"
         navItems={[
           { key: 'home', href: '/fa/', label: 'خانه' },
+          { key: 'foods', href: '/fa/calories/', label: 'کالری غذاها' },
+          { key: 'calculator', href: '/fa/calorie-calculator/', label: 'کالری روزانه' },
+          { key: 'bmi', href: '/fa/bmi-calculator/', label: 'محاسبه BMI' },
           { key: 'photo', href: '/fa/photo-calorie-calculator/', label: 'کالری با عکس' },
-          { key: 'foods', href: '/fa/calories/', label: 'بانک غذا' },
-          { key: 'contact', href: '/fa/contact/', label: 'تماس' },
         ]}
         onLanguageChange={(nextLanguage) => {
           if (nextLanguage !== language) window.location.assign(nextLanguage === 'en' ? '/' : `/${nextLanguage}/`)
@@ -305,11 +306,11 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
 
       <SiteFooter
         copyright={`© ${new Date().getFullYear()} Calkilo. تمام حقوق محفوظ است.`}
-        description="انقلابی در پیگیری تغذیه با محاسبه کالری مبتنی بر هوش مصنوعی."
-        homeAriaLabel="Calkilo home"
+        description="ردیابی تغذیه را با تخمین کالری مبتنی بر هوش مصنوعی ساده‌تر می‌کنیم."
+        homeAriaLabel="صفحه اصلی کالکیلو"
         homeHref="/fa/"
         sections={footerSections}
-        socialLinksLabel="Social links"
+        socialLinksLabel="شبکه‌های اجتماعی"
       />
     </div>
   )

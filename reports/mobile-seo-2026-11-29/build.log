@@ -1,0 +1,166 @@
+
+> calkilo-landing@1.0.0 prebuild
+> node scripts/prepare-delivery.mjs && node scripts/generate-site-data.mjs
+
+Prepared 74 versioned assets and compact food search with 25 on-demand nutrient groups.
+Offline review build: retaining checked-in blog data and regenerating static discovery files.
+
+> calkilo-landing@1.0.0 build
+> next build
+
+▲ Next.js 16.3.3 (Turbopack)
+✓ Running next.config.mjs took 7ms
+
+  Running TypeScript ...
+  Finished TypeScript in 2.2s ...
+  Creating an optimized production build ...
+✓ Compiled successfully in 885ms
+  Collecting page data using 7 workers ...
+  Generating static pages using 7 workers (0/8420) ...
+  Generating static pages using 7 workers (2105/8420) 
+  Generating static pages using 7 workers (4210/8420) 
+  Generating static pages using 7 workers (6315/8420) 
+✓ Generating static pages using 7 workers (8420/8420) in 7.5s
+  Finalizing page optimization ...
+  Exporting using 7 workers (0/41) ...
+  Exporting using 7 workers (10/41) 
+  Exporting using 7 workers (20/41) 
+  Exporting using 7 workers (30/41) 
+
+Route (pages)
+┌ ● /
+├   /_app
+├   /[lang] (307 ms)
+│ ├ ● /nl
+│ ├ ● /ru
+│ ├ ● /zh
+│ └ ● [+3 more paths]
+├   /[lang]/account-deletion
+│ ├ ● /nl/account-deletion
+│ ├ ● /ru/account-deletion
+│ ├ ● /zh/account-deletion
+│ └ ● [+3 more paths]
+├   /[lang]/ai-calorie-tracker
+│ ├ ● /fa/ai-calorie-tracker
+│ └ ● /it/ai-calorie-tracker
+├   /[lang]/blog (326 ms)
+│ ├ ● /nl/blog
+│ ├ ● /ru/blog
+│ ├ ● /zh/blog
+│ └ ● [+3 more paths]
+├   /[lang]/blog/[slug] (2702 ms)
+│ ├ ● /nl/blog/simple-calorie-tracking-habits-that-stick-4
+│ ├ ● /nl/blog/hydration-and-nutrition-basics-practical-steps-for-everyday-health
+│ ├ ● /nl/blog/practical-high-protein-meal-planning-weeknight-friendly-strategies
+│ └ ● [+261 more paths]
+├   /[lang]/contact
+│ ├ ● /nl/contact
+│ ├ ● /ru/contact
+│ ├ ● /zh/contact
+│ └ ● [+3 more paths]
+├   /[lang]/dark
+│ ├ ● /nl/dark
+│ ├ ● /ru/dark
+│ ├ ● /zh/dark
+│ └ ● [+3 more paths]
+├   /[lang]/features
+│ ├ ● /nl/features
+│ ├ ● /ru/features
+│ ├ ● /zh/features
+│ └ ● [+3 more paths]
+├   /[lang]/macro-tracker
+│ └ ● /fa/macro-tracker
+├   /[lang]/photo-calorie-calculator
+│ ├ ● /fa/photo-calorie-calculator
+│ └ ● /it/photo-calorie-calculator
+├   /[lang]/pricing
+│ ├ ● /nl/pricing
+│ ├ ● /ru/pricing
+│ ├ ● /zh/pricing
+│ └ ● [+3 more paths]
+├   /[lang]/privacy-policy
+│ ├ ● /nl/privacy-policy
+│ ├ ● /ru/privacy-policy
+│ ├ ● /zh/privacy-policy
+│ └ ● [+3 more paths]
+├   /[lang]/terms-and-conditions
+│ ├ ● /nl/terms-and-conditions
+│ ├ ● /ru/terms-and-conditions
+│ ├ ● /zh/terms-and-conditions
+│ └ ● [+3 more paths]
+├   /[lang]/terms-of-service
+│ ├ ● /nl/terms-of-service
+│ ├ ● /ru/terms-of-service
+│ ├ ● /zh/terms-of-service
+│ └ ● [+3 more paths]
+├ ○ /404
+├ ○ /about
+├ ○ /account-deletion
+├ ● /ai-calorie-tracker
+├ ○ /ai-meal-planner-for-weight-loss
+├ ○ /best-calorie-counter-for-persian-food
+├ ● /blog
+├   /blog/[slug] (592 ms)
+│ ├ ● /blog/simple-calorie-tracking-habits-that-stick-4
+│ ├ ● /blog/hydration-and-nutrition-basics-practical-steps-for-everyday-health
+│ ├ ● /blog/practical-high-protein-meal-planning-weeknight-friendly-strategies
+│ └ ● [+43 more paths]
+├ ○ /bmi-calculator
+├ ○ /calkilo-vs-myfitnesspal
+├ ○ /calorie-calculator
+├ ○ /contact
+├ ● /dark
+├ ○ /en/privacy-policy
+├ ○ /en/terms-of-service
+├ ○ /fa/ai-calorie-calculator
+├ ○ /fa/calorie-counter-with-photo
+├ ● /fa/calories
+├   /fa/calories/[foodSlug] (1203 ms)
+│ ├ ● /fa/calories/pizza
+│ ├ ● /fa/calories/hamburger
+│ ├ ● /fa/calories/kebab
+│ └ ● [+34 more paths]
+├   /fa/calories/category/[...categoryPath] (16751 ms)
+│ ├ ● /fa/calories/category/dairy-eggs
+│ ├ ● /fa/calories/category/dairy-eggs/page/2
+│ ├ ● /fa/calories/category/dairy-eggs/page/3
+│ └ ● [+171 more paths]
+├   /fa/calories/reference/[foodSlug] (349447 ms)
+│ ├ ● /fa/calories/reference/beef-brisket-flat-half-separable-lean-and-fat-trimmed-to-1-8-fat-select-raw-173129 (390 ms)
+│ ├ ● /fa/calories/reference/beef-brisket-flat-half-separable-lean-only-trimmed-to-0-fat-all-grades-cooked-br-170210 (390 ms)
+│ ├ ● /fa/calories/reference/beef-brisket-flat-half-separable-lean-only-trimmed-to-0-fat-choice-cooked-braise-170601 (390 ms)
+│ ├ ● /fa/calories/reference/beef-brisket-flat-half-separable-lean-only-trimmed-to-0-fat-select-cooked-braise-169469 (389 ms)
+│ ├ ● /fa/calories/reference/beef-brisket-flat-half-separable-lean-only-trimmed-to-1-8-fat-all-grades-cooked-174047 (389 ms)
+│ ├ ● /fa/calories/reference/beef-brisket-flat-half-separable-lean-only-trimmed-to-1-8-fat-all-grades-raw-174048 (389 ms)
+│ ├ ● /fa/calories/reference/beef-brisket-flat-half-separable-lean-only-trimmed-to-1-8-fat-choice-cooked-brai-171818 (389 ms)
+│ └ ● [+7783 more paths]
+├ ○ /fa/calories/sources
+├   /fa/examples/[exampleSlug]
+│ ├ ● /fa/examples/pizza-scan
+│ ├ ● /fa/examples/kebab-scan
+│ └ ● /fa/examples/burger-scan
+├ ○ /fa/food-calorie-scanner
+├ ○ /fa/free-photo-calorie-calculator
+├ ○ /fa/snappfood-nutrition-calculator
+├ ● /faq
+├ ○ /features
+├ ○ /food-page-analyze
+├ ○ /invite
+├ ○ /it/calcolo-calorie-con-foto
+├ ○ /it/calcolo-calorie-con-foto-gratis
+├ ○ /it/calcolo-calorie-foto-gratis
+├ ○ /it/intelligenza-artificiale-calorie
+├ ● /macro-tracker
+├ ○ /open-meal
+├ ● /photo-calorie-calculator
+├ ○ /photo-calorie-counter
+├ ○ /pricing
+├ ○ /privacy-policy
+├ ○ /terms-and-conditions
+├ ○ /terms-of-service
+├ ○ /uber-eats-nutrition-calculator
+└ ○ /zh/blog/practical-high-protein-meal-planning-simple-strategies-and-sample-day
+
+○  (Static)  prerendered as static content
+●  (SSG)     prerendered as static HTML (uses getStaticProps)
+

@@ -1,0 +1,371 @@
+[
+  {
+    "route": "/fa/photo-calorie-calculator/",
+    "fetchTime": "2026-11-29T13:15:02.936Z",
+    "categories": {
+      "performance": 0.91,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcp": 3339.6859999999997,
+    "fcp": 1181.686,
+    "cls": 0,
+    "tbt": 0,
+    "bytes": 455303,
+    "warnings": [],
+    "failed": [
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "display": "3.3 s"
+      },
+      {
+        "id": "speed-index",
+        "title": "Speed Index",
+        "display": "3.4 s"
+      },
+      {
+        "id": "max-potential-fid",
+        "title": "Max Potential First Input Delay",
+        "display": "150 ms"
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "display": "Est savings of 18 KiB"
+      },
+      {
+        "id": "unused-javascript",
+        "title": "Reduce unused JavaScript",
+        "display": "Est savings of 26 KiB"
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "display": "Est savings of 10 KiB"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "title": "Legacy JavaScript",
+        "display": "Est savings of 15 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree"
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests"
+      }
+    ]
+  },
+  {
+    "route": "/fa/",
+    "fetchTime": "2026-11-29T13:15:13.532Z",
+    "categories": {
+      "performance": 0.65,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 1
+    },
+    "lcp": 5078.152,
+    "fcp": 3975.152,
+    "cls": 0.007842717564890488,
+    "tbt": 119.5,
+    "bytes": 439688,
+    "warnings": [],
+    "failed": [
+      {
+        "id": "first-contentful-paint",
+        "title": "First Contentful Paint",
+        "display": "4.0 s"
+      },
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "display": "5.1 s"
+      },
+      {
+        "id": "speed-index",
+        "title": "Speed Index",
+        "display": "7.9 s"
+      },
+      {
+        "id": "max-potential-fid",
+        "title": "Max Potential First Input Delay",
+        "display": "140 ms"
+      },
+      {
+        "id": "interactive",
+        "title": "Time to Interactive",
+        "display": "5.1 s"
+      },
+      {
+        "id": "image-size-responsive",
+        "title": "Serves images with low resolution"
+      },
+      {
+        "id": "mainthread-work-breakdown",
+        "title": "Minimize main-thread work",
+        "display": "2.0 s"
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "title": "Elements with visible text labels do not have matching accessible names."
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "display": "Est savings of 13 KiB"
+      },
+      {
+        "id": "unused-javascript",
+        "title": "Reduce unused JavaScript",
+        "display": "Est savings of 25 KiB"
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "display": "Est savings of 10 KiB"
+      },
+      {
+        "id": "lcp-breakdown-insight",
+        "title": "LCP breakdown"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "title": "Legacy JavaScript",
+        "display": "Est savings of 15 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree"
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests"
+      }
+    ]
+  },
+  {
+    "route": "/",
+    "fetchTime": "2026-11-29T13:15:30.313Z",
+    "categories": {
+      "performance": 0.99,
+      "accessibility": 1,
+      "best-practices": 0.96,
+      "seo": 1
+    },
+    "lcp": 2064.192,
+    "fcp": 1333.192,
+    "cls": 0,
+    "tbt": 42,
+    "bytes": 364096,
+    "warnings": [],
+    "failed": [
+      {
+        "id": "image-size-responsive",
+        "title": "Serves images with low resolution"
+      },
+      {
+        "id": "label-content-name-mismatch",
+        "title": "Elements with visible text labels do not have matching accessible names."
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "display": "Est savings of 14 KiB"
+      },
+      {
+        "id": "unused-javascript",
+        "title": "Reduce unused JavaScript",
+        "display": "Est savings of 25 KiB"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "title": "Legacy JavaScript",
+        "display": "Est savings of 15 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree"
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests"
+      }
+    ]
+  },
+  {
+    "route": "/it/calcolo-calorie-con-foto-gratis/",
+    "fetchTime": "2026-11-29T13:15:42.044Z",
+    "categories": {
+      "performance": 0.96,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcp": 1979.711,
+    "fcp": 1679.711,
+    "cls": 0,
+    "tbt": 0,
+    "bytes": 525437,
+    "warnings": [
+      "The page may not be loading as expected because your test URL (https://calkilo.com/it/calcolo-calorie-con-foto-gratis/) was redirected to https://calkilo.com/it/photo-calorie-calculator/. Try testing the second URL directly."
+    ],
+    "failed": [
+      {
+        "id": "speed-index",
+        "title": "Speed Index",
+        "display": "4.1 s"
+      },
+      {
+        "id": "redirects",
+        "title": "Avoid multiple page redirects",
+        "display": "Est savings of 1,380 ms"
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "display": "Est savings of 19 KiB"
+      },
+      {
+        "id": "unused-javascript",
+        "title": "Reduce unused JavaScript",
+        "display": "Est savings of 26 KiB"
+      },
+      {
+        "id": "document-latency-insight",
+        "title": "Document request latency",
+        "display": "Est savings of 980 ms"
+      },
+      {
+        "id": "forced-reflow-insight",
+        "title": "Forced reflow"
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "display": "Est savings of 140 KiB"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "title": "Legacy JavaScript",
+        "display": "Est savings of 15 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree"
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "display": "Est savings of 180 ms"
+      }
+    ]
+  },
+  {
+    "route": "/fa/calories/adas-polo/",
+    "fetchTime": "2026-11-29T13:15:54.398Z",
+    "categories": {
+      "performance": 0.97,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcp": 2498.416,
+    "fcp": 1257.416,
+    "cls": 0,
+    "tbt": 0,
+    "bytes": 478354,
+    "warnings": [],
+    "failed": [
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "display": "Est savings of 18 KiB"
+      },
+      {
+        "id": "unused-javascript",
+        "title": "Reduce unused JavaScript",
+        "display": "Est savings of 25 KiB"
+      },
+      {
+        "id": "image-delivery-insight",
+        "title": "Improve image delivery",
+        "display": "Est savings of 10 KiB"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "title": "Legacy JavaScript",
+        "display": "Est savings of 15 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree"
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "display": "Est savings of 280 ms"
+      }
+    ]
+  },
+  {
+    "route": "/calorie-calculator/",
+    "fetchTime": "2026-11-29T13:16:04.851Z",
+    "categories": {
+      "performance": 0.94,
+      "accessibility": 1,
+      "best-practices": 1,
+      "seo": 1
+    },
+    "lcp": 2539.178,
+    "fcp": 1270.1779999999999,
+    "cls": 0,
+    "tbt": 13,
+    "bytes": 272624,
+    "warnings": [],
+    "failed": [
+      {
+        "id": "largest-contentful-paint",
+        "title": "Largest Contentful Paint",
+        "display": "2.5 s"
+      },
+      {
+        "id": "speed-index",
+        "title": "Speed Index",
+        "display": "4.6 s"
+      },
+      {
+        "id": "unused-css-rules",
+        "title": "Reduce unused CSS",
+        "display": "Est savings of 17 KiB"
+      },
+      {
+        "id": "unused-javascript",
+        "title": "Reduce unused JavaScript",
+        "display": "Est savings of 26 KiB"
+      },
+      {
+        "id": "lcp-breakdown-insight",
+        "title": "LCP breakdown"
+      },
+      {
+        "id": "legacy-javascript-insight",
+        "title": "Legacy JavaScript",
+        "display": "Est savings of 15 KiB"
+      },
+      {
+        "id": "network-dependency-tree-insight",
+        "title": "Network dependency tree"
+      },
+      {
+        "id": "render-blocking-insight",
+        "title": "Render-blocking requests",
+        "display": "Est savings of 270 ms"
+      }
+    ]
+  }
+]

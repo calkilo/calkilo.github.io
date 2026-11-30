@@ -51,10 +51,21 @@ export default function PersianCalorieHub() {
         <p>این ابزار کالری غذای انتخاب‌شده را جمع می‌زند و نیاز انرژی روزانه بدن را محاسبه نمی‌کند. محاسبه با وزن در مرورگر رایگان و بدون نصب است؛ تحلیل عکس و نگهداری سابقه روزانه در اپ انجام می‌شود و شرایط دسترسی آن متفاوت است.</p>
       </details>
       <div className="fa-guide-links">
+        <Link href="/fa/calorie-calculator/">محاسبه کالری مورد نیاز روزانه (BMR و TDEE) ←</Link>
+        <Link href="/fa/bmi-calculator/">محاسبه آنلاین BMI و وزن سالم ←</Link>
+        <Link href="/fa/snappfood-nutrition-calculator/">محاسبه کالری غذای اسنپ‌فود ←</Link>
         <Link href="/fa/calories/">بانک کامل غذا و جدول ماکروها ←</Link>
-        <Link href="/calorie-calculator/">محاسبه نیاز روزانه و TDEE (انگلیسی) ←</Link>
         <Link href="/fa/photo-calorie-calculator/">تحلیل عکس غذا در اپ ←</Link>
         <Link href="/fa/ai-calorie-tracker/">ثبت سابقه روزانه و ماکروها در اپ ←</Link>
+      </div>
+      <div aria-label="کالری پرجست‌وجوترین غذاهای ایرانی">
+        <h3>کالری پرجست‌وجوترین غذاهای ایرانی</h3>
+        <div className="fa-guide-links">
+          {['rice', 'ghormeh-sabzi', 'gheymeh', 'koobideh', 'joojeh-kebab', 'falafel', 'pizza', 'adas-polo', 'fesenjan', 'zereshk-polo', 'ash-reshteh', 'kotlet'].map((itemSlug) => {
+            const item = FOOD_CALORIE_PAGES.find((f) => f.slug === itemSlug)
+            return item ? <Link key={item.slug} href={`/fa/calories/${item.slug}/`}>کالری {item.nameFa}</Link> : null
+          })}
+        </div>
       </div>
       <noscript><p>برای محاسبه تعاملی جاوااسکریپت را فعال کنید. جدول‌های کالری و منابع در بانک غذا بدون آن هم قابل خواندن هستند.</p></noscript>
     </div></div>

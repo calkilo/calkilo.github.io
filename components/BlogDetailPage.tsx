@@ -193,19 +193,25 @@ export default function BlogDetailPage({ alternateLanguagePaths, initialPost = n
           {
             '@type': 'ListItem',
             position: 1,
-            name: 'Blog',
-            item: `${SITE_URL}${getBlogArchivePath(language)}`,
+            name: language === 'fa' ? 'خانه' : 'Home',
+            item: `${SITE_URL}${language === 'en' ? '/' : `/${language}/`}`,
           },
           {
             '@type': 'ListItem',
             position: 2,
+            name: copy.navLabel,
+            item: `${SITE_URL}${getBlogArchivePath(language)}`,
+          },
+          {
+            '@type': 'ListItem',
+            position: 3,
             name: post.title,
             item: articleUrl,
           },
         ],
       },
     ]
-  }, [articleUrl, editorialCopy.author, language, post])
+  }, [articleUrl, copy.navLabel, editorialCopy.author, language, post])
 
   return (
     <StaticPageLayout
@@ -286,7 +292,18 @@ export default function BlogDetailPage({ alternateLanguagePaths, initialPost = n
                 <BlogMarkdown content={post.content} tocLabel={language === 'fa' ? 'در این مقاله می‌خوانید' : 'In this article'} emptyLabel={copy.contentUnavailable} />
               </div>
 
-              {language === 'fa' && <p className="lp-blog-app-link"><Link href="/fa/photo-calorie-calculator/">ثبت غذای روزانه با عکس در کالکیلو؛ روش بررسی و اصلاح تخمین ←</Link></p>}
+              {language === 'fa' && (
+                <section className="lp-blog-editorial-note" aria-label="ابزارهای کاربردی کالری شماری">
+                  <h2>ابزارهای رایگان کالکیلو</h2>
+                  <div className="fa-guide-links">
+                    <Link href="/fa/#online-calorie-counter">کالری شمار آنلاین غذا ←</Link>
+                    <Link href="/fa/calorie-calculator/">محاسبه کالری روزانه (TDEE) ←</Link>
+                    <Link href="/fa/bmi-calculator/">محاسبه آنلاین BMI ←</Link>
+                    <Link href="/fa/calories/">جدول کالری غذاهای ایرانی ←</Link>
+                    <Link href="/fa/photo-calorie-calculator/">کالری شمار با عکس در اپ ←</Link>
+                  </div>
+                </section>
+              )}
               <aside className="lp-blog-editorial-note" aria-labelledby="blog-editorial-note-title">
                 <h2 id="blog-editorial-note-title">{editorialCopy.noteTitle}</h2>
                 <p>{editorialCopy.note}</p>

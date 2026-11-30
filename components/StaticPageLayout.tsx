@@ -81,7 +81,13 @@ export default function StaticPageLayout({
         { label: t('Features'), href: featuresHref },
         { label: t('Choose Plan'), href: pricingHref },
         { label: blogCopy.navLabel, href: blogHref },
-        { label: language === 'fa' ? 'کالری غذاها' : 'Calorie Calculator', href: language === 'fa' ? '/fa/calories/' : RESOURCE_LINKS[0].href },
+        ...(language === 'fa'
+          ? [
+              { label: 'کالری غذاها', href: '/fa/calories/' },
+              { label: 'محاسبه کالری روزانه', href: '/fa/calorie-calculator/' },
+              { label: 'محاسبه آنلاین BMI', href: '/fa/bmi-calculator/' },
+            ]
+          : [{ label: 'Calorie Calculator', href: RESOURCE_LINKS[0].href }]),
       ],
     },
     {

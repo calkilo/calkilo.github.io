@@ -56,9 +56,19 @@ export const RESOURCE_LINKS: ReadonlyArray<ResourceLink> = [
 const LOCALIZED_RESOURCE_LINKS: Partial<Record<SiteLanguage, ReadonlyArray<ResourceLink>>> = {
   fa: [
     {
+      href: '/fa/calorie-calculator/',
+      label: 'محاسبه کالری روزانه (TDEE)',
+      description: 'محاسبه آنلاین کالری مورد نیاز روزانه، BMR و کسری کالری برای کاهش یا تثبیت وزن.',
+    },
+    {
+      href: '/fa/bmi-calculator/',
+      label: 'محاسبه آنلاین BMI',
+      description: 'محاسبه شاخص توده بدنی بزرگسالان و محدوده وزن سالم بر اساس قد.',
+    },
+    {
       href: '/fa/photo-calorie-calculator/',
       label: 'محاسبه کالری غذا با عکس',
-      description: 'صفحه اصلی محاسبه کالری غذا از روی عکس با هوش مصنوعی Calkilo.',
+      description: 'صفحه اصلی محاسبه کالری غذا از روی عکس با هوش مصنوعی کالکیلو.',
     },
     {
       href: '/fa/ai-calorie-tracker/',
@@ -71,9 +81,9 @@ const LOCALIZED_RESOURCE_LINKS: Partial<Record<SiteLanguage, ReadonlyArray<Resou
       description: 'پیگیری کالری، پروتئین، کربوهیدرات و چربی در کنار ثبت غذا از روی عکس.',
     },
     {
-      href: '/faq/',
-      label: 'سوالات متداول',
-      description: 'پاسخ پرسش‌های رایج درباره اشتراک، حریم خصوصی، همگام‌سازی و ثبت غذا با هوش مصنوعی.',
+      href: '/fa/snappfood-nutrition-calculator/',
+      label: 'محاسبه کالری غذای اسنپ‌فود',
+      description: 'تخمین کالری و درشت‌مغذی‌های غذای رستورانی با لینک منوی اسنپ‌فود.',
     },
   ],
   it: [

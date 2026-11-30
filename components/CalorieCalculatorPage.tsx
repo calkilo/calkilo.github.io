@@ -376,6 +376,11 @@ export default function CalorieCalculatorPage() {
         imagePath="/assets/hero-main.png"
         imageAlt="Calkilo daily calorie calculator"
         jsonLd={pageJsonLd}
+        language="en"
+        alternateLanguages={[
+          { lang: 'en', path: '/calorie-calculator/' },
+          { lang: 'fa', path: '/fa/calorie-calculator/' },
+        ]}
       />
 
       <SiteHeader
@@ -393,7 +398,8 @@ export default function CalorieCalculatorPage() {
           { key: 'pricing', href: '/pricing/', label: 'Choose Plan' },
         ]}
         onLanguageChange={(language) => {
-          if (language !== 'en') void router.push(`/${language}/`)
+          if (language === 'fa') void router.push('/fa/calorie-calculator/')
+          else if (language !== 'en') void router.push(`/${language}/`)
         }}
       />
 

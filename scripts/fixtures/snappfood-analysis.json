@@ -1,0 +1,62 @@
+{
+  "status": "success",
+  "quantity": 1.0,
+  "unit": "پرس",
+  "name": "جوجه مخصوص ۱۰ سیخ (ران)",
+  "summary": {
+    "calories": 1200,
+    "health_score": "6/10",
+    "protein": "100/150",
+    "carbs": "20/200",
+    "fat": "70/65"
+  },
+  "food_list": [
+    {
+      "name": "جوجه کباب ران مرغ (۱۰ سیخ، حدود 1 کیلوگرم خام ~ 800 گرم پخته)",
+      "calories": 1100
+    },
+    {
+      "name": "فلفل سبز گریل شده",
+      "calories": 10
+    },
+    {
+      "name": "روغن/ماریناد (ادویه و روغن برای مزه دار کردن)",
+      "calories": 90
+    }
+  ],
+  "nutrition_facts": [
+    {
+      "name": "کربوهیدرات",
+      "value": 20,
+      "bold": true
+    },
+    {
+      "name": "پروتئین",
+      "value": 100,
+      "bold": false
+    },
+    {
+      "name": "چربی",
+      "value": 70,
+      "bold": true
+    },
+    {
+      "name": "فیبر",
+      "value": 2.0,
+      "bold": false
+    },
+    {
+      "name": "سدیم",
+      "value": 1200.0,
+      "bold": false
+    }
+  ],
+  "source_page": {
+    "title": "جوجه مخصوص ۱۰ سیخ (ران)",
+    "url": "https://snappfood.ir/restaurant/menu/رستوران_عمارت_لاله-r-0q6ogy/product/جوجه_مخصوص__ران_-pp:2557805/?from_list=1&GAParams=&product_id=36999942",
+    "restaurant_name": "رستوران عمارت لاله",
+    "description": "پنج سیخ جوجه کباب سینه مرغ بدون استخوان 200 گرمی",
+    "image_url": "https://cdn.snappfood.ir/641x641/cdn/28/00/9/product_image/zoodfood/6a290eb440c03896964947.jpeg"
+  },
+  "coins_charged": 3
+}

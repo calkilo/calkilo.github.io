@@ -5,9 +5,9 @@ import StaticPageLayout from '../../../../components/StaticPageLayout'
 import FoodBreadcrumbs from '../../../../components/FoodBreadcrumbs'
 import ReferenceFoodNutrition from '../../../../components/ReferenceFoodNutrition'
 import { referenceFoods, getReferenceFood, referenceCategories, relatedReferenceFoods } from '../../../../lib/food-reference-server'
-import { referenceFoodPath, referenceFoodSlug, foodCategoryPath } from '../../../../lib/food-reference-routes.mjs'
+import { referenceFoodPath, referenceFoodSlug, foodCategoryPath, isIndexableFoodCategory } from '../../../../lib/food-reference-routes.mjs'
 import { type ReferenceFood } from '../../../../lib/food-reference'
-import { foodDisplayName, foodBreadcrumbSchema, foodDatasetSchema, formatFoodNumber as format } from '../../../../lib/food-seo'
+import { foodDisplayName, hasPersianFoodName, foodBreadcrumbSchema, foodDatasetSchema, formatFoodNumber as format } from '../../../../lib/food-seo'
 import { SITE_URL } from '../../../../lib/seo'
 
 type Category = { slug: string; name: string; description: string }
@@ -21,14 +21,17 @@ export const getStaticProps: GetStaticProps<Props> = async ({ params }) => {
 }
 export default function ReferenceFoodPage({ food, category, related, editorial }: Props) {
   const name = foodDisplayName(food)
+  const isCurated = hasPersianFoodName(food)
+  const isIndexable = isCurated && isIndexableFoodCategory(category.slug)
   const path = referenceFoodPath(food)
   const source = `https://fdc.nal.usda.gov/food-details/${food.id}/nutrients`
   const heading = `کالری و ارزش غذایی ${name}`
   const seoName = name.length > 72 ? `${name.slice(0,69).trim()}…` : name
+  const pageTitle = isCurated ? `کالری ${seoName} در ۱۰۰ گرم و ارزش غذایی | کالکیلو` : `کالری ${seoName} | USDA ${food.id}`
   const description = `${seoName}: ${format(food.calories)} کیلوکالری در ۱۰۰ گرم${food.protein === null ? '' : ` و ${format(food.protein)} گرم پروتئین`}. جدول مواد مغذی، محاسبه وزن وعده و منبع USDA، شناسه ${food.id}.`
   const breadcrumbs = [{ name:'خانه', path:'/fa/' },{ name:'بانک کالری غذا', path:'/fa/calories/' },{ name:category.name, path:foodCategoryPath(category.slug) },{ name, path }]
   const dataset = foodDatasetSchema(food,name,path,description)
-  return <StaticPageLayout lang="fa" hasLocalizedVersions={false} path={path.slice(3)} title={`کالری ${seoName} | USDA ${food.id}`} heading={heading} intro={description} description={description} jsonLd={[
+  return <StaticPageLayout lang="fa" hasLocalizedVersions={false} noindex={!isIndexable} path={path.slice(3)} title={pageTitle} heading={heading} intro={description} description={description} jsonLd={[
     foodBreadcrumbSchema(breadcrumbs), dataset,
     { '@context':'https://schema.org', '@type':'WebPage', '@id':`${SITE_URL}${path}`, name:heading, url:`${SITE_URL}${path}`, inLanguage:'fa', mainEntity:{ '@id':`${SITE_URL}${path}#nutrition` } },
   ]}>
@@ -60,6 +63,6 @@ export default function ReferenceFoodPage({ food, category, related, editorial }
       <div className="food-comparison-scroll"><table className="food-comparison"><thead><tr><th scope="col">نمونه غذایی</th><th scope="col">کیلوکالری</th><th scope="col">پروتئین (گرم)</th></tr></thead><tbody>{related.map(item=><tr key={item.id}><th scope="row"><Link href={referenceFoodPath(item)} prefetch={false}><bdi>{foodDisplayName(item)}</bdi></Link></th><td>{format(item.calories)}</td><td>{item.protein === null ? 'ثبت نشده' : format(item.protein)}</td></tr>)}</tbody></table></div>
       <p><Link href={foodCategoryPath(category.slug)}>مشاهده همه نمونه‌های {category.name} ←</Link></p>
     </section>
-    <section className="lp-static-card"><h2>برای غذای خانگی چه عددی را ثبت کنم؟</h2><p>اگر مواد، آب، روغن یا روش پخت غذای شما با این نمونه تفاوت دارد، حاصل محاسبه هم یک تخمین است. اجزای اضافه را جدا ثبت کنید و وزن خام و پخته را جایگزین هم نکنید.</p><Link href="/fa/photo-calorie-calculator/">راهنمای تخمین کالری غذا با عکس</Link></section>
+    <section className="lp-static-card"><h2>برای غذای خانگی چه عددی را ثبت کنم؟</h2><p>اگر مواد، آب، روغن یا روش پخت غذای شما با این نمونه تفاوت دارد، حاصل محاسبه هم یک تخمین است. اجزای اضافه را جدا ثبت کنید و وزن خام و پخته را جایگزین هم نکنید.</p><div className="fa-guide-links"><Link href="/fa/#online-calorie-counter">جمع کالری وعده در کالری شمار آنلاین ←</Link><Link href="/fa/calorie-calculator/">محاسبه کالری مورد نیاز روزانه ←</Link><Link href="/fa/photo-calorie-calculator/">راهنمای تخمین کالری غذا با عکس ←</Link></div></section>
   </StaticPageLayout>
 }

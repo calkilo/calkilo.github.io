@@ -1,0 +1,36 @@
+
+> calkilo-landing@1.0.0 test
+> node --experimental-strip-types --test scripts/food-search.test.mjs scripts/food-calculator.test.mjs scripts/blog-editorial.test.mjs scripts/snappfood.test.mjs && python3 deploy/test_redirects.py
+
+✔ Persian editorial layer retains translation identity, source snapshot, and stable meaningful date (3.64625ms)
+(node:30167) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/mohammad/work_dir/calkilo/calkilo-landing/lib/food-calculator.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/mohammad/work_dir/calkilo/calkilo-landing/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ accepts Persian/Arabic decimal weights and rejects invalid meal entries (2.025416ms)
+✔ food lookup supports observed query spellings, Persian joining, and Arabic characters (0.816ms)
+(node:30168) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/mohammad/work_dir/calkilo/calkilo-landing/lib/food-reference.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/mohammad/work_dir/calkilo/calkilo-landing/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ milk is not a pastry-category substring search (156.461916ms)
+✔ supports multiword Persian aliases and English prefixes (104.90925ms)
+✔ primary food names rank above ingredients (0.133ms)
+(node:30171) [MODULE_TYPELESS_PACKAGE_JSON] Warning: Module type of file:///Users/mohammad/work_dir/calkilo/calkilo-landing/lib/snappfood.ts is not specified and it doesn't parse as CommonJS.
+Reparsing as ES module because module syntax was detected. This incurs a performance overhead.
+To eliminate this warning, add "type": "module" to /Users/mohammad/work_dir/calkilo/calkilo-landing/package.json.
+(Use `node --trace-warnings ...` to show where the warning was created)
+✔ validates the decoded product path and optional variation (0.839334ms)
+ℹ tests 7
+ℹ suites 0
+ℹ pass 7
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 672.204292
+..
+----------------------------------------------------------------------
+Ran 2 tests in 0.000s
+
+OK

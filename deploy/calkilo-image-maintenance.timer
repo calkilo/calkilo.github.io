@@ -1,0 +1,10 @@
+[Unit]
+Description=Daily maintenance of unused Docker images
+
+[Timer]
+OnCalendar=daily
+RandomizedDelaySec=30min
+Persistent=true
+
+[Install]
+WantedBy=timers.target

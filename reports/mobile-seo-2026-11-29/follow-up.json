@@ -1,0 +1,45 @@
+{
+  "date": "2026-11-29",
+  "searchConsole": {
+    "coreWebVitals": {
+      "updated": "2026-11-28",
+      "mobile": {
+        "good": 72,
+        "needsImprovement": 0,
+        "poor": 0
+      },
+      "desktop": "Insufficient usage data"
+    },
+    "indexing": {
+      "updated": "2026-11-23",
+      "indexed": 5244,
+      "notIndexed": 208,
+      "serverError": 0
+    },
+    "inspection": {
+      "url": "https://calkilo.com/fa/photo-calorie-calculator/",
+      "indexed": true,
+      "lastCrawl": "2026-11-25",
+      "crawler": "Googlebot smartphone",
+      "fetch": "Successful",
+      "googleCanonical": "Inspected URL"
+    },
+    "sitemaps": {
+      "food": "Submitted and processed successfully: 7964 URLs",
+      "blog": "Submitted; initial Could not fetch status pending recheck"
+    }
+  },
+  "origin": {
+    "diskUsagePercent": 59,
+    "diskAvailable": "15G",
+    "maintenanceTimer": "active",
+    "maintenanceResult": "success",
+    "sitemaps": "Both return 200 at origin and public edge",
+    "logs": "Deployment account cannot read origin logs"
+  },
+  "deployment": "User requested Git push only; no manual deployment performed",
+  "badge": {
+    "source": "https://developer.apple.com/assets/elements/badges/download-on-the-app-store.svg",
+    "format": "Unmodified official SVG"
+  }
+}

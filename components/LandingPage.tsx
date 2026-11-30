@@ -1899,8 +1899,13 @@ export default function LandingPage({
         { label: copy.nav.features, href: featuresHref },
         { label: copy.nav.pricing, href: pricingHref },
         { label: copy.nav.blog, href: blogHref },
-        ...(language === 'fa' ? [{ label: 'کالری غذاها', href: '/fa/calories/' }] : []),
-        { label: localizedResourceLinks[0]?.label ?? 'AI Calorie Tracker', href: localizedResourceLinks[0]?.href ?? '/ai-calorie-tracker/' },
+        ...(language === 'fa'
+          ? [
+              { label: 'کالری غذاها', href: '/fa/calories/' },
+              { label: 'محاسبه کالری روزانه', href: '/fa/calorie-calculator/' },
+              { label: 'محاسبه آنلاین BMI', href: '/fa/bmi-calculator/' },
+            ]
+          : [{ label: localizedResourceLinks[0]?.label ?? 'AI Calorie Tracker', href: localizedResourceLinks[0]?.href ?? '/ai-calorie-tracker/' }]),
       ],
     },
     {
@@ -1917,11 +1922,19 @@ export default function LandingPage({
       title: ts('Get in Touch'),
       links: [
         { label: ts('Contact'), href: contactHref },
-        {
-          label: localizedResourceLinks[1]?.label ?? 'Photo Calorie Calculator',
-          href: localizedResourceLinks[1]?.href ?? '/photo-calorie-calculator/',
-        },
-        { label: localizedResourceLinks[2]?.label ?? 'Macro Tracker', href: localizedResourceLinks[2]?.href ?? '/macro-tracker/' },
+        ...(language === 'fa'
+          ? [
+              { label: 'محاسبه کالری غذا با عکس', href: '/fa/photo-calorie-calculator/' },
+              { label: 'کالری شمار هوش مصنوعی', href: '/fa/ai-calorie-tracker/' },
+              { label: 'محاسبه کالری اسنپ‌فود', href: '/fa/snappfood-nutrition-calculator/' },
+            ]
+          : [
+              {
+                label: localizedResourceLinks[1]?.label ?? 'Photo Calorie Calculator',
+                href: localizedResourceLinks[1]?.href ?? '/photo-calorie-calculator/',
+              },
+              { label: localizedResourceLinks[2]?.label ?? 'Macro Tracker', href: localizedResourceLinks[2]?.href ?? '/macro-tracker/' },
+            ]),
       ],
     },
   ] as const
@@ -1995,6 +2008,27 @@ export default function LandingPage({
           name: ts(plan.title),
         })),
       },
+      ...(language === 'fa'
+        ? [
+            {
+              '@context': 'https://schema.org',
+              '@type': 'WebApplication',
+              '@id': `${SITE_URL}/fa/#online-calorie-counter`,
+              name: 'کالری شمار آنلاین غذای کالکیلو',
+              applicationCategory: 'HealthApplication',
+              operatingSystem: 'Any',
+              inLanguage: 'fa',
+              isAccessibleForFree: true,
+              url: `${SITE_URL}/fa/#online-calorie-counter`,
+              description: 'محاسبه آنلاین و رایگان کالری غذاهای ایرانی بر اساس وزن آماده مصرف و جمع وعده‌ها در مرورگر بدون نیاز به نصب.',
+              offers: {
+                '@type': 'Offer',
+                price: '0',
+                priceCurrency: 'IRR',
+              },
+            },
+          ]
+        : []),
     ],
     [copy.pageDescription, language, pricingOfferUrl, seoPath, seoTitle, ts],
   )
@@ -2019,7 +2053,7 @@ export default function LandingPage({
         keywords={landingKeywords}
         noindex={isDarkVariantPage}
         imagePath="/assets/hero-main.png"
-        imageAlt="Calkilo AI calorie tracking dashboard"
+        imageAlt={language === 'fa' ? 'نمای برنامه کالری شمار هوشمند کالکیلو' : 'Calkilo AI calorie tracking dashboard'}
         preloadImagePaths={[
           {
             src: assetUrl(heroSlides[0].src),
@@ -2036,12 +2070,12 @@ export default function LandingPage({
       <SiteHeader
         ctaHref="#download"
         ctaLabel={copy.tryFree}
-        homeAriaLabel="Calkilo home"
+        homeAriaLabel={language === 'fa' ? 'صفحه اصلی کالکیلو' : 'Calkilo home'}
         homeHref={seoPath}
         isScrolled={isScrolled}
         language={language}
         languageLabel={ts('Language')}
-        navAriaLabel="Main navigation"
+        navAriaLabel={language === 'fa' ? 'ناوبری اصلی' : 'Main navigation'}
         navItems={landingHeaderItems}
         onLanguageChange={handleLanguageChange}
       />
@@ -2070,7 +2104,15 @@ export default function LandingPage({
                 src={activeHeroSlide.src}
                 srcSet={activeHeroSlide.srcSet}
                 sizes={activeHeroSlide.sizes}
-                alt={heroSlide === 0 ? 'Calkilo AI calorie tracking dashboard' : 'Calkilo nutrition summary app screen'}
+                alt={
+                  language === 'fa'
+                    ? heroSlide === 0
+                      ? 'داشبورد کالری شمار هوشمند کالکیلو'
+                      : 'نمای خلاصه تغذیه در اپلیکیشن کالکیلو'
+                    : heroSlide === 0
+                      ? 'Calkilo AI calorie tracking dashboard'
+                      : 'Calkilo nutrition summary app screen'
+                }
                 width={activeHeroSlide.width}
                 height={activeHeroSlide.height}
                 loading={heroSlide === 0 ? 'eager' : 'lazy'}

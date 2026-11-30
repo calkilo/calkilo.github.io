@@ -227,6 +227,11 @@ export default function BmiCalculatorPage() {
         imagePath="/assets/hero-main.png"
         imageAlt="Calkilo BMI calculator"
         jsonLd={pageJsonLd}
+        language="en"
+        alternateLanguages={[
+          { lang: 'en', path: '/bmi-calculator/' },
+          { lang: 'fa', path: '/fa/bmi-calculator/' },
+        ]}
       />
 
       <SiteHeader
@@ -244,7 +249,8 @@ export default function BmiCalculatorPage() {
           { key: 'pricing', href: '/pricing/', label: 'Choose Plan' },
         ]}
         onLanguageChange={(language) => {
-          if (language !== 'en') void router.push(`/${language}/`)
+          if (language === 'fa') void router.push('/fa/bmi-calculator/')
+          else if (language !== 'en') void router.push(`/${language}/`)
         }}
       />
 

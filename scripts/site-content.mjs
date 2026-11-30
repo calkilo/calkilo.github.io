@@ -36,6 +36,9 @@ const englishProductPages = [
 ]
 
 const persianPages = [
+  '/fa/calorie-calculator/',
+  '/fa/bmi-calculator/',
+  '/fa/snappfood-nutrition-calculator/',
   '/fa/calories/',
   '/fa/calories/sources/',
   ...persianFoodEstimates.map(food => `/fa/calories/${food.slug}/`),
@@ -69,6 +72,34 @@ export const STATIC_INDEXABLE_PATHS = Array.from(new Set([
   ...persianPages,
   ...italianPages,
 ])).filter(path => !seoRedirects[path])
+
+export const STATIC_ALTERNATE_CLUSTERS = [
+  ...localizedCorePaths.map((basePath) =>
+    SITE_LANGUAGES.map((lang) => ({ lang, path: localize(basePath, lang) })),
+  ),
+  [
+    { lang: 'en', path: '/ai-calorie-tracker/' },
+    { lang: 'fa', path: '/fa/ai-calorie-tracker/' },
+    { lang: 'it', path: '/it/ai-calorie-tracker/' },
+  ],
+  [
+    { lang: 'en', path: '/photo-calorie-calculator/' },
+    { lang: 'fa', path: '/fa/photo-calorie-calculator/' },
+    { lang: 'it', path: '/it/photo-calorie-calculator/' },
+  ],
+  [
+    { lang: 'en', path: '/macro-tracker/' },
+    { lang: 'fa', path: '/fa/macro-tracker/' },
+  ],
+  [
+    { lang: 'en', path: '/calorie-calculator/' },
+    { lang: 'fa', path: '/fa/calorie-calculator/' },
+  ],
+  [
+    { lang: 'en', path: '/bmi-calculator/' },
+    { lang: 'fa', path: '/fa/bmi-calculator/' },
+  ],
+]
 
 export const LLMS_SECTIONS = [
   {
@@ -104,9 +135,12 @@ export const LLMS_SECTIONS = [
   {
     title: 'Persian resources',
     links: [
-      ['Food calorie database', '/fa/calories/', 'Persian recipes and 7,793 USDA samples with crawlable categories, nutrition tables and portion calculations.'],
+      ['Persian homepage', '/fa/', 'Persian-language product overview and free browser food-weight calorie counter.'],
+      ['Persian daily calorie calculator', '/fa/calorie-calculator/', 'Free Persian BMR, TDEE, and daily calorie goal calculator.'],
+      ['Persian BMI calculator', '/fa/bmi-calculator/', 'Free Persian adult BMI and healthy weight range calculator.'],
+      ['Persian SnappFood calculator', '/fa/snappfood-nutrition-calculator/', 'Estimate meal calories and macros from SnappFood menu item URLs.'],
+      ['Food calorie database', '/fa/calories/', 'Persian recipes and curated Persian-localized USDA nutrition tables with portion calculations.'],
       ['Food data sources', '/fa/calories/sources/', 'Data provenance, historical reference version, units, missing values and portion calculation methodology.'],
-      ['Persian homepage', '/fa/', 'Persian-language product overview.'],
       ['Persian photo calorie calculator', '/fa/photo-calorie-calculator/', 'Persian guide to photo calorie estimation.'],
       ['Persian daily tracker', '/fa/ai-calorie-tracker/', 'Review daily calorie and macro records in the app.'],
       ['Kebab calorie example', '/fa/calories/kebab/', 'Example nutrition ranges and portion factors for kebab.'],

@@ -132,7 +132,6 @@ export default function SeoHead({
   articleTags,
 }: SeoHeadProps) {
   const canonicalUrl = toAbsoluteUrl(canonicalPath ?? path)
-  const pageUrl = toAbsoluteUrl(path)
   const imageUrl = toAbsoluteUrl(imagePath)
   const resolvedImageType = imageType ?? detectImageType(imagePath) ?? DEFAULT_OG_IMAGE_TYPE
   const resolvedImageWidth =
@@ -140,6 +139,7 @@ export default function SeoHead({
   const resolvedImageHeight =
     imageHeight ?? (imagePath === DEFAULT_OG_IMAGE_PATH ? DEFAULT_OG_IMAGE_HEIGHT : undefined)
   const serializedJsonLd = normalizeJsonLd(jsonLd)
+  const hasAlternates = Boolean(alternateLanguages && alternateLanguages.length > 0)
   const alternateLocales = alternateLanguages?.filter((alt) => alt.lang !== language) ?? []
   const xDefaultPath =
     alternateLanguages?.find((alt) => alt.lang === DEFAULT_LANGUAGE)?.path ?? canonicalPath ?? path
@@ -205,14 +205,18 @@ export default function SeoHead({
       <meta property="og:type" content={ogType} key="og:type" />
       <meta property="og:site_name" content={SITE_NAME} key="og:site_name" />
       <meta property="og:locale" content={LOCALE_MAP[language] || 'en_US'} key="og:locale" />
-      <meta property="og:url" content={pageUrl} key="og:url" />
+      <meta property="og:url" content={canonicalUrl} key="og:url" />
       {alternateLocales.map((alt) => (
         <meta property="og:locale:alternate" content={LOCALE_MAP[alt.lang]} key={`og:locale:${alt.lang}`} />
       ))}
-      {alternateLanguages?.map((alt) => (
-        <link rel="alternate" hrefLang={alt.lang} href={toAbsoluteUrl(alt.path)} key={`hreflang:${alt.lang}`} />
-      ))}
-      <link rel="alternate" hrefLang="x-default" href={toAbsoluteUrl(xDefaultPath)} key="hreflang:x-default" />
+      {hasAlternates
+        ? alternateLanguages?.map((alt) => (
+            <link rel="alternate" hrefLang={alt.lang} href={toAbsoluteUrl(alt.path)} key={`hreflang:${alt.lang}`} />
+          ))
+        : null}
+      {hasAlternates ? (
+        <link rel="alternate" hrefLang="x-default" href={toAbsoluteUrl(xDefaultPath)} key="hreflang:x-default" />
+      ) : null}
       <meta property="og:title" content={title} key="og:title" />
       <meta property="og:description" content={description} key="og:description" />
       <meta property="og:image" content={imageUrl} key="og:image" />
@@ -244,7 +248,7 @@ export default function SeoHead({
         : null}
 
       <meta name="twitter:card" content="summary_large_image" key="twitter:card" />
-      <meta name="twitter:url" content={pageUrl} key="twitter:url" />
+      <meta name="twitter:url" content={canonicalUrl} key="twitter:url" />
       <meta name="twitter:title" content={title} key="twitter:title" />
       <meta name="twitter:description" content={description} key="twitter:description" />
       <meta name="twitter:image" content={imageUrl} key="twitter:image" />
