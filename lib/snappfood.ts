@@ -3,7 +3,9 @@ export const exampleUrl =
 
 const SNAPPFOOD_HOST_PREFIX_RE = /^https?:\/\/(?:(?:www|m)\.)?snappfood\.ir\//i
 const SNAPPFOOD_PRODUCT_PATH_RE =
-  /^\/(?:restaurant|caffe|bakery|confectionery|icecream|juice|protein|supermarket|fruit|nut|dairy|attari|other)\/menu\/[^/]+-r-[a-zA-Z0-9]+\/product\/[^/]+-pp:[0-9]+\/?$/
+  /^\/(?:restaurant|caffe|bakery|confectionery|icecream|juice|protein|supermarket|fruit|nut|dairy|attari|other)\/menu\/[^/]+-r-[a-zA-Z0-9]+\/product\/[^/]+-(?:pp:[0-9]+|p?pv:[0-9]+)(?:\/(?:party|eco|meal-for-one))?\/?$/
+const SNAPPFOOD_PRODUCT_DETAILS_PATH_RE =
+  /^\/product-details\/[a-zA-Z0-9_-]+\/(?:(?:[^/]+-)?(?:pp:[0-9]+|p?pv:[0-9]+)|[0-9]+)\/?$/
 
 export function extractSnappfoodUrl(input: string): string {
   const trimmed = input.trim()
@@ -14,13 +16,21 @@ export function extractSnappfoodUrl(input: string): string {
 
 export function validateProductUrl(input: string) {
   const raw = input.trim()
-  const invalid = 'لینک کامل یک غذا را از منوی رستوران یا کافه در اسنپ‌فود وارد کنید.'
+  const invalid = 'لینک کامل یک غذا را از منوی رستوران، کافه یا فودپارتی در اسنپ‌فود وارد کنید.'
   // Check the original authority too: URL normalizes empty credentials and default ports.
   if (!SNAPPFOOD_HOST_PREFIX_RE.test(raw) || /[\s\\]|%(?![\da-f]{2})/i.test(raw)) return invalid
   try {
     const url = new URL(raw)
     const path = decodeURIComponent(url.pathname)
-    if (!SNAPPFOOD_PRODUCT_PATH_RE.test(path)) return invalid
+    const isMenuProduct = SNAPPFOOD_PRODUCT_PATH_RE.test(path)
+    const isProductDetails = SNAPPFOOD_PRODUCT_DETAILS_PATH_RE.test(path)
+    if (!isMenuProduct && !isProductDetails) return invalid
+    if (isProductDetails) {
+      const codes = url.searchParams.getAll('code').length
+        ? url.searchParams.getAll('code')
+        : url.searchParams.getAll('vendorCode')
+      if (codes.length !== 1 || !/^[a-zA-Z0-9]+$/.test(codes[0])) return invalid
+    }
     const ids = url.searchParams.getAll('product_id')
     if (ids.length > 1 || (ids.length && !/^\d+$/.test(ids[0]))) {
       return 'شناسه گزینهٔ غذا در لینک نامعتبر است. لینک غذا را دوباره کپی کنید.'

@@ -9,9 +9,12 @@ import {
   withProductVariation,
 } from '../lib/snappfood.ts'
 
-test('validates the decoded product path, verticals, mobile host, and optional variation', () => {
+test('validates the decoded product path, verticals, product-details party links, mobile host, and optional variation', () => {
   const cafeUrl = 'https://m.snappfood.ir/caffe/menu/کافه_لامیز-r-abc123/product/لاته-pp:987654/'
   const bakeryUrl = 'https://www.snappfood.ir/bakery/menu/نان_سحر-r-xyz9/product/کروسان-pp:112233/?product_id=4455'
+  const partyDetailsUrl = 'https://snappfood.ir/product-details/party/34203243/?vendorId=293019&code=0jo4zr&superType=1'
+  const ecoDetailsUrl = 'https://snappfood.ir/product-details/eco/34203243/?code=0jo4zr'
+  const menuPartyUrl = 'https://snappfood.ir/restaurant/menu/تله_پیتزا-r-0jo4zr/product/پیتزا-pv:34203243/party'
   for (const url of [
     exampleUrl,
     new URL(exampleUrl).href,
@@ -19,6 +22,9 @@ test('validates the decoded product path, verticals, mobile host, and optional v
     exampleUrl.replace('https://', 'http://www.'),
     cafeUrl,
     bakeryUrl,
+    partyDetailsUrl,
+    ecoDetailsUrl,
+    menuPartyUrl,
   ]) {
     assert.equal(validateProductUrl(' ' + url + ' '), undefined, `Expected valid: ${url}`)
   }
@@ -33,6 +39,7 @@ test('validates the decoded product path, verticals, mobile host, and optional v
     exampleUrl.replace('36999942', ''),
     exampleUrl.replace('36999942', '1.3'),
     exampleUrl + '&product_id=2',
+    'https://snappfood.ir/product-details/party/34203243/?vendorId=293019',
   ]) {
     assert.ok(validateProductUrl(url), `Expected invalid: ${url}`)
   }
