@@ -57,8 +57,16 @@ export default function SiteHeader({
     document.addEventListener('pointerdown', onPointer)
     return () => { document.removeEventListener('keydown', onKey); document.removeEventListener('pointerdown', onPointer) }
   }, [menuOpen])
-  const navigationItems = language === 'fa' && !navItems.some(item => item.key === 'foods')
-    ? [...navItems, { key: 'foods', href: '/fa/calories/', label: 'کالری غذاها' }]
+  const navigationItems = language === 'fa'
+    ? [
+        ...navItems,
+        ...(!navItems.some(item => item.key === 'foods')
+          ? [{ key: 'foods', href: '/fa/calories/', label: 'کالری غذاها' }]
+          : []),
+        ...(!navItems.some(item => item.key === 'snappfood')
+          ? [{ key: 'snappfood', href: '/fa/snappfood-nutrition-calculator/', label: 'کالری اسنپ‌فود' }]
+          : []),
+      ]
     : navItems
 
   return (

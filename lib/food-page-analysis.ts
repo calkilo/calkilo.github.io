@@ -1,5 +1,6 @@
-const API_BASE_URL = 'https://api.calkilo.com'
+export const API_BASE_URL = (process.env.NEXT_PUBLIC_API_BASE_URL || 'https://api.calkilo.com').replace(/\/+$/u, '')
 const ANALYZE_ENDPOINT = `${API_BASE_URL}/food-page-analyze/`
+export const PUBLIC_SNAPPFOOD_ANALYZE_ENDPOINT = `${API_BASE_URL}/public/snappfood-analyze/`
 const ACCESS_TOKEN_STORAGE_KEYS = [
   'access_token',
   'accessToken',
@@ -52,6 +53,12 @@ interface NutritionFact {
   [key: string]: unknown
 }
 
+export interface SnappfoodVariation {
+  id: string
+  title: string
+  description?: string
+}
+
 export interface SourcePage {
   url?: string
   title?: string
@@ -65,11 +72,14 @@ export interface SourcePage {
   item_uuids?: string[]
   options?: unknown
   customizations?: unknown
+  available_variations?: SnappfoodVariation[]
+  selected_variation_id?: string | null
   [key: string]: unknown
 }
 
 export interface FoodPageAnalysisResponse {
   status?: string
+  cached?: boolean
   meal_type?: MealType | null
   quantity?: number | string | null
   unit?: string | null
@@ -263,6 +273,32 @@ export async function requestFoodPageAnalysis(url: string, accessToken: string |
     },
     body: JSON.stringify({ url: url.trim(), save_meal: saveMeal }),
     signal,
+  })
+  return { response, payload: await readResponsePayload(response) }
+}
+
+export async function requestPublicSnappfoodAnalysis(
+  url: string,
+  options: {
+    language?: 'fa' | 'en'
+    productId?: string
+    signal?: AbortSignal
+  } = {},
+) {
+  const body: Record<string, string> = {
+    url: url.trim(),
+    language: options.language ?? 'fa',
+  }
+  if (options.productId) {
+    body.product_id = options.productId
+  }
+  const response = await fetch(PUBLIC_SNAPPFOOD_ANALYZE_ENDPOINT, {
+    method: 'POST',
+    headers: {
+      'Content-Type': 'application/json',
+    },
+    body: JSON.stringify(body),
+    signal: options.signal,
   })
   return { response, payload: await readResponsePayload(response) }
 }

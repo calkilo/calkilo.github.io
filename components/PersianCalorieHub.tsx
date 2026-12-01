@@ -1,17 +1,38 @@
 import { trackUiEvent } from '../lib/analytics'
-import { useRef, useState } from 'react'
+import { useRef, useState, type FormEvent } from 'react'
 import Link from 'next/link'
+import { useRouter } from 'next/router'
 import { FOOD_CALORIE_PAGES } from '../lib/food-calorie-pages'
 import { matchesCalculatorFood, parseFoodWeight } from '../lib/food-calculator'
+import { extractSnappfoodUrl, validateProductUrl } from '../lib/snappfood'
 
 const format = (value: number) => new Intl.NumberFormat('fa-IR', { maximumFractionDigits: 1 }).format(value)
 
 export default function PersianCalorieHub() {
+  const router = useRouter()
   const hasTrackedCompletion = useRef(false)
   const [query, setQuery] = useState('')
   const [slug, setSlug] = useState('rice')
   const [grams, setGrams] = useState('100')
   const [items, setItems] = useState<{ name: string; grams: number; calories: number }[]>([])
+  const [snappfoodUrl, setSnappfoodUrl] = useState('')
+  const [snappfoodError, setSnappfoodError] = useState('')
+
+  function submitSnappfood(event: FormEvent) {
+    event.preventDefault()
+    const extracted = extractSnappfoodUrl(snappfoodUrl)
+    if (!extracted) {
+      void router.push('/fa/snappfood-nutrition-calculator/')
+      return
+    }
+    const invalid = validateProductUrl(extracted)
+    if (invalid) {
+      setSnappfoodError(invalid)
+      return
+    }
+    setSnappfoodError('')
+    void router.push(`/fa/snappfood-nutrition-calculator/?url=${encodeURIComponent(extracted)}`)
+  }
   const matches = FOOD_CALORIE_PAGES.filter(item => matchesCalculatorFood(item, query))
   const food = matches.find(item => item.slug === slug) ?? matches[0]
   const weight = parseFoodWeight(grams)
@@ -50,6 +71,28 @@ export default function PersianCalorieHub() {
         <p>کالری وعده = کالری در ۱۰۰ گرم × وزن غذای آماده ÷ ۱۰۰. برای مثال، ۲۰۰ گرم برنج پخته از نمونه ۱۳۰ کیلوکالری، ۲۶۰ کیلوکالری دارد؛ روغن و خورشت را جدا حساب کنید.</p>
         <p>این ابزار کالری غذای انتخاب‌شده را جمع می‌زند و نیاز انرژی روزانه بدن را محاسبه نمی‌کند. محاسبه با وزن در مرورگر رایگان و بدون نصب است؛ تحلیل عکس و نگهداری سابقه روزانه در اپ انجام می‌شود و شرایط دسترسی آن متفاوت است.</p>
       </details>
+      <div className="snappfood-quick-card" id="snappfood-calorie-counter">
+        <h3>محاسبه آنلاین کالری غذای اسنپ‌فود</h3>
+        <p>لینک غذای انتخابی‌تان در منوی اسنپ‌فود را اینجا وارد کنید تا در یک صفحه، کالری، پروتئین، کربوهیدرات، چربی و جمع سفارش‌تان محاسبه شود.</p>
+        <form className="snappfood-quick-form" onSubmit={submitSnappfood} noValidate>
+          <label className="sr-only" htmlFor="hub-snappfood-url">لینک غذای اسنپ‌فود</label>
+          <input
+            id="hub-snappfood-url"
+            dir="ltr"
+            type="url"
+            inputMode="url"
+            placeholder="https://snappfood.ir/restaurant/menu/…"
+            value={snappfoodUrl}
+            onChange={e => {
+              setSnappfoodUrl(e.target.value)
+              setSnappfoodError('')
+            }}
+          />
+          <button type="submit" className="lp-btn lp-btn--solid">محاسبه کالری اسنپ‌فود</button>
+          <Link className="lp-btn lp-btn--outline" href="/fa/snappfood-nutrition-calculator/">باز کردن صفحه ابزار</Link>
+        </form>
+        {snappfoodError && <p role="alert">{snappfoodError}</p>}
+      </div>
       <div className="fa-guide-links">
         <Link href="/fa/calorie-calculator/">محاسبه کالری مورد نیاز روزانه (BMR و TDEE) ←</Link>
         <Link href="/fa/bmi-calculator/">محاسبه آنلاین BMI و وزن سالم ←</Link>

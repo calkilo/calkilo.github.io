@@ -84,6 +84,7 @@ export default function StaticPageLayout({
         ...(language === 'fa'
           ? [
               { label: 'کالری غذاها', href: '/fa/calories/' },
+              { label: 'محاسبه کالری اسنپ‌فود', href: '/fa/snappfood-nutrition-calculator/' },
               { label: 'محاسبه کالری روزانه', href: '/fa/calorie-calculator/' },
               { label: 'محاسبه آنلاین BMI', href: '/fa/bmi-calculator/' },
             ]

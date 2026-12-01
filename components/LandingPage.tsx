@@ -2089,7 +2089,12 @@ export default function LandingPage({
                 {' '}<span>{copy.heroTitleB}</span>
               </h1>
               <p>{copy.heroDescription}</p>
-              {language === 'fa' && <p><a className="lp-btn lp-btn--solid" href="#online-calorie-counter">محاسبه آنلاین کالری غذا</a></p>}
+              {language === 'fa' && (
+                <div className="lp-hero-tools">
+                  <a className="lp-btn lp-btn--solid" href="#online-calorie-counter">محاسبه آنلاین کالری غذا</a>
+                  <Link className="lp-btn lp-btn--outline" href="/fa/snappfood-nutrition-calculator/">محاسبه کالری اسنپ‌فود</Link>
+                </div>
+              )}
               <div className="lp-store-label">{copy.availableOn}</div>
               <StoreButtons language={language} />
               <p className="lp-store-note">{language === 'fa' ? 'دانلود رایگان؛ دارای خرید درون‌برنامه‌ای. شرایط دسترسی و قیمت نهایی را در اپ ببینید.' : ts('Free download. In-app purchases available.')}</p>

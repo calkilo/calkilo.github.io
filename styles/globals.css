@@ -300,6 +300,59 @@ html.lp-motion-ready .lp-reveal.lp-reveal--pop:not(.is-visible) {
   color: #121212;
 }
 
+.lp-btn--outline {
+  background: transparent;
+  border: 1.5px solid rgba(18, 18, 18, 0.24);
+  color: var(--lp-text);
+}
+
+.lp-btn--outline:hover {
+  border-color: var(--lp-accent-dark);
+  color: var(--lp-accent-text);
+}
+
+.lp-page--dark .lp-btn--outline {
+  border-color: rgba(255, 255, 255, 0.28);
+}
+
+.lp-hero-tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin: 18px 0 0;
+}
+
+.snappfood-quick-card {
+  margin-top: 20px;
+  padding: clamp(16px, 2.5vw, 24px);
+  border-radius: 18px;
+  background: linear-gradient(135deg, rgba(0, 212, 72, 0.08) 0%, rgba(10, 170, 64, 0.03) 100%);
+  border: 1px solid rgba(0, 212, 72, 0.28);
+}
+
+.snappfood-quick-card h3 {
+  margin: 0 0 6px;
+}
+
+.snappfood-quick-form {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  align-items: center;
+  margin-top: 12px;
+}
+
+.snappfood-quick-form input {
+  flex: 1 1 280px;
+  min-height: 48px;
+  border-radius: 12px;
+  border: 1px solid var(--lp-border);
+  background: var(--lp-card);
+  color: var(--lp-text);
+  padding: 10px 14px;
+  font: inherit;
+}
+
 .lp-lang {
   align-items: center;
   background: linear-gradient(180deg, var(--lp-accent) 0%, var(--lp-accent-dark) 100%);
