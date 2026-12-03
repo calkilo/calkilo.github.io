@@ -450,7 +450,13 @@ for (const language of SITE_LANGUAGES) {
       DETAIL_CONCURRENCY,
       (post) => {
         const previousPost = previousPostsBySlug.get(post.slug)
-        if (previousPost && previousPost.updated_at === post.updated_at) return previousPost
+        if (
+          previousPost &&
+          previousPost.updated_at === post.updated_at &&
+          previousPost.image_url === post.image_url
+        ) {
+          return previousPost
+        }
         return fetchPostDetail(post, language)
       },
     )
