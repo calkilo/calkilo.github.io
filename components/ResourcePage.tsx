@@ -152,12 +152,22 @@ export default function ResourcePage({ page, pageKey, lang, alternateLanguages }
       ],
     },
   ] as const
-  const navItems = [
-    { key: 'home', href: toLocalizedPath('/', language), label: t('Home') },
-    { key: 'features', href: featuresHref, label: t('Features') },
-    { key: 'pricing', href: pricingHref, label: t('Choose Plan') },
-    { key: 'contact', href: toLocalizedPath('/contact', language), label: t('Contact') },
-  ]
+  const navItems = language === 'fa'
+    ? [
+        { key: 'home', href: '/fa/', label: 'خانه' },
+        { key: 'calculator', href: '/fa/calorie-calculator/', label: 'کالری روزانه' },
+        { key: 'foods', href: '/fa/calories/', label: 'کالری غذاها' },
+        { key: 'snappfood', href: '/fa/snappfood-nutrition-calculator/', label: 'کالری اسنپ‌فود' },
+        { key: 'blog', href: '/fa/blog/', label: 'وبلاگ' },
+        { key: 'contact', href: '/fa/contact/', label: 'تماس' },
+      ]
+    : [
+        { key: 'home', href: toLocalizedPath('/', language), label: t('Home') },
+        { key: 'features', href: featuresHref, label: t('Features') },
+        { key: 'pricing', href: pricingHref, label: t('Choose Plan') },
+        { key: 'blog', href: toLocalizedPath('/blog', language), label: t('Blog') },
+        { key: 'contact', href: toLocalizedPath('/contact', language), label: t('Contact') },
+      ]
   const pageJsonLd = [
     {
       '@context': 'https://schema.org',

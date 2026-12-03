@@ -16,10 +16,11 @@ const blogSitemapPath = fileURLToPath(new URL('../public/blog-sitemap.xml', impo
 const staticSitemapPath = fileURLToPath(new URL('../public/sitemap.xml', import.meta.url))
 const llmsPath = fileURLToPath(new URL('../public/llms.txt', import.meta.url))
 const redirectsPath = fileURLToPath(new URL('../public/_redirects', import.meta.url))
-const MAX_PAGES = 20
+const MAX_PAGES = 50
 const seoRedirects = JSON.parse(await readFile(new URL('../data/seo-redirects.json', import.meta.url), 'utf8'))
 const MAX_RETRIES = 8
 const DETAIL_CONCURRENCY = 1
+const requireFreshBlog = process.env.CALKILO_REQUIRE_FRESH_BLOG === '1'
 
 function sleep(milliseconds) {
   return new Promise((resolve) => setTimeout(resolve, milliseconds))
@@ -407,11 +408,11 @@ if (process.env.CALKILO_OFFLINE_BUILD === '1') {
 const listPostsByLanguage = {}
 for (const language of SITE_LANGUAGES) {
   try {
-    const listRetries = previousManifest?.languages?.[language] ? 2 : MAX_RETRIES
+    const listRetries = requireFreshBlog || !previousManifest?.languages?.[language] ? MAX_RETRIES : 4
     listPostsByLanguage[language] = await fetchPostList(language, listRetries)
     console.log(`Fetched ${listPostsByLanguage[language].length} ${language} blog summaries.`)
   } catch (error) {
-    if (!previousManifest?.languages?.[language]) throw error
+    if (requireFreshBlog || !previousManifest?.languages?.[language]) throw error
     listPostsByLanguage[language] = null
     console.warn(`Using the previous ${language} snapshot because the blog list could not be refreshed: ${error instanceof Error ? error.message : error}`)
   }
@@ -429,6 +430,9 @@ for (const language of SITE_LANGUAGES) {
 
   const previousSlugCount = previousLanguageData?.allSlugs?.length || 0
   if (previousSlugCount > 0 && allPosts.length < Math.ceil(previousSlugCount * 0.8)) {
+    if (requireFreshBlog) {
+      throw new Error(`Blog API count for ${language} dropped unexpectedly from ${previousSlugCount} to ${allPosts.length}.`)
+    }
     manifestLanguages[language] = consolidateLanguageData(previousLanguageData)
     console.warn(`Using the previous ${language} snapshot because the API count dropped unexpectedly from ${previousSlugCount} to ${allPosts.length}.`)
     continue
@@ -451,7 +455,7 @@ for (const language of SITE_LANGUAGES) {
       },
     )
   } catch (error) {
-    if (!previousLanguageData) throw error
+    if (requireFreshBlog || !previousLanguageData) throw error
     manifestLanguages[language] = consolidateLanguageData(previousLanguageData)
     console.warn(`Using the previous complete ${language} snapshot because article refresh failed: ${error instanceof Error ? error.message : error}`)
     continue

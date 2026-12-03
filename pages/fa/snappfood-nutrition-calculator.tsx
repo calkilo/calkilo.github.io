@@ -231,6 +231,8 @@ export default function SnappfoodCalculator() {
     <StaticPageLayout
       lang="fa"
       path="/snappfood-nutrition-calculator/"
+      activeNav="snappfood"
+      kicker="ابزار آنلاین اسنپ‌فود"
       hasLocalizedVersions={false}
       title={`${heading} | تخمین آنلاین کالری و ماکرو غذاهای اسنپ‌فود - کالکیلو`}
       heading={heading}

@@ -335,13 +335,27 @@ export default function PersianCalorieCalculatorPage() {
                 <fieldset>
                   <legend>اطلاعات بدنی</legend>
                   <div className="lp-calculator-field-grid">
-                    <label>
-                      <span>جنسیت در معادله</span>
-                      <select value={sex} onChange={(e) => setSex(e.target.value as Sex)}>
-                        <option value="female">زن</option>
-                        <option value="male">مرد</option>
-                      </select>
-                    </label>
+                    <div className="lp-calculator-field">
+                      <span id="fa-calc-sex-label" className="lp-calculator-field-label">جنسیت در معادله</span>
+                      <div className="lp-calculator-segmented" role="group" aria-labelledby="fa-calc-sex-label">
+                        <button
+                          type="button"
+                          className={sex === 'female' ? 'is-active' : undefined}
+                          aria-pressed={sex === 'female'}
+                          onClick={() => setSex('female')}
+                        >
+                          زن
+                        </button>
+                        <button
+                          type="button"
+                          className={sex === 'male' ? 'is-active' : undefined}
+                          aria-pressed={sex === 'male'}
+                          onClick={() => setSex('male')}
+                        >
+                          مرد
+                        </button>
+                      </div>
+                    </div>
                     <label>
                       <span>سن (۱۸ تا ۱۰۰ سال)</span>
                       <div className="lp-calculator-input-wrap">

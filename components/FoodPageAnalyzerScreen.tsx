@@ -609,7 +609,7 @@ export default function FoodPageAnalyzerScreen({
       </main>
 
       <SiteFooter
-        copyright={`Copyright ${new Date().getFullYear()} Calkilo. All rights reserved.`}
+        copyright={`© ${new Date().getFullYear()} Calkilo. All rights reserved.`}
         description={footerDescription}
         homeAriaLabel="Calkilo home"
         homeHref="/"

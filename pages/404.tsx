@@ -8,14 +8,24 @@ const HELPFUL_LINKS = [
     description: 'Return to the main Calkilo landing page.',
   },
   {
+    href: '/calorie-calculator/',
+    label: 'Daily Calorie Calculator',
+    description: 'Estimate your daily BMR, TDEE, and weight-goal calories.',
+  },
+  {
+    href: '/bmi-calculator/',
+    label: 'BMI Calculator',
+    description: 'Check adult BMI and your healthy-weight range.',
+  },
+  {
     href: '/features/',
     label: 'Features',
     description: 'Explore AI photo calorie tracking, macros, and integrations.',
   },
   {
-    href: '/pricing/',
-    label: 'Pricing',
-    description: 'Compare monthly and yearly Calkilo premium plans.',
+    href: '/blog/',
+    label: 'Nutrition Blog',
+    description: 'Read practical nutrition and calorie-tracking guides.',
   },
   {
     href: '/contact/',

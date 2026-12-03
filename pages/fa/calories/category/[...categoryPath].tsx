@@ -26,7 +26,7 @@ export default function FoodCategoryPage({ category,page,foods }: Props) {
   const description = `${format(category.count)} نمونه در گروه ${category.name}؛ صفحه ${format(page)} از ${format(pages)}. کالری و پروتئین در ۱۰۰ گرم، جدول ارزش غذایی و محاسبه وزن هر غذا با منبع USDA.`
   const breadcrumbs = [{name:'خانه',path:'/fa/'},{name:'بانک کالری غذا',path:'/fa/calories/'},{name:category.name,path:foodCategoryPath(category.slug)},...(page>1 ? [{name:`صفحه ${format(page)}`,path}] : [])]
   const pageNumbers = Array.from({ length:pages },(_,i)=>i+1)
-  return <StaticPageLayout lang="fa" hasLocalizedVersions={false} noindex={!isIndexable} path={path.slice(3)} title={`${heading} | کالکیلو`} heading={heading} description={description} intro={description} jsonLd={[
+  return <StaticPageLayout lang="fa" activeNav="foods" kicker="گروه غذایی" hasLocalizedVersions={false} noindex={!isIndexable} path={path.slice(3)} title={`${heading} | کالکیلو`} heading={heading} description={description} intro={description} jsonLd={[
     foodBreadcrumbSchema(breadcrumbs),
     { '@context':'https://schema.org', '@type':'CollectionPage', name:heading, url:`${SITE_URL}${path}`, inLanguage:'fa', mainEntity:{ '@type':'ItemList', numberOfItems:foods.length, itemListElement:foods.map((food,i)=>({ '@type':'ListItem', position:(page-1)*FOOD_CATEGORY_PAGE_SIZE+i+1, name:foodDisplayName(food), url:`${SITE_URL}${referenceFoodPath(food)}` })) } },
   ]}>

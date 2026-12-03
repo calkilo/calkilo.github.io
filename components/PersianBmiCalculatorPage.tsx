@@ -337,15 +337,18 @@ export default function PersianBmiCalculatorPage() {
                 <h2 id="fa-bmi-categories-heading">تفسیر محدوده‌های شاخص توده بدنی</h2>
               </div>
               <div className="lp-bmi-category-list">
-                {BMI_CATEGORIES.map((category) => (
-                  <article key={category.label}>
-                    <span style={{ background: category.tone }} />
-                    <div>
-                      <strong>{category.label}</strong>
-                      <small>{category.rangeLabel}</small>
-                    </div>
-                  </article>
-                ))}
+                {BMI_CATEGORIES.map((category) => {
+                  const isActive = result?.category.label === category.label
+                  return (
+                    <article key={category.label} className={isActive ? 'is-active' : undefined}>
+                      <span style={{ background: category.tone }} />
+                      <div>
+                        <strong>{category.label}</strong>
+                        <small>{category.rangeLabel}</small>
+                      </div>
+                    </article>
+                  )
+                })}
               </div>
             </section>
 

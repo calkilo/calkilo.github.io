@@ -7,7 +7,7 @@ import {
 } from './site-language'
 
 const DEFAULT_BLOG_API_BASE_URL = 'https://api.calkilo.com'
-const MAX_PAGINATED_REQUESTS = 12
+const MAX_PAGINATED_REQUESTS = 50
 const MAX_REQUEST_RETRIES = 4
 
 function trimTrailingSlashes(value: string): string {

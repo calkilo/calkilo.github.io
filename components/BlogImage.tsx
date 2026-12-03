@@ -13,7 +13,10 @@ export default function BlogImage({ alt, className, loading = 'lazy', src }: Blo
   if (!src || hasFailed) {
     return (
       <div className={`lp-blog-image-placeholder${className ? ` ${className}` : ''}`} role="img" aria-label={alt}>
-        <span>Calkilo</span>
+        <span className="lp-blog-image-placeholder-mark">
+          <span className="lp-blog-image-placeholder-dot" aria-hidden="true" />
+          <span>Calkilo</span>
+        </span>
       </div>
     )
   }

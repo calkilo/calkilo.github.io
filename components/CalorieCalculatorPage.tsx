@@ -457,11 +457,13 @@ export default function CalorieCalculatorPage() {
               <ol className="lp-calculator-progress" aria-label="Calculator progress">
                 {['Your body', 'Activity', 'Goal', 'Results'].map((label, index) => {
                   const itemStep = index + 1
+                  const isClickable = itemStep < step
                   return (
                     <li
                       key={label}
-                      className={`${itemStep === step ? 'is-current' : ''}${itemStep < step ? ' is-complete' : ''}`}
+                      className={`${itemStep === step ? 'is-current' : ''}${itemStep < step ? ' is-complete' : ''}${isClickable ? ' is-clickable' : ''}`}
                       aria-current={itemStep === step ? 'step' : undefined}
+                      onClick={isClickable ? () => { setStep(itemStep); setError('') } : undefined}
                     >
                       <span>{itemStep < step ? '✓' : itemStep}</span>
                       <strong>{label}</strong>
@@ -479,13 +481,27 @@ export default function CalorieCalculatorPage() {
                         These details are used to estimate resting calorie needs with the Mifflin-St Jeor equation.
                       </p>
                       <div className="lp-calculator-field-grid">
-                        <label>
-                          <span>Sex used by the equation</span>
-                          <select value={values.sex} onChange={(event) => updateValue('sex', event.target.value as Sex)}>
-                            <option value="female">Female</option>
-                            <option value="male">Male</option>
-                          </select>
-                        </label>
+                        <div className="lp-calculator-field">
+                          <span id="calc-sex-label" className="lp-calculator-field-label">Sex used by the equation</span>
+                          <div className="lp-calculator-segmented" role="group" aria-labelledby="calc-sex-label">
+                            <button
+                              type="button"
+                              className={values.sex === 'female' ? 'is-active' : undefined}
+                              aria-pressed={values.sex === 'female'}
+                              onClick={() => updateValue('sex', 'female')}
+                            >
+                              Female
+                            </button>
+                            <button
+                              type="button"
+                              className={values.sex === 'male' ? 'is-active' : undefined}
+                              aria-pressed={values.sex === 'male'}
+                              onClick={() => updateValue('sex', 'male')}
+                            >
+                              Male
+                            </button>
+                          </div>
+                        </div>
                         <label>
                           <span>Age</span>
                           <div className="lp-calculator-input-wrap">

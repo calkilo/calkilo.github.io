@@ -195,7 +195,7 @@ export default function ScanExamplePage({ example }: ScanExamplePageProps) {
               <div className="lp-food-stat-grid" aria-label={`نمونه اسکن ${example.foodNameFa}`}>
                 <article>
                   <span>کالری تخمینی</span>
-                  <strong>{example.estimatedCalories}</strong>
+                  <strong>{macroFormatter.format(example.estimatedCalories)}</strong>
                   <small>کیلوکالری</small>
                 </article>
                 <article>
@@ -214,6 +214,27 @@ export default function ScanExamplePage({ example }: ScanExamplePageProps) {
                   <small>تخمینی</small>
                 </article>
               </div>
+              {(() => {
+                const macroTotal = example.protein * 4 + example.carbs * 4 + example.fat * 9
+                if (macroTotal <= 0) return null
+                const proteinPct = Math.round((example.protein * 400) / macroTotal)
+                const carbsPct = Math.round((example.carbs * 400) / macroTotal)
+                const fatPct = Math.max(0, 100 - proteinPct - carbsPct)
+                return (
+                  <div className="lp-scan-macro-bar-wrap" aria-label="سهم درشت‌مغذی‌ها از انرژی نمونه">
+                    <div className="lp-scan-macro-bar" aria-hidden="true">
+                      <span className="lp-scan-macro-protein" style={{ width: `${proteinPct}%` }} />
+                      <span className="lp-scan-macro-carbs" style={{ width: `${carbsPct}%` }} />
+                      <span className="lp-scan-macro-fat" style={{ width: `${fatPct}%` }} />
+                    </div>
+                    <div className="lp-scan-macro-legend">
+                      <span><span className="lp-scan-macro-dot lp-scan-macro-protein" />پروتئین {macroFormatter.format(proteinPct)}٪</span>
+                      <span><span className="lp-scan-macro-dot lp-scan-macro-carbs" />کربوهیدرات {macroFormatter.format(carbsPct)}٪</span>
+                      <span><span className="lp-scan-macro-dot lp-scan-macro-fat" />چربی {macroFormatter.format(fatPct)}٪</span>
+                    </div>
+                  </div>
+                )
+              })()}
             </section>
 
             <section className="lp-static-card">

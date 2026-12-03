@@ -494,20 +494,26 @@ export default function BmiCalculatorPage() {
                 <h2 id="bmi-categories-heading">BMI categories at a glance</h2>
               </div>
               <div className="lp-bmi-category-list">
-                {BMI_CATEGORIES.slice(0, 4).map((category, index) => (
-                  <article key={category.label}>
-                    <span style={{ background: category.tone }} />
-                    <div>
-                      <strong>{index === 3 ? 'Obesity' : category.label}</strong>
-                      <small>
-                        {index === 0 && 'Below 18.5'}
-                        {index === 1 && '18.5 to 24.9'}
-                        {index === 2 && '25.0 to 29.9'}
-                        {index === 3 && '30.0 or above'}
-                      </small>
-                    </div>
-                  </article>
-                ))}
+                {BMI_CATEGORIES.slice(0, 4).map((category, index) => {
+                  const isActive =
+                    index < 3
+                      ? result.category.label === category.label
+                      : result.category.min >= 30
+                  return (
+                    <article key={category.label} className={isActive ? 'is-active' : undefined}>
+                      <span style={{ background: category.tone }} />
+                      <div>
+                        <strong>{index === 3 ? 'Obesity' : category.label}</strong>
+                        <small>
+                          {index === 0 && 'Below 18.5'}
+                          {index === 1 && '18.5 to 24.9'}
+                          {index === 2 && '25.0 to 29.9'}
+                          {index === 3 && '30.0 or above'}
+                        </small>
+                      </div>
+                    </article>
+                  )
+                })}
               </div>
             </section>
 

@@ -18,6 +18,7 @@ export default function BlogCard({ language, post, priority = false, variant = '
   const detailPath = getBlogPostPath(post.slug, language)
   const imageAlt = post.image_alt_text || post.title || copy.fallbackImageAlt
   const visibleTags = post.tags.slice(0, 4)
+  const localizedTopic = post.topic ? localizeBlogTopic(post.topic, language) : ''
 
   return (
     <article className={`lp-blog-card lp-blog-card--${variant}`}>
@@ -33,7 +34,7 @@ export default function BlogCard({ language, post, priority = false, variant = '
               {publishedDate}
             </time>
           ) : null}
-          {post.topic ? <span>{localizeBlogTopic(post.topic, language)}</span> : null}
+          {localizedTopic ? <span>{localizedTopic}</span> : null}
         </div>
 
         <h3>

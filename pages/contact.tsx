@@ -126,8 +126,10 @@ export default function ContactPage({ lang }: ContactPageProps) {
           <p>{t('Share as much detail as possible so we can resolve your issue quickly. For urgent requests, email support@calkilo.com directly.')}</p>
 
           <p id="contact-email-help">{language === 'fa' ? 'این فرم پیام را از سایت ارسال نمی‌کند. دکمه زیر برنامه ایمیل شما را با متن آماده باز می‌کند؛ ارسال نهایی را همان‌جا انجام دهید. اگر برنامه ایمیل ندارید، آدرس و متن را کپی کنید.' : 'This form opens your email app with a draft. Send the message there, or copy the address and text to your webmail.'}</p>
-          <a href="mailto:support@calkilo.com" dir="ltr">support@calkilo.com</a>
-          <button className="lp-btn fa-secondary" type="button" onClick={() => void copyText('support@calkilo.com')}>{language === 'fa' ? 'کپی آدرس ایمیل' : 'Copy email address'}</button>
+          <div className="lp-contact-direct-bar">
+            <a className="lp-contact-direct-email" href="mailto:support@calkilo.com" dir="ltr">support@calkilo.com</a>
+            <button className="lp-btn lp-resource-btn-secondary" type="button" onClick={() => void copyText('support@calkilo.com')}>{language === 'fa' ? 'کپی آدرس ایمیل' : 'Copy email address'}</button>
+          </div>
           <form ref={formRef} className="lp-contact-form" aria-describedby="contact-email-help" action="mailto:support@calkilo.com" method="post" encType="text/plain" onSubmit={event => {
             event.preventDefault()
             window.location.href = `mailto:support@calkilo.com?subject=${encodeURIComponent('Calkilo support')}&body=${encodeURIComponent(messageText())}`
@@ -169,11 +171,15 @@ export default function ContactPage({ lang }: ContactPageProps) {
               />
             </label>
 
-            <button className="lp-contact-submit" type="submit">
-              {language === 'fa' ? 'باز کردن برنامه ایمیل' : 'Open email app'}
-            </button>
-            <button className="lp-btn fa-secondary" type="button" onClick={() => void copyText(messageText())}>{language === 'fa' ? 'کپی متن پیام' : 'Copy message'}</button>
-            <p role="status" aria-live="polite">{copyStatus}</p>
+            <div className="lp-contact-actions">
+              <button className="lp-contact-submit" type="submit">
+                {language === 'fa' ? 'باز کردن برنامه ایمیل' : 'Open email app'}
+              </button>
+              <button className="lp-btn lp-resource-btn-secondary" type="button" onClick={() => void copyText(messageText())}>
+                {language === 'fa' ? 'کپی متن پیام' : 'Copy message'}
+              </button>
+            </div>
+            {copyStatus ? <p className="lp-contact-status" role="status" aria-live="polite">{copyStatus}</p> : null}
             <p className="lp-contact-note">{t('Submitting this form opens your email app with pre-filled details for support@calkilo.com.')}</p>
           </form>
         </article>

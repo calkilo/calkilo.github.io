@@ -5,6 +5,12 @@ on:
     branches:
       - main
       - master
+  schedule:
+    # Rebuild twice daily so newly published backend blog posts go live automatically.
+    - cron: '30 3,15 * * *'
+  repository_dispatch:
+    types:
+      - blog-published
   workflow_dispatch:
 
 permissions:
@@ -37,6 +43,8 @@ jobs:
         run: npm run lint
 
       - name: Build Next.js site
+        env:
+          CALKILO_REQUIRE_FRESH_BLOG: ${{ (github.event_name == 'schedule' || github.event_name == 'repository_dispatch') && '1' || '0' }}
         run: npm run build
 
       - name: Audit exported SEO output

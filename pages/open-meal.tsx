@@ -160,9 +160,11 @@ export default function OpenMealPage() {
               <a className="om-btn" href={GOOGLE_PLAY_URL}>
                 Android app
               </a>
-              <a className="om-btn om-btn--ghost" href={CALKILO_WEB_URL}>
-                Go to calkilo.com
-              </a>
+              {platform !== 'desktop' ? (
+                <a className="om-btn om-btn--ghost" href={CALKILO_WEB_URL}>
+                  Go to calkilo.com
+                </a>
+              ) : null}
             </div>
           </section>
         </div>

@@ -154,6 +154,10 @@ const COMMON_TRANSLATIONS: TranslationTable = {
     or: 'أو',
     'Simplifying nutrition tracking with editable AI-assisted calorie estimates.':
       'نبسّط تتبع التغذية بتقديرات سعرات قابلة للتعديل ومدعومة بالذكاء الاصطناعي.',
+    'AI Calorie Tracker': 'متتبع السعرات بالذكاء الاصطناعي',
+    'Photo Calorie Calculator': 'حاسبة السعرات من الصور',
+    'Macro Tracker': 'متتبع المغذيات الكبرى',
+    'Calorie Calculator': 'حاسبة السعرات اليومية',
     'All rights reserved.': 'جميع الحقوق محفوظة.',
   },
   fa: {
@@ -192,6 +196,11 @@ const COMMON_TRANSLATIONS: TranslationTable = {
     or: 'یا',
     'Simplifying nutrition tracking with editable AI-assisted calorie estimates.':
       'ردیابی تغذیه را با تخمین کالری مبتنی بر هوش مصنوعی ساده‌تر می‌کنیم.',
+    'AI Calorie Tracker': 'کالری‌شمار هوش مصنوعی',
+    'Photo Calorie Calculator': 'محاسبه کالری با عکس',
+    'Macro Tracker': 'ردیاب ماکروها',
+    'Calorie Calculator': 'محاسبه کالری روزانه',
+    'BMI Calculator': 'محاسبه آنلاین BMI',
     'See photo calorie tracking, macro goals, AI meal plans, and health app integrations.':
       'قابلیت‌های ثبت کالری با عکس، هدف‌های ماکرو، برنامه غذایی هوش مصنوعی و اتصال به اپ‌های سلامت را ببینید.',
     'Compare monthly and yearly premium plans and what each subscription unlocks.':
@@ -238,6 +247,10 @@ const COMMON_TRANSLATIONS: TranslationTable = {
     or: 'o',
     'Simplifying nutrition tracking with editable AI-assisted calorie estimates.':
       'Semplifichiamo il monitoraggio nutrizionale con stime caloriche modificabili assistite dall’AI.',
+    'AI Calorie Tracker': 'Diario alimentare AI',
+    'Photo Calorie Calculator': 'Calcolo calorie da foto',
+    'Macro Tracker': 'Tracker macronutrienti',
+    'Calorie Calculator': 'Calcolatore calorie',
     'See photo calorie tracking, macro goals, AI meal plans, and health app integrations.':
       'Scopri tracking calorie da foto, obiettivi macro, piani alimentari AI e integrazioni salute.',
     'Compare monthly and yearly premium plans and what each subscription unlocks.':

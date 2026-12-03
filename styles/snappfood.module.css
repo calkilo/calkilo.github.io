@@ -442,4 +442,13 @@
   .headerBlock {
     flex-direction: column-reverse;
   }
+
+  .submitRow {
+    align-items: stretch;
+    flex-direction: column;
+  }
+
+  .submitRow button {
+    width: 100%;
+  }
 }

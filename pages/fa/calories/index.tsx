@@ -81,6 +81,8 @@ export default function PersianFoodDirectory({ groups, featuredReferenceFoods }:
   return <StaticPageLayout
     lang="fa"
     path="/calories/"
+    activeNav="foods"
+    kicker="بانک کالری و ارزش غذایی"
     hasLocalizedVersions={false}
     title="جدول کالری غذاهای ایرانی و مواد غذایی در ۱۰۰ گرم | کالکیلو"
     description="بانک کالری غذاهای ایرانی و مواد غذایی پایه؛ جست‌وجوی کالری، پروتئین، چربی و کربوهیدرات در ۱۰۰ گرم، دسته‌بندی کامل غذاها و محاسبه آنلاین وزن وعده."
@@ -109,6 +111,23 @@ export default function PersianFoodDirectory({ groups, featuredReferenceFoods }:
     intro="کالری غذاهای ایرانی و مواد غذایی پایه را جست‌وجو کنید، جدول ارزش غذایی در ۱۰۰ گرم را ببینید و کالری وعده خود را دقیق محاسبه کنید."
   >
     <nav className="food-breadcrumb" aria-label="مسیر صفحه"><Link href="/fa/">خانه</Link><span> / </span><span aria-current="page">بانک کالری غذا</span></nav>
+
+    <div className="food-database-switch" role="group" aria-label="انتخاب بانک غذا"><button type="button" className="lp-btn fa-secondary" aria-pressed={database === 'persian'} onClick={() => setDatabase('persian')}>غذاهای ایرانی</button><button type="button" className="lp-btn fa-secondary" aria-pressed={database === 'reference'} onClick={() => setDatabase('reference')}>بانک جهانی · ۷٬۷۹۳ غذا</button></div>
+    {database === 'reference' ? <FoodReferenceDirectory /> : <section className="lp-static-card food-directory" aria-label="جست‌وجوی کالری غذا">
+      <div className="food-filters">
+        <label htmlFor="food-search">نام غذا<input id="food-search" type="search" placeholder="مثلاً قورمه سبزی، جوجه یا عدس پلو" value={query} onChange={event => setQuery(event.target.value)} /></label>
+        <label htmlFor="food-category">گروه غذایی<select id="food-category" value={category} onChange={event => setCategory(event.target.value)}>{categories.map(item => <option key={item}>{item}</option>)}</select></label>
+        <label htmlFor="food-sort">مرتب‌سازی<select id="food-sort" value={sort} onChange={event => setSort(event.target.value)}><option value="name">نام غذا</option><option value="calories">کالری کمتر</option></select></label>
+      </div>
+      <p role="status">{formatter.format(foods.length)} غذا · کیلوکالری در ۱۰۰ گرم</p>
+      <div className="food-directory-grid">{foods.map(food => <Link className="food-directory-card" key={food.slug} href={`/fa/calories/${food.slug}/`}>
+        <span className="food-category">{food.category || 'سایر غذاها'}</span><h2>{food.nameFa}</h2>
+        <p><strong>{formatter.format(food.nutrition?.caloriesPer100g || food.estimate?.caloriesPer100g || 0)}</strong> کیلوکالری</p>
+        <small>{food.nutrition ? 'نمونه مرجع با منبع تغذیه‌ای' : 'تخمین آشپزی؛ وابسته به دستور'}</small><span className="food-card-link">محاسبه وعده و جزئیات ←</span>
+      </Link>)}</div>
+      {!foods.length && <div className="food-empty"><h2>غذایی پیدا نشد</h2><p>نام کوتاه‌تر یا گروه دیگری را امتحان کنید.</p><button type="button" className="lp-btn lp-btn--solid" onClick={() => { setQuery(''); setCategory('همه') }}>نمایش همه غذاها</button></div>}
+    </section>}
+
     <section className="lp-static-card food-category-hub">
       <h2>جدول کالری به تفکیک گروه غذایی</h2>
       <p>هر گروه را باز کنید تا مواد غذایی پرکاربرد فارسی، کالری در ۱۰۰ گرم و صفحه کامل هر غذا را ببینید.</p>
@@ -140,22 +159,6 @@ export default function PersianFoodDirectory({ groups, featuredReferenceFoods }:
         <Link href="/fa/calories/sources/">منابع داده‌ها و روش محاسبه ←</Link>
       </div>
     </section>
-
-    <div className="food-database-switch" role="group" aria-label="انتخاب بانک غذا"><button className="lp-btn fa-secondary" aria-pressed={database === 'persian'} onClick={() => setDatabase('persian')}>غذاهای ایرانی</button><button className="lp-btn fa-secondary" aria-pressed={database === 'reference'} onClick={() => setDatabase('reference')}>بانک جهانی · ۷٬۷۹۳ غذا</button></div>
-    {database === 'reference' ? <FoodReferenceDirectory /> : <><section className="lp-static-card food-directory" aria-label="جست‌وجوی کالری غذا">
-      <div className="food-filters">
-        <label htmlFor="food-search">نام غذا<input id="food-search" type="search" placeholder="مثلاً قورمه سبزی، جوجه یا عدس پلو" value={query} onChange={event => setQuery(event.target.value)} /></label>
-        <label htmlFor="food-category">گروه غذایی<select id="food-category" value={category} onChange={event => setCategory(event.target.value)}>{categories.map(item => <option key={item}>{item}</option>)}</select></label>
-        <label htmlFor="food-sort">مرتب‌سازی<select id="food-sort" value={sort} onChange={event => setSort(event.target.value)}><option value="name">نام غذا</option><option value="calories">کالری کمتر</option></select></label>
-      </div>
-      <p role="status">{formatter.format(foods.length)} غذا · کیلوکالری در ۱۰۰ گرم</p>
-      <div className="food-directory-grid">{foods.map(food => <Link className="food-directory-card" key={food.slug} href={`/fa/calories/${food.slug}/`}>
-        <span className="food-category">{food.category || 'سایر غذاها'}</span><h2>{food.nameFa}</h2>
-        <p><strong>{formatter.format(food.nutrition?.caloriesPer100g || food.estimate?.caloriesPer100g || 0)}</strong> کیلوکالری</p>
-        <small>{food.nutrition ? 'نمونه مرجع با منبع تغذیه‌ای' : 'تخمین آشپزی؛ وابسته به دستور'}</small><span className="food-card-link">محاسبه وعده و جزئیات ←</span>
-      </Link>)}</div>
-      {!foods.length && <div className="food-empty"><h2>غذایی پیدا نشد</h2><p>نام کوتاه‌تر یا گروه دیگری را امتحان کنید.</p><button className="lp-btn lp-btn--solid" onClick={() => { setQuery(''); setCategory('همه') }}>نمایش همه غذاها</button></div>}
-    </section></>}
 
     <section className="lp-static-card">
       <h2>مواد غذایی پرجست‌وجو (جدول کامل ارزش غذایی USDA)</h2>

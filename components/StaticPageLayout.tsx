@@ -16,7 +16,7 @@ import SiteFooter from './SiteFooter'
 import SiteHeader from './SiteHeader'
 import SeoHead from './SeoHead'
 
-type StaticNavItem = 'privacy' | 'contact' | 'terms' | 'deletion' | 'blog' | 'none'
+type StaticNavItem = 'privacy' | 'contact' | 'terms' | 'deletion' | 'blog' | 'foods' | 'snappfood' | 'none'
 type JsonLdSchema = Record<string, unknown>
 
 interface StaticPageLayoutProps {
@@ -25,6 +25,7 @@ interface StaticPageLayoutProps {
   path: string
   heading: string
   intro: string
+  kicker?: string
   activeNav?: StaticNavItem
   lang?: string
   keywords?: ReadonlyArray<string>
@@ -48,6 +49,7 @@ export default function StaticPageLayout({
   path,
   heading,
   intro,
+  kicker,
   activeNav,
   lang,
   keywords,
@@ -111,35 +113,72 @@ export default function StaticPageLayout({
       ],
     },
   ] as const
-  const headerItems = [
-    {
-      key: 'home',
-      href: toLocalizedPath('/', language),
-      label: t('Home'),
-    },
-    {
-      key: 'features',
-      href: featuresHref,
-      label: t('Features'),
-    },
-    {
-      key: 'pricing',
-      href: pricingHref,
-      label: t('Choose Plan'),
-    },
-    {
-      key: 'blog',
-      href: blogHref,
-      label: blogCopy.navLabel,
-      isActive: activeNav === 'blog',
-    },
-    {
-      key: 'contact',
-      href: toLocalizedPath('/contact', language),
-      label: t('Contact'),
-      isActive: activeNav === 'contact',
-    },
-  ] as const
+  const headerItems = language === 'fa'
+    ? [
+        {
+          key: 'home',
+          href: '/fa/',
+          label: 'خانه',
+        },
+        {
+          key: 'calculator',
+          href: '/fa/calorie-calculator/',
+          label: 'کالری روزانه',
+        },
+        {
+          key: 'foods',
+          href: '/fa/calories/',
+          label: 'کالری غذاها',
+          isActive: activeNav === 'foods' ? true : undefined,
+        },
+        {
+          key: 'snappfood',
+          href: '/fa/snappfood-nutrition-calculator/',
+          label: 'کالری اسنپ‌فود',
+          isActive: activeNav === 'snappfood' ? true : undefined,
+        },
+        {
+          key: 'blog',
+          href: blogHref,
+          label: blogCopy.navLabel,
+          isActive: activeNav === 'blog' ? true : undefined,
+        },
+        {
+          key: 'contact',
+          href: toLocalizedPath('/contact', language),
+          label: t('Contact'),
+          isActive: activeNav === 'contact' ? true : undefined,
+        },
+      ] as const
+    : [
+        {
+          key: 'home',
+          href: toLocalizedPath('/', language),
+          label: t('Home'),
+        },
+        {
+          key: 'features',
+          href: featuresHref,
+          label: t('Features'),
+        },
+        {
+          key: 'pricing',
+          href: pricingHref,
+          label: t('Choose Plan'),
+        },
+        {
+          key: 'blog',
+          href: blogHref,
+          label: blogCopy.navLabel,
+          isActive: activeNav === 'blog' ? true : undefined,
+        },
+        {
+          key: 'contact',
+          href: toLocalizedPath('/contact', language),
+          label: t('Contact'),
+          isActive: activeNav === 'contact' ? true : undefined,
+        },
+      ] as const
 
   const handleLanguageChange = (nextLanguage: Parameters<typeof switchLanguagePath>[1]) => {
     if (nextLanguage === language) {
@@ -203,7 +242,7 @@ export default function StaticPageLayout({
         <section className="lp-section lp-static-hero">
           <div className="lp-container">
             <div className="lp-static-hero-inner">
-              <p className="lp-kicker">Calkilo</p>
+              <p className="lp-kicker">{kicker ?? (language === 'fa' ? 'کالکیلو' : 'Calkilo')}</p>
               <h1>{heading}</h1>
               <p>{intro}</p>
             </div>

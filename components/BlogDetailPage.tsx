@@ -140,6 +140,22 @@ export default function BlogDetailPage({ alternateLanguagePaths, initialPost = n
   const basePath = `/blog/${post?.slug || slug}`
   const publishedDate = post ? formatBlogDate(post, language) : ''
   const updatedDate = post?.updated_at ? formatBlogDateValue(post.updated_at, language) : ''
+  const localizedTopic = post?.topic ? localizeBlogTopic(post.topic, language) : ''
+  const readingMinutes = useMemo(() => {
+    const words = (post?.content || '').trim().split(/\s+/u).filter(Boolean).length
+    if (!words) return 0
+    return Math.max(1, Math.round(words / 200))
+  }, [post?.content])
+  const readingTimeLabel = useMemo(() => {
+    if (!readingMinutes) return ''
+    if (language === 'fa') return `${new Intl.NumberFormat('fa-IR').format(readingMinutes)} دقیقه مطالعه`
+    if (language === 'ar') return `${readingMinutes} دقائق للقراءة`
+    if (language === 'it') return `${readingMinutes} min di lettura`
+    if (language === 'nl') return `${readingMinutes} min leestijd`
+    if (language === 'ru') return `${readingMinutes} мин чтения`
+    if (language === 'zh') return `约 ${readingMinutes} 分钟阅读`
+    return `${readingMinutes} min read`
+  }, [language, readingMinutes])
   const articleUrl = `${SITE_URL}${language === 'en' ? basePath : `/${language}${basePath}`}/`
   const resolvedAlternateLanguagePaths = alternateLanguagePaths
     ?? (post ? getBlogPostAlternateLanguagePaths(post) : undefined)
@@ -234,14 +250,16 @@ export default function BlogDetailPage({ alternateLanguagePaths, initialPost = n
       articleTags={post?.tags}
     >
       <article className="lp-static-card lp-blog-detail-card">
-        <div className="lp-blog-detail-cover">
-          <BlogImage
-            alt={post?.image_alt_text || post?.title || copy.fallbackImageAlt}
-            className="lp-blog-detail-image"
-            loading="eager"
-            src={post?.image_url}
-          />
-        </div>
+        {post?.image_url ? (
+          <div className="lp-blog-detail-cover">
+            <BlogImage
+              alt={post?.image_alt_text || post?.title || copy.fallbackImageAlt}
+              className="lp-blog-detail-image"
+              loading="eager"
+              src={post.image_url}
+            />
+          </div>
+        ) : null}
 
         <div className="lp-blog-detail-body">
           <Link className="lp-blog-back-link" href={getBlogArchivePath(language)}>
@@ -273,7 +291,8 @@ export default function BlogDetailPage({ alternateLanguagePaths, initialPost = n
                     {copy.published}: {publishedDate}
                   </time>
                 ) : null}
-                {post.topic ? <span>{localizeBlogTopic(post.topic, language)}</span> : null}
+                {localizedTopic ? <span className="lp-blog-detail-meta-pill">{localizedTopic}</span> : null}
+                {readingTimeLabel ? <span className="lp-blog-detail-meta-pill">{readingTimeLabel}</span> : null}
                 {updatedDate && updatedDate !== publishedDate ? (
                   <time dateTime={post.updated_at || undefined}>{editorialCopy.updated}: {updatedDate}</time>
                 ) : null}

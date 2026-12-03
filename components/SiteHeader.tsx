@@ -1,4 +1,5 @@
 import Link from 'next/link'
+import { useRouter } from 'next/router'
 import { useEffect, useRef, useState } from 'react'
 import BrandLogo from './BrandLogo'
 import {
@@ -30,22 +31,40 @@ interface SiteHeaderProps {
   onLanguageChange: (language: SiteLanguage) => void
 }
 
+function normalizeRoutePath(href: string): string {
+  const withoutQuery = href.split(/[?#]/u)[0] || '/'
+  if (withoutQuery === '/') return '/'
+  return withoutQuery.endsWith('/') ? withoutQuery : `${withoutQuery}/`
+}
+
 export default function SiteHeader({
   ctaHref,
   ctaLabel,
   homeAriaLabel,
   homeHref,
-  isScrolled = false,
+  isScrolled,
   language,
   languageLabel,
   navAriaLabel,
   navItems,
   onLanguageChange,
 }: SiteHeaderProps) {
+  const router = useRouter()
   const [menuOpen, setMenuOpen] = useState(false)
+  const [internalScrolled, setInternalScrolled] = useState(false)
   const menuButton = useRef<HTMLButtonElement>(null)
   const header = useRef<HTMLElement>(null)
   const closeMenu = () => { setMenuOpen(false); menuButton.current?.focus() }
+  const effectiveScrolled = isScrolled ?? internalScrolled
+
+  useEffect(() => {
+    if (typeof isScrolled === 'boolean') return
+    const handleScroll = () => setInternalScrolled(window.scrollY > 14)
+    handleScroll()
+    window.addEventListener('scroll', handleScroll, { passive: true })
+    return () => window.removeEventListener('scroll', handleScroll)
+  }, [isScrolled])
+
   useEffect(() => {
     const onKey = (event: KeyboardEvent) => {
       if (event.key === 'Escape' && menuOpen) { setMenuOpen(false); menuButton.current?.focus() }
@@ -57,7 +76,11 @@ export default function SiteHeader({
     document.addEventListener('pointerdown', onPointer)
     return () => { document.removeEventListener('keydown', onKey); document.removeEventListener('pointerdown', onPointer) }
   }, [menuOpen])
-  const navigationItems = language === 'fa'
+
+  const currentPath = normalizeRoutePath(router.asPath || '/')
+  const hasExplicitActive = navItems.some(item => item.isActive)
+
+  const baseItems = language === 'fa'
     ? [
         ...navItems,
         ...(!navItems.some(item => item.key === 'foods')
@@ -69,10 +92,22 @@ export default function SiteHeader({
       ]
     : navItems
 
+  const navigationItems = baseItems.map((item) => {
+    if (typeof item.isActive === 'boolean') return item
+    if (hasExplicitActive) return item
+    if (item.href.includes('#')) return item
+    const itemPath = normalizeRoutePath(item.href)
+    const isHome = itemPath === '/' || itemPath === `/${language}/`
+    const matches = isHome
+      ? currentPath === itemPath
+      : currentPath === itemPath || currentPath.startsWith(itemPath)
+    return { ...item, isActive: matches }
+  })
+
   return (
     <header ref={header} onBlur={(event) => {
       if (!event.currentTarget.contains(event.relatedTarget as Node)) setMenuOpen(false)
-    }} className={`lp-topbar${isScrolled ? ' is-scrolled' : ''}`}>
+    }} className={`lp-topbar${effectiveScrolled ? ' is-scrolled' : ''}`}>
       <div className="lp-container lp-topbar-inner">
         <Link prefetch={false} className="lp-logo" href={homeHref} aria-label={homeAriaLabel}>
           <BrandLogo />
@@ -84,6 +119,7 @@ export default function SiteHeader({
               key={item.key}
               href={item.href}
               className={item.isActive ? 'is-active' : undefined}
+              aria-current={item.isActive ? 'page' : undefined}
               onClick={item.onClick}
             >
               {item.label}
@@ -93,7 +129,14 @@ export default function SiteHeader({
 
         <div className="lp-topbar-actions">
           <button ref={menuButton} className="lp-menu-toggle" type="button" aria-expanded={menuOpen} aria-controls="mobile-navigation" onClick={() => setMenuOpen(!menuOpen)}>
-            {language === 'fa' ? (menuOpen ? 'بستن' : 'منو') : (menuOpen ? 'Close' : 'Menu')}
+            <svg width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              {menuOpen ? (
+                <path d="M3.5 3.5L12.5 12.5M12.5 3.5L3.5 12.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+              ) : (
+                <path d="M2.5 4.25H13.5M2.5 8H13.5M2.5 11.75H13.5" stroke="currentColor" strokeWidth="1.8" strokeLinecap="round" />
+              )}
+            </svg>
+            <span>{language === 'fa' ? (menuOpen ? 'بستن' : 'منو') : (menuOpen ? 'Close' : 'Menu')}</span>
           </button>
           <Link prefetch={false} className="lp-btn lp-btn--solid" href={ctaHref}>
             {language === 'fa' ? 'دانلود کالکیلو' : ctaLabel}
@@ -126,7 +169,18 @@ export default function SiteHeader({
         </div>
       </div>
       <nav id="mobile-navigation" className="lp-mobile-nav" hidden={!menuOpen} aria-label={language === 'fa' ? 'ناوبری موبایل' : navAriaLabel}>
-        {navigationItems.map(item => <Link prefetch={false} key={item.key} href={item.href} onClick={closeMenu}>{item.label}</Link>)}
+        {navigationItems.map(item => (
+          <Link
+            prefetch={false}
+            key={item.key}
+            href={item.href}
+            className={item.isActive ? 'is-active' : undefined}
+            aria-current={item.isActive ? 'page' : undefined}
+            onClick={closeMenu}
+          >
+            {item.label}
+          </Link>
+        ))}
       </nav>
     </header>
   )

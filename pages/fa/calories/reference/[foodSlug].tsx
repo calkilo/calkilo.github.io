@@ -31,7 +31,7 @@ export default function ReferenceFoodPage({ food, category, related, editorial }
   const description = `${seoName}: ${format(food.calories)} کیلوکالری در ۱۰۰ گرم${food.protein === null ? '' : ` و ${format(food.protein)} گرم پروتئین`}. جدول مواد مغذی، محاسبه وزن وعده و منبع USDA، شناسه ${food.id}.`
   const breadcrumbs = [{ name:'خانه', path:'/fa/' },{ name:'بانک کالری غذا', path:'/fa/calories/' },{ name:category.name, path:foodCategoryPath(category.slug) },{ name, path }]
   const dataset = foodDatasetSchema(food,name,path,description)
-  return <StaticPageLayout lang="fa" hasLocalizedVersions={false} noindex={!isIndexable} path={path.slice(3)} title={pageTitle} heading={heading} intro={description} description={description} jsonLd={[
+  return <StaticPageLayout lang="fa" activeNav="foods" kicker={category.name} hasLocalizedVersions={false} noindex={!isIndexable} path={path.slice(3)} title={pageTitle} heading={heading} intro={description} description={description} jsonLd={[
     foodBreadcrumbSchema(breadcrumbs), dataset,
     { '@context':'https://schema.org', '@type':'WebPage', '@id':`${SITE_URL}${path}`, name:heading, url:`${SITE_URL}${path}`, inLanguage:'fa', mainEntity:{ '@id':`${SITE_URL}${path}#nutrition` } },
   ]}>

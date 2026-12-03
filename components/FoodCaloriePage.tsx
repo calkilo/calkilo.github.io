@@ -166,7 +166,7 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
         navAriaLabel="ناوبری اصلی"
         navItems={[
           { key: 'home', href: '/fa/', label: 'خانه' },
-          { key: 'foods', href: '/fa/calories/', label: 'کالری غذاها' },
+          { key: 'foods', href: '/fa/calories/', label: 'کالری غذاها', isActive: true },
           { key: 'calculator', href: '/fa/calorie-calculator/', label: 'کالری روزانه' },
           { key: 'bmi', href: '/fa/bmi-calculator/', label: 'محاسبه BMI' },
           { key: 'photo', href: '/fa/photo-calorie-calculator/', label: 'کالری با عکس' },
@@ -180,20 +180,9 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
         <section className="lp-section lp-static-hero">
           <div className="lp-container">
             <div className="lp-static-hero-inner">
-              <nav className="food-breadcrumb" aria-label="مسیر صفحه"><Link href="/fa/">خانه</Link><span aria-hidden="true"> / </span><Link href="/fa/calories/">کالری غذاها</Link><span aria-hidden="true"> / </span><span>{food.nameFa}</span></nav>
+              <nav className="food-breadcrumb" aria-label="مسیر صفحه"><Link href="/fa/">خانه</Link><span aria-hidden="true"> / </span><Link href="/fa/calories/">کالری غذاها</Link><span aria-hidden="true"> / </span><span aria-current="page">{food.nameFa}</span></nav>
+              <p className="lp-kicker">{food.category || 'جدول ارزش غذایی'}</p>
               <h1>{heading}</h1>
-              {servingGuide && calories !== undefined && <section className="lp-food-answer" aria-labelledby="food-serving-title">
-                <h2 id="food-serving-title">{servingGuide.heading}</h2>
-                <p>هر ۱۰۰ گرم {food.nameFa} در {nutrition ? 'نمونه مرجع' : 'تخمین آشپزی این صفحه'} حدود <strong>{formatMacro(calories)} کیلوکالری</strong> دارد. وزن‌های زیر مثال محاسباتی هستند؛ اندازه استاندارد وعده، قطعه یا برش نیستند.</p>
-                <div className="reference-details"><table>
-                  <caption>کالری بر اساس وزن غذای آماده؛ بدون کنارغذاهای اضافه</caption>
-                  <thead><tr><th scope="col">نمونه وعده</th><th scope="col">وزن (گرم)</th><th scope="col">کیلوکالری تخمینی</th></tr></thead>
-                  <tbody>{servingGuide.portions.map(portion => <tr key={portion.grams}><th scope="row">{portion.label}</th><td>{formatMacro(portion.grams)}</td><td>{formatMacro(Math.round(calories * portion.grams / 100))}</td></tr>)}</tbody>
-                </table></div>
-                <p>{servingGuide.note}</p>
-                <p>فرمول: کالری در ۱۰۰ گرم × وزن مصرفی ÷ ۱۰۰. اعداد از مقدار منبع همین صفحه محاسبه شده‌اند و اندازه‌گیری وعده شما نیستند.</p>
-                <p><a href="#food-calculator">محاسبه با وزن دلخواه ↓</a> · <Link href="/fa/#online-calorie-counter">محاسبه رایگان کالری کل وعده و کنارغذاها ←</Link></p>
-              </section>}
               {nutrition ? <section className="lp-food-answer" aria-label="ارزش غذایی و منبع">
                 <p className="lp-food-source">{nutrition.preparation}</p>
                 <div className="lp-food-stat-grid">
@@ -210,9 +199,8 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
                 <div className="lp-food-stat-grid"><article><span>تخمین در ۱۰۰ گرم</span><strong>{formatMacro(estimate.caloriesPer100g)}</strong><small>کیلوکالری</small></article></div>
                 <p className="lp-food-source">منبع: <a href={estimate.sourceUrl} target="_blank" rel="noreferrer">{estimate.sourceLabel}</a>. این مقدار تخمینی از یک منبع آشپزی است، نه اندازه‌گیری آزمایشگاهی. مقدار روغن، آب و نسبت مواد در غذای شما می‌تواند متفاوت باشد.</p>
               </section> : null}
-              <p><Link href="/fa/calories/sources/">منابع بانک غذا و روش محاسبه ارزش غذایی</Link></p>
-              <div id="food-calculator">{reference ? <section className="food-nutrition-page"><h2>جدول کامل ارزش غذایی در ۱۰۰ گرم و وزن دلخواه</h2><p dir="ltr" lang="en">{reference.name}</p><ReferenceFoodNutrition food={reference} /><noscript><p>جدول مقدارهای ۱۰۰ گرم را نشان می‌دهد. برای وزن دلخواه، مقدار را در وزن ضرب و بر ۱۰۰ تقسیم کنید.</p></noscript></section> : calories !== undefined && <FoodPortionCalculator caloriesPer100g={calories} />}</div>
-              <p><Link href="/fa/#online-calorie-counter">کالری غذا و کنارغذاها را رایگان و بدون نصب جمع بزنید ←</Link></p>
+
+              <p><a href="#food-calculator">محاسبه کالری با وزن دلخواه ↓</a> · <Link href="/fa/calories/sources/">منابع بانک غذا و روش محاسبه</Link></p>
 
               <p>برای بررسی غذای خود، عکس را داخل اپ تحلیل کنید. دانلود رایگان؛ دارای خرید درون‌برنامه‌ای.</p>
               <div className="lp-resource-actions">
@@ -237,6 +225,26 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
 
         <section className="lp-static-content">
           <div className="lp-container lp-static-content-wrap">
+
+            <section className="lp-static-card" id="food-calculator">
+              {reference ? <div className="food-nutrition-page"><h2>جدول کامل ارزش غذایی در ۱۰۰ گرم و وزن دلخواه</h2><p dir="ltr" lang="en" className="food-original-name">{reference.name}</p><ReferenceFoodNutrition food={reference} /><noscript><p>جدول مقدارهای ۱۰۰ گرم را نشان می‌دهد. برای وزن دلخواه، مقدار را در وزن ضرب و بر ۱۰۰ تقسیم کنید.</p></noscript></div> : calories !== undefined && <FoodPortionCalculator caloriesPer100g={calories} />}
+              <p><Link href="/fa/#online-calorie-counter">کالری غذا و کنارغذاها را رایگان و بدون نصب جمع بزنید ←</Link></p>
+            </section>
+
+            {servingGuide && calories !== undefined && (
+              <section className="lp-static-card lp-food-answer" aria-labelledby="food-serving-title">
+                <h2 id="food-serving-title">{servingGuide.heading}</h2>
+                <p>هر ۱۰۰ گرم {food.nameFa} در {nutrition ? 'نمونه مرجع' : 'تخمین آشپزی این صفحه'} حدود <strong>{formatMacro(calories)} کیلوکالری</strong> دارد. وزن‌های زیر مثال محاسباتی هستند؛ اندازه استاندارد وعده، قطعه یا برش نیستند.</p>
+                <div className="reference-details"><table>
+                  <caption>کالری بر اساس وزن غذای آماده؛ بدون کنارغذاهای اضافه</caption>
+                  <thead><tr><th scope="col">نمونه وعده</th><th scope="col">وزن (گرم)</th><th scope="col">کیلوکالری تخمینی</th></tr></thead>
+                  <tbody>{servingGuide.portions.map(portion => <tr key={portion.grams}><th scope="row">{portion.label}</th><td>{formatMacro(portion.grams)}</td><td>{formatMacro(Math.round(calories * portion.grams / 100))}</td></tr>)}</tbody>
+                </table></div>
+                <p>{servingGuide.note}</p>
+                <p>فرمول: کالری در ۱۰۰ گرم × وزن مصرفی ÷ ۱۰۰. اعداد از مقدار منبع همین صفحه محاسبه شده‌اند و اندازه‌گیری وعده شما نیستند.</p>
+                <p><Link href="/fa/#online-calorie-counter">محاسبه رایگان کالری کل وعده و کنارغذاها ←</Link></p>
+              </section>
+            )}
 
             <section className="lp-static-card">
               <h2>چرا کالری {food.nameFa} ثابت نیست؟</h2>

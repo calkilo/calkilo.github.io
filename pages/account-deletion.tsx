@@ -81,7 +81,7 @@ export default function AccountDeletionPage({ lang }: AccountDeletionPageProps) 
       <section className="lp-static-card">
         <h2>{t('Submit Your Request')}</h2>
         <p>{t('Send your request to our privacy team and we will process it after account ownership verification.')}</p>
-        <a className="lp-contact-submit" href={requestLink}>
+        <a className="lp-contact-submit lp-deletion-cta" href={requestLink}>
           {t('Email deletion request')}
         </a>
         <p className="lp-contact-note">{t('This opens your email app with a pre-filled message to privacy@calkilo.com.')}</p>

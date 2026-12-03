@@ -1,6 +1,7 @@
 import Head from 'next/head'
 import { useRouter } from 'next/router'
 import { useEffect, useMemo, useState } from 'react'
+import BrandLogo from '../components/BrandLogo'
 import SeoHead from '../components/SeoHead'
 import {
   APP_STORE_URL,
@@ -110,6 +111,9 @@ export default function InvitePage() {
 
       <main style={pageStyle}>
         <section style={cardStyle}>
+          <div style={{ display: 'flex', justifyContent: 'center', marginBottom: 18 }}>
+            <BrandLogo />
+          </div>
           <div style={badgeStyle}>Referral invite</div>
           <h1 style={titleStyle}>
             {inviteCode ? `Opening invite ${inviteCode}` : 'Opening your Calkilo invite'}
@@ -142,9 +146,11 @@ export default function InvitePage() {
             <a style={secondaryButtonStyle} href={GOOGLE_PLAY_URL}>
               Android app
             </a>
-            <a style={ghostButtonStyle} href={CALKILO_WEB_URL}>
-              Go to calkilo.com
-            </a>
+            {platform !== 'desktop' ? (
+              <a style={ghostButtonStyle} href={CALKILO_WEB_URL}>
+                Go to calkilo.com
+              </a>
+            ) : null}
           </div>
         </section>
       </main>
