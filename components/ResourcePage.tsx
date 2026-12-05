@@ -274,7 +274,7 @@ export default function ResourcePage({ page, pageKey, lang, alternateLanguages }
               <h1>{page.heading}</h1>
               <p>{page.intro}</p>
               {language === 'fa' && <p>تحلیل عکس داخل اپ انجام می‌شود. دانلود رایگان؛ دارای خرید درون‌برنامه‌ای.</p>}
-              {language === 'fa' && <p><Link prefetch={false} href="/fa/#online-calorie-counter">محاسبه آنلاین کالری غذا بدون نصب؛ بر اساس وزن غذا ←</Link></p>}
+              {language === 'fa' && <p><Link prefetch={false} href="/fa/calories/">جدول کالری غذاهای ایرانی و بانک کامل غذا{'\u00A0'}←</Link></p>}
               {isItalianGuide && <>
                 <p>Download gratuito su iPhone e Android; acquisti in-app. L’analisi delle foto avviene nell’app e richiede internet. Verifica scansioni disponibili, crediti e abbonamenti prima dell’uso.</p>
                 <p><Link prefetch={false} href={isItalianTracker ? '/it/photo-calorie-calculator/' : '/it/ai-calorie-tracker/'}>

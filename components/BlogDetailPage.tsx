@@ -320,7 +320,7 @@ export default function BlogDetailPage({ alternateLanguagePaths, initialPost = n
                 <section className="lp-blog-editorial-note" aria-label="ابزارهای کاربردی کالری شماری">
                   <h2>ابزارهای رایگان کالکیلو</h2>
                   <div className="fa-guide-links">
-                    <Link href="/fa/#online-calorie-counter">کالری شمار آنلاین غذا{'\u00A0'}←</Link>
+                    <Link href="/fa/snappfood-nutrition-calculator/">محاسبه کالری غذای اسنپ‌فود{'\u00A0'}←</Link>
                     <Link href="/fa/calorie-calculator/">محاسبه کالری روزانه (TDEE){'\u00A0'}←</Link>
                     <Link href="/fa/bmi-calculator/">محاسبه آنلاین BMI{'\u00A0'}←</Link>
                     <Link href="/fa/calories/">جدول کالری غذاهای ایرانی{'\u00A0'}←</Link>

@@ -362,7 +362,7 @@ export default function PersianBmiCalculatorPage() {
                 </p>
                 <div className="fa-guide-links">
                   <Link href="/fa/calorie-calculator/">محاسبه کالری مورد نیاز روزانه (TDEE){'\u00A0'}←</Link>
-                  <Link href="/fa/#online-calorie-counter">کالری شمار آنلاین غذا{'\u00A0'}←</Link>
+                  <Link href="/fa/snappfood-nutrition-calculator/">محاسبه کالری غذای اسنپ‌فود{'\u00A0'}←</Link>
                   <Link href="/fa/calories/">جدول کالری غذاهای ایرانی{'\u00A0'}←</Link>
                 </div>
               </div>

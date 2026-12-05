@@ -153,10 +153,10 @@ export default function PersianFoodDirectory({ groups, featuredReferenceFoods }:
         </details>
       )}
       <div className="fa-guide-links">
-        <Link href="/fa/#online-calorie-counter">محاسبه آنلاین کالری کل وعده ←</Link>
-        <Link href="/fa/calorie-calculator/">محاسبه کالری مورد نیاز روزانه (TDEE) ←</Link>
-        <Link href="/fa/bmi-calculator/">محاسبه آنلاین BMI ←</Link>
-        <Link href="/fa/calories/sources/">منابع داده‌ها و روش محاسبه ←</Link>
+        <Link href="/fa/snappfood-nutrition-calculator/">محاسبه کالری غذای اسنپ‌فود{'\u00A0'}←</Link>
+        <Link href="/fa/calorie-calculator/">محاسبه کالری مورد نیاز روزانه (TDEE){'\u00A0'}←</Link>
+        <Link href="/fa/bmi-calculator/">محاسبه آنلاین BMI{'\u00A0'}←</Link>
+        <Link href="/fa/calories/sources/">منابع داده‌ها و روش محاسبه{'\u00A0'}←</Link>
       </div>
     </section>
 

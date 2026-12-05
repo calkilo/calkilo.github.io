@@ -229,7 +229,7 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
 
             <section className="lp-static-card" id="food-calculator">
               {reference ? <div className="food-nutrition-page"><h2>جدول کامل ارزش غذایی در ۱۰۰ گرم و وزن دلخواه</h2><p dir="ltr" lang="en" className="food-original-name">{reference.name}</p><ReferenceFoodNutrition food={reference} /><noscript><p>جدول مقدارهای ۱۰۰ گرم را نشان می‌دهد. برای وزن دلخواه، مقدار را در وزن ضرب و بر ۱۰۰ تقسیم کنید.</p></noscript></div> : calories !== undefined && <FoodPortionCalculator caloriesPer100g={calories} />}
-              <p><Link href="/fa/#online-calorie-counter">کالری غذا و کنارغذاها را رایگان و بدون نصب جمع بزنید ←</Link></p>
+              <p><Link href="/fa/calorie-calculator/">محاسبه کالری مورد نیاز روزانه (BMR و TDEE){'\u00A0'}←</Link></p>
             </section>
 
             {servingGuide && calories !== undefined && (
@@ -243,7 +243,7 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
                 </table></div>
                 <p>{servingGuide.note}</p>
                 <p>فرمول: کالری در ۱۰۰ گرم × وزن مصرفی ÷ ۱۰۰. اعداد از مقدار منبع همین صفحه محاسبه شده‌اند و اندازه‌گیری وعده شما نیستند.</p>
-                <p><Link href="/fa/#online-calorie-counter">محاسبه رایگان کالری کل وعده و کنارغذاها ←</Link></p>
+                <p><Link href="/fa/calories/">مشاهده جدول کالری سایر غذاهای ایرانی{'\u00A0'}←</Link></p>
               </section>
             )}
 

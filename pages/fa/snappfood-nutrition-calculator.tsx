@@ -459,10 +459,9 @@ export default function SnappfoodCalculator() {
           </ul>
 
           <div className="fa-guide-links">
-            <Link href="/fa/#online-calorie-counter">کالری شمار آنلاین غذاهای ایرانی ←</Link>
-            <Link href="/fa/calories/">جدول کالری غذاهای ایرانی ←</Link>
-            <Link href="/fa/calorie-calculator/">محاسبه کالری مورد نیاز روزانه (TDEE) ←</Link>
-            <Link href="/fa/bmi-calculator/">محاسبه آنلاین BMI ←</Link>
+            <Link href="/fa/calories/">جدول کالری غذاهای ایرانی{'\u00A0'}←</Link>
+            <Link href="/fa/calorie-calculator/">محاسبه کالری مورد نیاز روزانه (TDEE){'\u00A0'}←</Link>
+            <Link href="/fa/bmi-calculator/">محاسبه آنلاین BMI{'\u00A0'}←</Link>
           </div>
         </section>
       </div>

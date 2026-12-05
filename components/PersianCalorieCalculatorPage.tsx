@@ -554,7 +554,7 @@ export default function PersianCalorieCalculatorPage() {
                 نصب از ابزارهای رایگان وب استفاده کنید یا ثبت روزانه و عکس غذا را در اپ کالکیلو انجام دهید.
               </p>
               <div className="fa-guide-links">
-                <Link href="/fa/#online-calorie-counter">کالری شمار آنلاین غذا (رایگان و بدون نصب){'\u00A0'}←</Link>
+                <Link href="/fa/snappfood-nutrition-calculator/">محاسبه کالری غذای اسنپ‌فود{'\u00A0'}←</Link>
                 <Link href="/fa/calories/">جدول کالری غذاهای ایرانی و بانک غذا{'\u00A0'}←</Link>
                 <Link href="/fa/bmi-calculator/">محاسبه آنلاین BMI و محدوده وزن سالم{'\u00A0'}←</Link>
                 <Link href="/fa/photo-calorie-calculator/">محاسبه کالری غذا با عکس در اپ{'\u00A0'}←</Link>

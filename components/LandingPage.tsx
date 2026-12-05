@@ -1,6 +1,5 @@
 import { assetUrl, assetSrcSet, assetDimensions } from '../lib/assets'
 import StoreLogo from './StoreLogo'
-import dynamic from 'next/dynamic'
 import Link from 'next/link'
 import { useRouter } from 'next/router'
 import { useCallback, useEffect, useMemo, useState, type CSSProperties, type ImgHTMLAttributes } from 'react'
@@ -44,7 +43,6 @@ interface HeroSlide {
 }
 
 const EMPTY_BLOG_POSTS: BlogPost[] = []
-const PersianCalorieHub = dynamic(() => import('./PersianCalorieHub'))
 
 const FIGMA_ASSETS = {
   heroSlideOne: '/assets/figma/9d9b9498b6a18bddd5bf8497bbfeac1152b019f0.avif',
@@ -2059,27 +2057,6 @@ export default function LandingPage({
           name: ts(plan.title),
         })),
       },
-      ...(language === 'fa'
-        ? [
-            {
-              '@context': 'https://schema.org',
-              '@type': 'WebApplication',
-              '@id': `${SITE_URL}/fa/#online-calorie-counter`,
-              name: 'کالری شمار آنلاین غذای کالکیلو',
-              applicationCategory: 'HealthApplication',
-              operatingSystem: 'Any',
-              inLanguage: 'fa',
-              isAccessibleForFree: true,
-              url: `${SITE_URL}/fa/#online-calorie-counter`,
-              description: 'محاسبه آنلاین و رایگان کالری غذاهای ایرانی بر اساس وزن آماده مصرف و جمع وعده‌ها در مرورگر بدون نیاز به نصب.',
-              offers: {
-                '@type': 'Offer',
-                price: '0',
-                priceCurrency: 'IRR',
-              },
-            },
-          ]
-        : []),
     ],
     [copy.pageDescription, language, pricingOfferUrl, seoPath, seoTitle, ts],
   )
@@ -2140,12 +2117,6 @@ export default function LandingPage({
                 {' '}<span>{copy.heroTitleB}</span>
               </h1>
               <p>{copy.heroDescription}</p>
-              {language === 'fa' && (
-                <div className="lp-hero-tools">
-                  <a className="lp-btn lp-btn--solid" href="#online-calorie-counter">محاسبه آنلاین کالری غذا</a>
-                  <Link className="lp-btn lp-btn--outline" href="/fa/snappfood-nutrition-calculator/">محاسبه کالری اسنپ‌فود</Link>
-                </div>
-              )}
               <div className="lp-store-label">{copy.availableOn}</div>
               <StoreButtons language={language} />
               <p className="lp-store-note">{language === 'fa' ? 'دانلود رایگان؛ دارای خرید درون‌برنامه‌ای. شرایط دسترسی و قیمت نهایی را در اپ ببینید.' : ts('Free download. In-app purchases available.')}</p>
@@ -2180,7 +2151,6 @@ export default function LandingPage({
           </div>
         </section>
 
-        {language === 'fa' && <PersianCalorieHub />}
         <section className="lp-section lp-ai" id="features">
           <div className="lp-container lp-ai-grid">
             <div className="lp-ai-screen-wrap lp-reveal lp-reveal--left" aria-hidden="true">
