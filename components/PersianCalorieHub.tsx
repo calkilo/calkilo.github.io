@@ -51,7 +51,7 @@ export default function PersianCalorieHub() {
         <label htmlFor="hub-grams">وزن غذای آماده (گرم)<input id="hub-grams" inputMode="decimal" value={grams} onChange={e => setGrams(e.target.value)} aria-invalid={!valid} aria-describedby="hub-result" /></label>
       </div>
       {!matches.length && <p role="status">غذایی پیدا نشد؛ نام کوتاه‌تر را امتحان کنید یا بانک کامل غذا را ببینید.</p>}
-      {food && <p>{food.nutrition?.preparation ?? food.estimate?.preparation} <Link href={`/fa/calories/${food.slug}/`}>منبع و ارزش غذایی {food.nameFa} ←</Link></p>}
+      {food && <p>{food.nutrition?.preparation ?? food.estimate?.preparation} · <Link href={`/fa/calories/${food.slug}/`}>منبع و ارزش غذایی {food.nameFa}{'\u00A0'}←</Link></p>}
       <p><output id="hub-result" aria-live="polite">{!food ? 'برای محاسبه، یک غذای موجود را جست‌وجو و انتخاب کنید.' : valid ? `${format(calories)} کیلوکالری تخمینی برای ${format(weight)} گرم ${food.nameFa}` : 'وزن باید بیشتر از صفر و حداکثر ۵۰۰۰ گرم باشد.'}</output></p>
       <button type="button" className="lp-btn lp-btn--solid" disabled={!valid || !food} onClick={() => {
         if (!food || weight === null) return
@@ -81,7 +81,7 @@ export default function PersianCalorieHub() {
             dir="ltr"
             type="url"
             inputMode="url"
-            placeholder="https://snappfood.ir/restaurant/menu/…"
+            placeholder="snappfood.ir/restaurant/menu/…"
             value={snappfoodUrl}
             onChange={e => {
               setSnappfoodUrl(e.target.value)
@@ -94,12 +94,12 @@ export default function PersianCalorieHub() {
         {snappfoodError && <p role="alert">{snappfoodError}</p>}
       </div>
       <div className="fa-guide-links">
-        <Link href="/fa/calorie-calculator/">محاسبه کالری مورد نیاز روزانه (BMR و TDEE) ←</Link>
-        <Link href="/fa/bmi-calculator/">محاسبه آنلاین BMI و وزن سالم ←</Link>
-        <Link href="/fa/snappfood-nutrition-calculator/">محاسبه کالری غذای اسنپ‌فود ←</Link>
-        <Link href="/fa/calories/">بانک کامل غذا و جدول ماکروها ←</Link>
-        <Link href="/fa/photo-calorie-calculator/">تحلیل عکس غذا در اپ ←</Link>
-        <Link href="/fa/ai-calorie-tracker/">ثبت سابقه روزانه و ماکروها در اپ ←</Link>
+        <Link href="/fa/calorie-calculator/">محاسبه کالری مورد نیاز روزانه (BMR و TDEE){'\u00A0'}←</Link>
+        <Link href="/fa/bmi-calculator/">محاسبه آنلاین BMI و وزن سالم{'\u00A0'}←</Link>
+        <Link href="/fa/snappfood-nutrition-calculator/">محاسبه کالری غذای اسنپ‌فود{'\u00A0'}←</Link>
+        <Link href="/fa/calories/">بانک کامل غذا و جدول ماکروها{'\u00A0'}←</Link>
+        <Link href="/fa/photo-calorie-calculator/">تحلیل عکس غذا در اپ{'\u00A0'}←</Link>
+        <Link href="/fa/ai-calorie-tracker/">ثبت سابقه روزانه و ماکروها در اپ{'\u00A0'}←</Link>
       </div>
       <div aria-label="کالری پرجست‌وجوترین غذاهای ایرانی">
         <h3>کالری پرجست‌وجوترین غذاهای ایرانی</h3>

@@ -17,12 +17,15 @@ export default function BlogCard({ language, post, priority = false, variant = '
   const publishedDate = formatBlogDate(post, language)
   const detailPath = getBlogPostPath(post.slug, language)
   const imageAlt = post.image_alt_text || post.title || copy.fallbackImageAlt
-  const visibleTags = post.tags.slice(0, 4)
+  const visibleTags = post.tags
+    .map((tag) => ({ key: tag, label: localizeBlogTag(tag, language) }))
+    .filter((tag) => Boolean(tag.label))
+    .slice(0, 4)
   const localizedTopic = post.topic ? localizeBlogTopic(post.topic, language) : ''
 
   return (
     <article className={`lp-blog-card lp-blog-card--${variant}`}>
-      <Link className="lp-blog-card-media" href={detailPath} aria-label={`Calkilo — ${post.is_featured ? `${copy.featured}: ` : ''}${copy.readArticle}: ${post.title}`}>
+      <Link className="lp-blog-card-media" href={detailPath} aria-label={`${language === 'fa' ? 'کالکیلو' : 'Calkilo'} — ${post.is_featured ? `${copy.featured}: ` : ''}${copy.readArticle}: ${post.title}`}>
         <BlogImage alt={imageAlt} className="lp-blog-card-image" loading={priority ? 'eager' : 'lazy'} src={post.image_url} />
         {post.is_featured ? <span className="lp-blog-featured">{copy.featured}</span> : null}
       </Link>
@@ -44,9 +47,9 @@ export default function BlogCard({ language, post, priority = false, variant = '
         {post.excerpt ? <p className="lp-blog-card-excerpt">{post.excerpt}</p> : null}
 
         {visibleTags.length > 0 ? (
-          <ul className="lp-blog-tags" aria-label="Tags">
+          <ul className="lp-blog-tags" aria-label={language === 'fa' ? 'برچسب‌ها' : 'Tags'}>
             {visibleTags.map((tag) => (
-              <li key={tag}>{localizeBlogTag(tag, language)}</li>
+              <li key={tag.key}>{tag.label}</li>
             ))}
           </ul>
         ) : null}

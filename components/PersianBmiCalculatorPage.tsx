@@ -304,10 +304,10 @@ export default function PersianBmiCalculatorPage() {
                       </div>
                       <span className="lp-bmi-scale-marker" style={{ left: `${result.markerPosition}%` }} aria-hidden="true" />
                       <div className="lp-bmi-scale-labels" aria-hidden="true">
-                        <span>18.5</span>
-                        <span>25</span>
-                        <span>30</span>
-                        <span>40+</span>
+                        <span>۱۸٫۵</span>
+                        <span>۲۵</span>
+                        <span>۳۰</span>
+                        <span>۴۰+</span>
                       </div>
                     </div>
 
@@ -361,9 +361,9 @@ export default function PersianBmiCalculatorPage() {
                   نمی‌شود. به همین دلیل ممکن است ورزشکاری با توده عضلانی بالا BMI بالای ۲۵ داشته باشد.
                 </p>
                 <div className="fa-guide-links">
-                  <Link href="/fa/calorie-calculator/">محاسبه کالری مورد نیاز روزانه (TDEE) ←</Link>
-                  <Link href="/fa/#online-calorie-counter">کالری شمار آنلاین غذا ←</Link>
-                  <Link href="/fa/calories/">جدول کالری غذاهای ایرانی ←</Link>
+                  <Link href="/fa/calorie-calculator/">محاسبه کالری مورد نیاز روزانه (TDEE){'\u00A0'}←</Link>
+                  <Link href="/fa/#online-calorie-counter">کالری شمار آنلاین غذا{'\u00A0'}←</Link>
+                  <Link href="/fa/calories/">جدول کالری غذاهای ایرانی{'\u00A0'}←</Link>
                 </div>
               </div>
               <div className="lp-calculator-callout">
@@ -407,7 +407,7 @@ export default function PersianBmiCalculatorPage() {
                   </a>
                 ))}
                 <a className="lp-btn lp-resource-btn-secondary" href={APP_STORE_URL} target="_blank" rel="noreferrer">
-                  App Store
+                  نسخه آیفون (App Store)
                 </a>
               </div>
             </section>

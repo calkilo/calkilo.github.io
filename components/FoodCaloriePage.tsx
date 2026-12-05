@@ -166,10 +166,11 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
         navAriaLabel="ناوبری اصلی"
         navItems={[
           { key: 'home', href: '/fa/', label: 'خانه' },
-          { key: 'foods', href: '/fa/calories/', label: 'کالری غذاها', isActive: true },
           { key: 'calculator', href: '/fa/calorie-calculator/', label: 'کالری روزانه' },
-          { key: 'bmi', href: '/fa/bmi-calculator/', label: 'محاسبه BMI' },
-          { key: 'photo', href: '/fa/photo-calorie-calculator/', label: 'کالری با عکس' },
+          { key: 'foods', href: '/fa/calories/', label: 'کالری غذاها', isActive: true },
+          { key: 'snappfood', href: '/fa/snappfood-nutrition-calculator/', label: 'کالری اسنپ‌فود' },
+          { key: 'blog', href: '/fa/blog/', label: 'بلاگ' },
+          { key: 'contact', href: '/fa/contact/', label: 'تماس' },
         ]}
         onLanguageChange={(nextLanguage) => {
           if (nextLanguage !== language) window.location.assign(nextLanguage === 'en' ? '/' : `/${nextLanguage}/`)
@@ -216,7 +217,7 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
                   </a>
                 ))}
                 <a className="lp-btn lp-resource-btn-secondary" href={APP_STORE_URL} target="_blank" rel="noreferrer">
-                  App Store
+                  نسخه آیفون (App Store)
                 </a>
               </div>
             </div>

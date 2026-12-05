@@ -243,12 +243,40 @@ export function getBlogCopy(language: SiteLanguage): BlogCopy {
 export function localizeBlogTag(tag: string, language: string): string {
   if (language !== 'fa') return tag
   const labels: Record<string, string> = {
-    snacks: 'میان‌وعده', 'meal-prep': 'آماده‌سازی غذا', 'healthy-eating': 'تغذیه سالم',
-    'on-the-go': 'بیرون از خانه', 'calorie-tracking': 'ثبت کالری', habits: 'عادت‌ها', nutrition: 'تغذیه',
-    'practical-tips': 'نکته‌های کاربردی', hydration: 'آب‌رسانی', 'meal-planning': 'برنامه‌ریزی وعده‌ها',
-    'high-protein': 'پروتئین بیشتر', 'weight-management': 'مدیریت وزن', 'balanced-meals': 'وعده متعادل',
+    snacks: 'میان‌وعده',
+    'meal-prep': 'آماده‌سازی غذا',
+    'healthy-eating': 'تغذیه سالم',
+    'on-the-go': 'بیرون از خانه',
+    'calorie-tracking': 'ثبت کالری',
+    habits: 'عادت‌ها',
+    nutrition: 'تغذیه',
+    'practical-tips': 'نکته‌های کاربردی',
+    hydration: 'آب‌رسانی',
+    'meal-planning': 'برنامه‌ریزی وعده‌ها',
+    'high-protein': 'پروتئین بیشتر',
+    'weight-management': 'مدیریت وزن',
+    'balanced-meals': 'وعده متعادل',
+    'nutrition-labels': 'برچسب تغذیه',
+    'food-labels': 'برچسب غذا',
+    'practical-nutrition': 'تغذیه کاربردی',
+    'portion-control': 'کنترل اندازه وعده',
+    fiber: 'فیبر',
+    breakfast: 'صبحانه',
+    'grocery-shopping': 'خرید هوشمند',
+    protein: 'پروتئین',
+    macros: 'درشت‌مغذی‌ها',
+    macronutrients: 'درشت‌مغذی‌ها',
+    'healthy-fats': 'چربی‌های سالم',
+    'calorie-deficit': 'کسری کالری',
+    'mindful-eating': 'غذا خوردن آگاهانه',
+    sleep: 'خواب',
+    smoothies: 'اسموتی',
+    sodium: 'سدیم',
   }
-  return labels[tag] || tag
+  const normalized = tag.trim().toLowerCase()
+  const mapped = labels[tag] ?? labels[normalized]
+  if (mapped) return mapped
+  return /^[A-Za-z0-9\s-]+$/u.test(tag.trim()) ? '' : tag
 }
 
 // Display labels only: preserve stable API topic keys used to match translations.

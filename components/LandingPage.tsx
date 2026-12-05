@@ -1308,8 +1308,8 @@ const STATIC_TEXT_TRANSLATIONS: Record<SiteLanguage, Record<string, string>> = {
     "Fat": "چربی",
     "Cheese, Bread": "پنیر، نان و سبزیجات",
     "Kebab, Tomato & Basil": "کباب، گوجه و ریحان",
-    "270 Cal": "270 کالری",
-    "480 Cal": "480 کالری",
+    "270 Cal": "۲۷۰ کالری",
+    "480 Cal": "۴۸۰ کالری",
     "CalKilo AI screen": "صفحه CalKilo AI",
     "All rights reserved.": "تمامی حقوق محفوظ است.",
     "Theme toggle": "تغییر تم",
@@ -1457,12 +1457,15 @@ function AppleIcon() {
   )
 }
 
+function toPersianDigits(value: string): string {
+  return value.replace(/\d/gu, (digit) => '۰۱۲۳۴۵۶۷۸۹'[Number(digit)] ?? digit)
+}
+
 function StoreButtons({ language }: { language: SiteLanguage }) {
   const androidStoreLinks = getAndroidStoreLinks(language)
 
-
   return (
-    <div className="lp-store-row" aria-label="Store links">
+    <div className="lp-store-row" aria-label={language === 'fa' ? 'لینک‌های دانلود اپلیکیشن' : 'Store links'}>
       {language === 'fa'
         ? androidStoreLinks.map((store) => (
             <a
@@ -1489,28 +1492,44 @@ function StoreButtons({ language }: { language: SiteLanguage }) {
               <GooglePlayIcon />
             </a>
           )}
-      <a
-        className="lp-store-btn"
-        href={APP_STORE_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-      >
-
+      {language === 'fa' ? (
+        <a
+          className="lp-store-btn lp-store-btn--text"
+          href={APP_STORE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          <span className="store-logo store-logo--apple" aria-hidden="true">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+              <path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.96 6.32c.67-.81 1.12-1.94 1-3.07-.96.04-2.13.64-2.82 1.45-.62.71-1.16 1.86-1.01 2.96 1.08.08 2.16-.54 2.83-1.34z" />
+            </svg>
+          </span>
+          <span className="lp-store-copy">
+            <small>نسخه آیفون در</small>
+            <strong>اپ‌استور</strong>
+          </span>
+        </a>
+      ) : (
+        <a
+          className="lp-store-btn"
+          href={APP_STORE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
+        >
           <AppleIcon />
-      
-       
-      </a>
+        </a>
+      )}
     </div>
   )
 }
 
-function QrCard({ label }: { label: string }) {
+function QrCard({ label, language }: { label: string; language: SiteLanguage }) {
   return (
     <div className="lp-qr-card">
       <OptimizedImage
         className="lp-qr-image"
         src="/assets/qr-code.png"
-        alt={`${label} QR code for Calkilo`}
+        alt={language === 'fa' ? `${label} — کد QR دانلود کالکیلو` : `${label} QR code for Calkilo`}
         width="1155"
         height="1155"
         loading="lazy"
@@ -1660,6 +1679,11 @@ export default function LandingPage({
       return
     }
 
+    if (variant === 'dark') {
+      setSystemVariant('dark')
+      return
+    }
+
     const media = window.matchMedia('(prefers-color-scheme: dark)')
     const applyTheme = (matches: boolean) => {
       setSystemVariant(matches ? 'dark' : 'light')
@@ -1672,7 +1696,7 @@ export default function LandingPage({
     return () => {
       media.removeEventListener('change', onThemeChange)
     }
-  }, [])
+  }, [variant])
 
   useEffect(() => {
     if (typeof document === 'undefined') {
@@ -1749,6 +1773,23 @@ export default function LandingPage({
       return
     }
 
+    const revealHashTarget = () => {
+      const hashId = window.location.hash.replace(/^#/u, '')
+      if (!hashId) return
+      const target = document.getElementById(hashId)
+      if (!target) return
+      if (target.classList.contains('lp-reveal')) target.classList.add('is-visible')
+      target.querySelectorAll<HTMLElement>('.lp-reveal').forEach((node) => node.classList.add('is-visible'))
+    }
+
+    revealHashTarget()
+    revealNodes.forEach((node) => {
+      const rect = node.getBoundingClientRect()
+      if (rect.top < window.innerHeight * 1.05) {
+        node.classList.add('is-visible')
+      }
+    })
+
     document.documentElement.classList.add('lp-motion-ready')
 
     const observer = new IntersectionObserver(
@@ -1763,14 +1804,21 @@ export default function LandingPage({
         })
       },
       {
-        rootMargin: '0px 0px -12% 0px',
-        threshold: 0.16,
+        rootMargin: '0px 0px -4% 0px',
+        threshold: 0.04,
       },
     )
 
-    revealNodes.forEach((node) => observer.observe(node))
+    revealNodes.forEach((node) => {
+      if (!node.classList.contains('is-visible')) {
+        observer.observe(node)
+      }
+    })
+
+    window.addEventListener('hashchange', revealHashTarget)
 
     return () => {
+      window.removeEventListener('hashchange', revealHashTarget)
       document.documentElement.classList.remove('lp-motion-ready')
       observer.disconnect()
     }
@@ -1905,7 +1953,10 @@ export default function LandingPage({
               { label: 'محاسبه کالری روزانه', href: '/fa/calorie-calculator/' },
               { label: 'محاسبه آنلاین BMI', href: '/fa/bmi-calculator/' },
             ]
-          : [{ label: localizedResourceLinks[0]?.label ?? 'AI Calorie Tracker', href: localizedResourceLinks[0]?.href ?? '/ai-calorie-tracker/' }]),
+          : [
+              { label: localizedResourceLinks[0]?.label ?? 'AI Calorie Tracker', href: localizedResourceLinks[0]?.href ?? '/ai-calorie-tracker/' },
+              { label: 'BMI Calculator', href: '/bmi-calculator/' },
+            ]),
       ],
     },
     {
@@ -2139,7 +2190,7 @@ export default function LandingPage({
                   <OptimizedImage
                     key={item.title}
                     src={item.screen}
-                    alt={`${ts(item.title)} Calkilo app screen`}
+                    alt={language === 'fa' ? `نمای ${ts(item.title)} در اپلیکیشن کالکیلو` : `${ts(item.title)} Calkilo app screen`}
                     className="lp-ai-screen is-active"
                     width={index === 0 ? '399' : index === 1 ? '544' : index === 2 ? '491' : '509'}
                     height={index === 3 ? '572' : '576'}
@@ -2186,11 +2237,11 @@ export default function LandingPage({
             <div className="lp-nutrients-grid">
               <div className="lp-nutrients-copy lp-reveal lp-reveal--left">
                 <h2>{copy.nutrientTitle}</h2>
-                <div className="lp-time-row" aria-label="Meal schedule">
-                  <span className="is-active">07:00</span>
-                  <span>10:00</span>
-                  <span>13:00</span>
-                  <span>18:00</span>
+                <div className="lp-time-row" aria-label={language === 'fa' ? 'زمان‌بندی وعده‌های غذایی' : 'Meal schedule'}>
+                  <span className="is-active">{language === 'fa' ? toPersianDigits('07:00') : '07:00'}</span>
+                  <span>{language === 'fa' ? toPersianDigits('10:00') : '10:00'}</span>
+                  <span>{language === 'fa' ? toPersianDigits('13:00') : '13:00'}</span>
+                  <span>{language === 'fa' ? toPersianDigits('18:00') : '18:00'}</span>
                 </div>
                 <div className="lp-chip-row">
                   <span>{ts('Calories')}</span>
@@ -2204,7 +2255,7 @@ export default function LandingPage({
                 <div className="lp-tilted-food" aria-hidden="true">
                   <OptimizedImage
                     src={FIGMA_ASSETS.nutrientFood}
-                    alt="Balanced meal plate in Calkilo"
+                    alt={language === 'fa' ? 'بشقاب متعادل غذا در کالکیلو' : 'Balanced meal plate in Calkilo'}
                     width="4096"
                     height="2731"
                     loading="lazy"
@@ -2219,7 +2270,7 @@ export default function LandingPage({
                       <li key={item.label}>
                         <div className="lp-macro-top">
                           <strong>{ts(item.label)}</strong>
-                          <span>{item.value}</span>
+                          <span dir="ltr">{language === 'fa' ? toPersianDigits(item.value) : item.value}</span>
                         </div>
                         <div className="lp-macro-bar" aria-hidden="true">
                           <span style={{ width: `${item.progress}%` }} />
@@ -2244,7 +2295,7 @@ export default function LandingPage({
                 <div>
                   <h3>{ts('Cheese, Bread')}</h3>
                   <p>{ts('270 Cal')}</p>
-                  <small>08:10 am</small>
+                  {language === 'fa' ? <small>۰۸:۱۰ ق.ظ</small> : <small dir="ltr">08:10 am</small>}
                 </div>
               </article>
 
@@ -2263,7 +2314,7 @@ export default function LandingPage({
                 <div>
                   <h3>{ts('Kebab, Tomato & Basil')}</h3>
                   <p>{ts('480 Cal')}</p>
-                  <small>12:30 pm</small>
+                  {language === 'fa' ? <small>۱۲:۳۰ ب.ظ</small> : <small dir="ltr">12:30 pm</small>}
                 </div>
               </article>
             </div>
@@ -2289,7 +2340,7 @@ export default function LandingPage({
                   <div className="lp-how-image-wrap">
                     <OptimizedImage
                       src={step.image}
-                      alt={`${ts(step.title)} in Calkilo`}
+                      alt={language === 'fa' ? `${ts(step.title)} در کالکیلو` : `${ts(step.title)} in Calkilo`}
                       width={index === 0 ? '1206' : '1254'}
                       height={index === 0 ? '1299' : '1347'}
                       loading="lazy"
@@ -2310,6 +2361,7 @@ export default function LandingPage({
               <p>{copy.styleDescription}</p>
               <div className="lp-style-toggle" role="group" aria-label={ts('Theme toggle')}>
                 <button
+                  aria-pressed={!isDark}
                   className={`lp-style-pill${isDark ? '' : ' is-active'}`}
                   onClick={() => setManualVariant('light')}
                   type="button"
@@ -2317,6 +2369,7 @@ export default function LandingPage({
                   {copy.light}
                 </button>
                 <button
+                  aria-pressed={isDark}
                   className={`lp-style-pill${isDark ? ' is-active' : ''}`}
                   onClick={() => setManualVariant('dark')}
                   type="button"
@@ -2521,7 +2574,7 @@ export default function LandingPage({
             </div>
 
             <div className="lp-download-scan lp-reveal">
-              <QrCard label={copy.scanLabel} />
+              <QrCard label={copy.scanLabel} language={language} />
             </div>
           </div>
         </section>
@@ -2566,11 +2619,11 @@ export default function LandingPage({
         copyright={`© ${new Date().getFullYear()} Calkilo. ${ts('All rights reserved.')}`}
         description={copy.footerDescription}
         featuredContent={language === 'fa' ? undefined : <BoworaBadge />}
-        homeAriaLabel="Calkilo home"
+        homeAriaLabel={language === 'fa' ? 'صفحه اصلی کالکیلو' : 'Calkilo home'}
         homeHref={seoPath}
         id="contact"
         sections={landingFooterSections}
-        socialLinksLabel="Social links"
+        socialLinksLabel={language === 'fa' ? 'شبکه‌های اجتماعی' : 'Social links'}
       />
     </div>
   )

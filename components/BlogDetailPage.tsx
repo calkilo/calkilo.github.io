@@ -299,13 +299,18 @@ export default function BlogDetailPage({ alternateLanguagePaths, initialPost = n
                 <span>{editorialCopy.author}</span>
               </div>
 
-              {post.tags.length > 0 ? (
-                <ul className="lp-blog-tags lp-blog-detail-tags" aria-label="Tags">
-                  {post.tags.map((tag) => (
-                    <li key={tag}>{localizeBlogTag(tag, language)}</li>
-                  ))}
-                </ul>
-              ) : null}
+              {(() => {
+                const localizedTags = post.tags
+                  .map((tag) => ({ key: tag, label: localizeBlogTag(tag, language) }))
+                  .filter((tag) => Boolean(tag.label))
+                return localizedTags.length > 0 ? (
+                  <ul className="lp-blog-tags lp-blog-detail-tags" aria-label={language === 'fa' ? 'برچسب‌ها' : 'Tags'}>
+                    {localizedTags.map((tag) => (
+                      <li key={tag.key}>{tag.label}</li>
+                    ))}
+                  </ul>
+                ) : null
+              })()}
 
               <div className="lp-blog-prose">
                 <BlogMarkdown content={post.content} tocLabel={language === 'fa' ? 'در این مقاله می‌خوانید' : 'In this article'} emptyLabel={copy.contentUnavailable} />
@@ -315,10 +320,10 @@ export default function BlogDetailPage({ alternateLanguagePaths, initialPost = n
                 <section className="lp-blog-editorial-note" aria-label="ابزارهای کاربردی کالری شماری">
                   <h2>ابزارهای رایگان کالکیلو</h2>
                   <div className="fa-guide-links">
-                    <Link href="/fa/#online-calorie-counter">کالری شمار آنلاین غذا ←</Link>
-                    <Link href="/fa/calorie-calculator/">محاسبه کالری روزانه (TDEE) ←</Link>
-                    <Link href="/fa/bmi-calculator/">محاسبه آنلاین BMI ←</Link>
-                    <Link href="/fa/calories/">جدول کالری غذاهای ایرانی ←</Link>
+                    <Link href="/fa/#online-calorie-counter">کالری شمار آنلاین غذا{'\u00A0'}←</Link>
+                    <Link href="/fa/calorie-calculator/">محاسبه کالری روزانه (TDEE){'\u00A0'}←</Link>
+                    <Link href="/fa/bmi-calculator/">محاسبه آنلاین BMI{'\u00A0'}←</Link>
+                    <Link href="/fa/calories/">جدول کالری غذاهای ایرانی{'\u00A0'}←</Link>
                     <Link href="/fa/photo-calorie-calculator/">کالری شمار با عکس در اپ ←</Link>
                   </div>
                 </section>

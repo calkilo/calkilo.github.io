@@ -90,7 +90,10 @@ export default function StaticPageLayout({
               { label: 'محاسبه کالری روزانه', href: '/fa/calorie-calculator/' },
               { label: 'محاسبه آنلاین BMI', href: '/fa/bmi-calculator/' },
             ]
-          : [{ label: 'Calorie Calculator', href: RESOURCE_LINKS[0].href }]),
+          : [
+              { label: 'Calorie Calculator', href: RESOURCE_LINKS[0].href },
+              { label: 'BMI Calculator', href: '/bmi-calculator/' },
+            ]),
       ],
     },
     {
@@ -229,11 +232,11 @@ export default function StaticPageLayout({
       <SiteHeader
         ctaHref={toLocalizedPath('/#download', language)}
         ctaLabel={t('Try for free')}
-        homeAriaLabel="CalKilo home"
+        homeAriaLabel={language === 'fa' ? 'صفحه اصلی کالکیلو' : 'CalKilo home'}
         homeHref={toLocalizedPath('/', language)}
         language={language}
         languageLabel={t('Language')}
-        navAriaLabel="Main navigation"
+        navAriaLabel={language === 'fa' ? 'ناوبری اصلی' : 'Main navigation'}
         navItems={headerItems}
         onLanguageChange={handleLanguageChange}
       />
@@ -257,10 +260,10 @@ export default function StaticPageLayout({
       <SiteFooter
         copyright={`© ${new Date().getFullYear()} Calkilo. ${t('All rights reserved.')}`}
         description={t('Simplifying nutrition tracking with editable AI-assisted calorie estimates.')}
-        homeAriaLabel="CalKilo home"
+        homeAriaLabel={language === 'fa' ? 'صفحه اصلی کالکیلو' : 'CalKilo home'}
         homeHref={toLocalizedPath('/', language)}
         sections={footerSections}
-        socialLinksLabel="Social links"
+        socialLinksLabel={language === 'fa' ? 'شبکه‌های اجتماعی' : 'Social links'}
       />
     </div>
   )

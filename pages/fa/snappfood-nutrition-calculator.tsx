@@ -37,7 +37,7 @@ const example: FoodPageAnalysisResponse = {
   source_page: {
     title: 'جوجه مخصوص ۱۰ سیخ (ران)',
     restaurant_name: 'رستوران عمارت لاله',
-    description: 'پنج سیخ جوجه کباب سینه مرغ بدون استخوان 200 گرمی',
+    description: 'پنج سیخ جوجه کباب سینه مرغ بدون استخوان ۲۰۰ گرمی',
   },
   quantity: 1,
   unit: 'پرس',
@@ -269,7 +269,7 @@ export default function SnappfoodCalculator() {
               type="url"
               inputMode="url"
               autoComplete="url"
-              placeholder="https://snappfood.ir/restaurant/menu/…"
+              placeholder="snappfood.ir/restaurant/menu/…"
               value={url}
               disabled={loading}
               onPaste={handlePaste}

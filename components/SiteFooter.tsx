@@ -77,11 +77,6 @@ export default function SiteFooter({
       </div>
       <nav className="lp-container lp-footer-languages" aria-label="Language / زبان">
         {SUPPORTED_LANGUAGES.map(language => <Link key={language} href={toLocalizedPath('/', language)} hrefLang={language} lang={language} prefetch={false}>{LANGUAGE_LABELS[language]}</Link>)}
-        {homeHref.startsWith('/fa') ? (
-          <Link href="/fa/bmi-calculator/" lang="fa" prefetch={false}>محاسبه BMI</Link>
-        ) : (
-          <Link href="/bmi-calculator/" lang="en" prefetch={false}>BMI Calculator</Link>
-        )}
       </nav>
       <p className="lp-copyright">{copyright}</p>
     </footer>
