@@ -77,6 +77,27 @@ export function getBlogBuildRedirect(language: SiteLanguage, slug: string): stri
   return getBlogBuildLanguageData(language).redirects[slug] ?? null
 }
 
+export function getBlogBuildRelatedPosts(language: SiteLanguage, currentSlug: string, limit = 3): BlogPost[] {
+  const allPosts = getBlogBuildLanguageData(language).posts
+  const current = allPosts.find((post) => post.slug === currentSlug)
+  const currentTags = new Set((current?.tags || []).map((t) => t.toLowerCase()))
+  const currentTopic = normalizeTopic(current?.topic)
+
+  const scored = allPosts
+    .filter((post) => post.slug !== currentSlug)
+    .map((post) => {
+      let score = 0
+      if (currentTopic && normalizeTopic(post.topic) === currentTopic) score += 3
+      for (const tag of post.tags || []) {
+        if (currentTags.has(tag.toLowerCase())) score += 2
+      }
+      return { post, score }
+    })
+    .sort((a, b) => b.score - a.score)
+
+  return scored.slice(0, limit).map(({ post }) => ({ ...post, content: null }))
+}
+
 function normalizeTopic(value: string | null | undefined): string {
   return String(value || '')
     .normalize('NFKC')

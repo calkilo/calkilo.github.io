@@ -42,3 +42,6 @@ next-env.d.ts
 /data/food-delivery.json
 /styles/delivery-fonts.css
 __pycache__/
+/outputs/growth-kit/
+/reports/seo-growth-health.json
+/reports/seo-growth-health.md

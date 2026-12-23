@@ -15,8 +15,13 @@ Calkilo is available for iOS and Android. It supports English, Persian, Italian,
 
 ## Calculators and tools
 
+- [Free nutrition tools hub](https://calkilo.com/tools/): All free Calkilo calorie, macro, protein, activity, and comparison tools.
 - [Daily calorie calculator](https://calkilo.com/calorie-calculator/): Estimate daily calories, TDEE, and a weight-goal timeline.
+- [Macro calculator](https://calkilo.com/macro-calculator/): Calculate daily protein, carbs, and fat grams for fat loss, maintenance, or gain.
+- [Daily protein calculator](https://calkilo.com/protein-calculator/): Estimate daily protein intake and per-meal distribution by body weight and goal.
+- [Calories burned calculator](https://calkilo.com/calories-burned-calculator/): Estimate calories burned across 16 workouts and activities via MET values.
 - [BMI calculator](https://calkilo.com/bmi-calculator/): Calculate adult BMI and understand the limits of the measurement.
+- [Food nutrition comparisons](https://calkilo.com/compare/): Side-by-side USDA and culinary food calorie & macro comparisons.
 - [Photo calorie calculator](https://calkilo.com/photo-calorie-calculator/): How to estimate meal calories and macros from a food photo.
 - [Uber Eats nutrition calculator](https://calkilo.com/uber-eats-nutrition-calculator/): Estimate nutrition from an Uber Eats menu-item URL.
 

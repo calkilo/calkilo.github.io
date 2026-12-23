@@ -424,15 +424,15 @@ const TRANSLATIONS: Record<
   },
   fa: {
     pageDescription:
-      'بدون نصب، غذا و وزن وعده را انتخاب کنید و کالری را آنلاین جمع بزنید. بانک کالری غذاها، ابزار نیاز روزانه و ثبت عکس در اپ کالکیلو.',
-    pageTitle: 'کالری شمار آنلاین رایگان | محاسبه کالری غذا و وعده - کالکیلو',
+      'اپ کالری شمار هوشمند با عکس و بانک کالری غذاهای ایرانی؛ دانلود رایگان با خرید درون‌برنامه‌ای برای آیفون و اندروید، همراه با ابزارهای آنلاین محاسبه کالری، ماکرو و پروتئین روزانه.',
+    pageTitle: 'کالکیلو | کالری شمار هوشمند با عکس و بانک کالری غذاهای ایرانی',
     darkThemeLabel: 'حالت تیره',
     nav: { home: 'خانه', features: 'امکانات', pricing: 'اشتراک', blog: 'راهنماها', contact: 'پشتیبانی' },
     tryFree: 'رایگان شروع کنید',
-    heroTitleA: 'کالری شمار آنلاین',
-    heroTitleB: 'برای غذای روزانه',
+    heroTitleA: 'کالری شمار هوشمند',
+    heroTitleB: 'با عکس برای غذای روزانه',
     heroDescription:
-      'غذا و وزن وعده را انتخاب کنید و کالری را رایگان، آنلاین و بدون نصب جمع بزنید. این ابزار با وزن غذا کار می‌کند؛ تحلیل عکس، ثبت سابقه روزانه و پیگیری ماکروها در اپ کالکیلو انجام می‌شود.',
+      'با اپ کالکیلو از غذای خود عکس بگیرید تا کالری و درشت‌مغذی‌ها تخمین زده شود، وعده‌ها را اصلاح و ثبت کنید یا در سایت از بانک کالری غذاهای ایرانی و ابزارهای محاسبه روزانه استفاده کنید.',
     availableOn: 'در دسترس در:',
     aiTitle: 'CalKilo-AI: عامل هوشمند، برنامه‌ریزی وعده غذایی و دستور غذا',
     aiSubtitle: 'برنامه‌های غذایی شخصی‌سازی‌شده متناسب با اهداف، ترجیحات و محدودیت‌های غذایی شما.',
@@ -1594,7 +1594,7 @@ function BoworaBadge() {
       className="lp-featured-badge"
       href="https://bowora.com/?via=txqmolhu"
       target="_blank"
-      rel="noreferrer"
+      rel="noopener noreferrer nofollow sponsored"
       aria-label="Featured on Bowora"
     >
       <svg width="35" height="35" viewBox="0 0 150 150" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
@@ -1706,6 +1706,18 @@ export default function LandingPage({
   }, [language])
 
   useEffect(() => {
+    if (typeof document === 'undefined') {
+      return
+    }
+
+    const scheme = resolvedVariant === 'dark' ? 'dark' : 'light'
+    document.documentElement.style.colorScheme = scheme
+    return () => {
+      document.documentElement.style.colorScheme = ''
+    }
+  }, [resolvedVariant])
+
+  useEffect(() => {
     setHeroSlide(0)
     setActiveFeature(0)
   }, [resolvedVariant, language])
@@ -1780,20 +1792,26 @@ export default function LandingPage({
       target.querySelectorAll<HTMLElement>('.lp-reveal').forEach((node) => node.classList.add('is-visible'))
     }
 
+    const revealVisibleOrPassed = () => {
+      const cutoff = window.innerHeight * 1.05
+      revealNodes.forEach((node) => {
+        if (node.classList.contains('is-visible')) return
+        const rect = node.getBoundingClientRect()
+        if (rect.top < cutoff) {
+          node.classList.add('is-visible')
+        }
+      })
+    }
+
     revealHashTarget()
-    revealNodes.forEach((node) => {
-      const rect = node.getBoundingClientRect()
-      if (rect.top < window.innerHeight * 1.05) {
-        node.classList.add('is-visible')
-      }
-    })
+    revealVisibleOrPassed()
 
     document.documentElement.classList.add('lp-motion-ready')
 
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
-          if (!entry.isIntersecting) {
+          if (!entry.isIntersecting && entry.boundingClientRect.top >= window.innerHeight * 1.05) {
             return
           }
 
@@ -1813,10 +1831,23 @@ export default function LandingPage({
       }
     })
 
-    window.addEventListener('hashchange', revealHashTarget)
+    let scrollRaf = 0
+    const onScrollOrHash = () => {
+      if (scrollRaf) return
+      scrollRaf = window.requestAnimationFrame(() => {
+        scrollRaf = 0
+        revealHashTarget()
+        revealVisibleOrPassed()
+      })
+    }
+
+    window.addEventListener('hashchange', onScrollOrHash)
+    window.addEventListener('scroll', onScrollOrHash, { passive: true })
 
     return () => {
-      window.removeEventListener('hashchange', revealHashTarget)
+      if (scrollRaf) window.cancelAnimationFrame(scrollRaf)
+      window.removeEventListener('hashchange', onScrollOrHash)
+      window.removeEventListener('scroll', onScrollOrHash)
       document.documentElement.classList.remove('lp-motion-ready')
       observer.disconnect()
     }
@@ -1947,13 +1978,23 @@ export default function LandingPage({
         { label: copy.nav.blog, href: blogHref },
         ...(language === 'fa'
           ? [
+              { label: 'ابزارهای تغذیه', href: '/fa/tools/' },
               { label: 'کالری غذاها', href: '/fa/calories/' },
+              { label: 'مقایسه غذاها', href: '/fa/compare/' },
               { label: 'محاسبه کالری روزانه', href: '/fa/calorie-calculator/' },
+              { label: 'محاسبه ماکروها', href: '/fa/macro-calculator/' },
+              { label: 'محاسبه پروتئین روزانه', href: '/fa/protein-calculator/' },
+              { label: 'کالری‌سوزی ورزش', href: '/fa/calories-burned-calculator/' },
               { label: 'محاسبه آنلاین BMI', href: '/fa/bmi-calculator/' },
             ]
           : [
+              { label: 'Free Tools Hub', href: '/tools/' },
               { label: localizedResourceLinks[0]?.label ?? 'AI Calorie Tracker', href: localizedResourceLinks[0]?.href ?? '/ai-calorie-tracker/' },
+              { label: 'Macro Calculator', href: '/macro-calculator/' },
+              { label: 'Protein Calculator', href: '/protein-calculator/' },
+              { label: 'Calories Burned', href: '/calories-burned-calculator/' },
               { label: 'BMI Calculator', href: '/bmi-calculator/' },
+              { label: 'Food Comparisons', href: '/compare/' },
             ]),
       ],
     },

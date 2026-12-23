@@ -73,6 +73,8 @@ for (const food of source.foods) {
   const dataset = schemas.find(s => s['@type'] === 'Dataset')
   assert.equal(dataset.identifier, `USDA FDC ${food.id}`, path)
   assert.equal(dataset.url, `${SITE_URL}${path}`, path)
+  assert.equal(dataset.creator?.name, 'USDA FoodData Central', path)
+  assert.equal(dataset.license, 'https://creativecommons.org/publicdomain/zero/1.0/', path)
   assert.deepEqual(dataset.variableMeasured.map(m => m.value), nutrientKeys.filter(k => food[k] !== null).map(k => food[k]), `Nutrition/source mismatch: ${path}`)
   assert(dataset.variableMeasured.every(m => m.description === 'در ۱۰۰ گرم'), `Mixed nutrient basis: ${path}`)
   assert(schemas.some(s => s['@type'] === 'BreadcrumbList'), path)

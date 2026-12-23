@@ -143,9 +143,9 @@ export const RESOURCE_PAGES: Record<ResourcePageKey, ResourcePageDefinition> = {
   },
   'photo-calorie-calculator': {
     path: '/photo-calorie-calculator/',
-    title: 'Photo Calorie Calculator – Estimate Food Calories with AI | Calkilo',
+    title: 'Photo Calorie Calculator: Estimate Meal Calories & Macros with AI | Calkilo',
     description:
-      'Take a clear food photo, estimate meal calories, protein, carbs and fat with AI, review the result, and save it to your daily nutrition log.',
+      'Snap a food photo to estimate calories, protein, carbs, and fat with AI, adjust portions before saving, and track daily meals. Free download; in-app purchases.',
     heading: 'Photo Calorie Calculator for Food and Meals',
     intro:
       'Calkilo estimates calories and macros from photos of food—not photography or recipe images. Take a clear picture of a real meal, review portions and hidden ingredients, then save the corrected result to your daily nutrition log.',
@@ -722,9 +722,9 @@ export const LOCALIZED_RESOURCE_PAGES: Partial<
     'photo-calorie-calculator': {
       language: 'it',
       path: '/it/photo-calorie-calculator/',
-      title: 'Calcolo calorie da foto con AI: come funziona | Calkilo',
+      title: 'Calcolo calorie da foto con AI – App contacalorie | Calkilo',
       description:
-        'Stima calorie e macro da una foto nell’app Calkilo. Esempi con pasta e pizza, controllo delle porzioni e limiti. Download gratuito; acquisti in-app.',
+        'Scatta una foto al piatto e stima subito calorie, proteine, carboidrati e grassi con AI. Esempi pratici con pasta e pizza, modifica porzioni e limiti. Download gratuito; acquisti in-app.',
       heading: 'Calcolo delle calorie da foto: scatta, controlla e registra',
       intro:
         'Calkilo aiuta a registrare i pasti più velocemente: una foto diventa il punto di partenza per stimare calorie e macronutrienti, controllare la porzione e salvare il risultato nel diario alimentare.',
@@ -844,9 +844,9 @@ export const LOCALIZED_RESOURCE_PAGES: Partial<
     'ai-calorie-tracker': {
       language: 'it',
       path: '/it/ai-calorie-tracker/',
-      title: 'App contacalorie AI: diario alimentare e macro | Calkilo',
+      title: 'App contacalorie AI gratis da scaricare: diario alimentare e macro | Calkilo',
       description:
-        'Organizza colazione, pranzo, cena e spuntini nel diario Calkilo. Controlla calorie, proteine, carboidrati e grassi. Download gratuito; acquisti in-app.',
+        'Tieni il diario alimentare giornaliero con AI: registra colazione, pranzo, cena e spuntini, controlla calorie e macro su iPhone e Android. Download gratuito; acquisti in-app.',
       heading: 'Il diario alimentare per seguire calorie e macro ogni giorno',
       intro:
         'Registra i pasti nel diario alimentare Calkilo e consulta il riepilogo giornaliero di calorie, proteine, carboidrati e grassi. Le stime da foto aiutano a inserire i pasti; il diario serve a ritrovarli e seguire il totale della giornata.',

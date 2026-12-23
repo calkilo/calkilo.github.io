@@ -6,6 +6,7 @@ import {
   getBlogBuildLanguageData,
   getBlogBuildPost,
   getBlogBuildRedirect,
+  getBlogBuildRelatedPosts,
 } from '../../lib/blog-build-data'
 import { getBlogPostPath, type BlogPost } from '../../lib/blog'
 
@@ -13,6 +14,7 @@ interface BlogPostPageProps {
   alternateLanguagePaths?: Array<{ lang: string; path: string }>
   initialPost?: BlogPost | null
   redirectSlug?: string | null
+  relatedPosts?: BlogPost[]
   slug: string
 }
 
@@ -50,6 +52,7 @@ export const getStaticProps: GetStaticProps<BlogPostPageProps> = async ({ params
       props: {
         alternateLanguagePaths: getBlogBuildAlternateLanguagePaths(initialPost),
         initialPost,
+        relatedPosts: getBlogBuildRelatedPosts('en', slug, 3),
         slug,
       },
     }
@@ -58,10 +61,10 @@ export const getStaticProps: GetStaticProps<BlogPostPageProps> = async ({ params
   return { notFound: true }
 }
 
-export default function BlogPostPage({ alternateLanguagePaths, initialPost, redirectSlug, slug }: BlogPostPageProps) {
+export default function BlogPostPage({ alternateLanguagePaths, initialPost, redirectSlug, relatedPosts, slug }: BlogPostPageProps) {
   if (redirectSlug) {
     return <LegacyRedirectPage title="Article moved" toPath={getBlogPostPath(redirectSlug, 'en')} />
   }
 
-  return <BlogDetailPage alternateLanguagePaths={alternateLanguagePaths} initialPost={initialPost} lang="en" slug={slug} />
+  return <BlogDetailPage alternateLanguagePaths={alternateLanguagePaths} initialPost={initialPost} lang="en" relatedPosts={relatedPosts} slug={slug} />
 }

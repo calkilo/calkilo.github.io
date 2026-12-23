@@ -12,6 +12,8 @@ export function foodDatasetSchema(food: ReferenceFood, name: string, path: strin
   return {
     '@context':'https://schema.org', '@type':'Dataset', '@id':`${SITE_URL}${path}#nutrition`, name:`${name} — USDA ${food.id}`, description,
     url:`${SITE_URL}${path}`, inLanguage:['fa','en'], isBasedOn:`https://fdc.nal.usda.gov/food-details/${food.id}/nutrients`, identifier:`USDA FDC ${food.id}`,
+    creator: { '@type': 'Organization', name: 'USDA FoodData Central', url: 'https://fdc.nal.usda.gov/' },
+    license: 'https://creativecommons.org/publicdomain/zero/1.0/',
     measurementTechnique:'USDA SR Legacy؛ مقادیر گزارش‌شده برای ۱۰۰ گرم بخش خوراکی نمونه',
     variableMeasured:REFERENCE_NUTRIENTS.filter(([key])=>food[key] !== null).map(([key,label,unit])=>({ '@type':'PropertyValue', name:label, value:food[key], unitText:unit, description:'در ۱۰۰ گرم' })),
   }

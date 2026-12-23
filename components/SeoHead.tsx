@@ -195,6 +195,13 @@ export default function SeoHead({
 
       <link rel="manifest" href="/manifest.webmanifest" key="manifest" />
       <link rel="describedby" href="/llms.txt" type="text/markdown" key="llms-description" />
+      <link
+        rel="alternate"
+        type="application/rss+xml"
+        title={language === 'fa' ? 'فید RSS بلاگ کالکیلو' : 'Calkilo Blog RSS Feed'}
+        href={language === 'fa' ? '/fa/rss.xml' : '/rss.xml'}
+        key="rss-feed"
+      />
       <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" key="apple-touch-icon" />
       <link rel="icon" href="/favicon.svg" sizes="any" type="image/svg+xml" key="favicon-svg" />
       <link rel="icon" href="/favicon-32x32.png" sizes="32x32" type="image/png" key="favicon-32x32" />

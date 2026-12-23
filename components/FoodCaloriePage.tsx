@@ -33,8 +33,10 @@ export default function FoodCaloriePage({ food, reference }: FoodCaloriePageProp
   const estimate = food.estimate
   const calories = nutrition?.caloriesPer100g ?? estimate?.caloriesPer100g
   const path = `/fa/calories/${food.slug}/`
-  const title = `کالری ${food.nameFa} در ۱۰۰ گرم و هر وعده | کالکیلو`
-  const description = `کالری ${food.nameFa}: ${formatMacro(calories ?? 0)} کیلوکالری در ۱۰۰ گرم ${nutrition ? 'نمونه مرجع؛ جدول پروتئین، چربی و کربوهیدرات' : 'بر اساس تخمین آشپزی؛ وابسته به دستور غذا'}. محاسبه وزن وعده، روش آماده‌سازی و منبع عدد را ببینید.`
+  const title = `کالری ${food.nameFa} چقدر است؟ ${formatMacro(calories ?? 0)} کالری در ۱۰۰ گرم + محاسبه‌گر | کالکیلو`
+  const description = nutrition
+    ? `هر ۱۰۰ گرم ${food.nameFa} حدود ${formatMacro(nutrition.caloriesPer100g)} کیلوکالری دارد (پروتئین ${formatMacro(nutrition.protein)}g، چربی ${formatMacro(nutrition.fat)}g، کربوهیدرات ${formatMacro(nutrition.carbs)}g). جدول وزن وعده، منبع مرجع و محاسبه‌گر آنلاین کالری.`
+    : `تخمین کالری ${food.nameFa}: حدود ${formatMacro(calories ?? 0)} کیلوکالری در ۱۰۰ گرم (حدود ${formatMacro(Math.round((calories ?? 0) * 2))} کالری در وعده ۲۰۰ گرمی). جدول قاشق و وزن، منبع تخمین آشپزی و محاسبه‌گر آنلاین.`
   const heading = `کالری ${food.nameFa} چقدر است؟`
   const servingGuide = FOOD_SERVING_GUIDES[food.slug]
   const relatedFoods = FOOD_CALORIE_PAGES.filter(item => item.slug !== food.slug)

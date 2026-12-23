@@ -85,14 +85,24 @@ export default function StaticPageLayout({
         { label: blogCopy.navLabel, href: blogHref },
         ...(language === 'fa'
           ? [
+              { label: 'ابزارهای تغذیه', href: '/fa/tools/' },
               { label: 'کالری غذاها', href: '/fa/calories/' },
+              { label: 'مقایسه غذاها', href: '/fa/compare/' },
               { label: 'محاسبه کالری اسنپ‌فود', href: '/fa/snappfood-nutrition-calculator/' },
               { label: 'محاسبه کالری روزانه', href: '/fa/calorie-calculator/' },
+              { label: 'محاسبه ماکروها', href: '/fa/macro-calculator/' },
+              { label: 'محاسبه پروتئین روزانه', href: '/fa/protein-calculator/' },
+              { label: 'کالری‌سوزی ورزش', href: '/fa/calories-burned-calculator/' },
               { label: 'محاسبه آنلاین BMI', href: '/fa/bmi-calculator/' },
             ]
           : [
+              { label: 'Free Tools Hub', href: '/tools/' },
               { label: 'Calorie Calculator', href: RESOURCE_LINKS[0].href },
+              { label: 'Macro Calculator', href: '/macro-calculator/' },
+              { label: 'Protein Calculator', href: '/protein-calculator/' },
+              { label: 'Calories Burned', href: '/calories-burned-calculator/' },
               { label: 'BMI Calculator', href: '/bmi-calculator/' },
+              { label: 'Food Comparisons', href: '/compare/' },
             ]),
       ],
     },

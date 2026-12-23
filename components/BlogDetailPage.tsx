@@ -7,6 +7,7 @@ import {
   formatBlogDateValue,
   getBlogArchivePath,
   getBlogPostAlternateLanguagePaths,
+  getBlogPostPath,
   normalizeBlogLanguage,
   type BlogPost,
 } from '../lib/blog'
@@ -23,6 +24,7 @@ interface BlogDetailPageProps {
   alternateLanguagePaths?: ReadonlyArray<{ lang: string; path: string }>
   initialPost?: BlogPost | null
   lang?: string
+  relatedPosts?: ReadonlyArray<BlogPost>
   slug: string
 }
 
@@ -88,7 +90,7 @@ const NUTRITION_REFERENCES = [
   { label: 'European Food Safety Authority — Dietary reference values', href: 'https://www.efsa.europa.eu/en/topics/topic/dietary-reference-values' },
 ] as const
 
-export default function BlogDetailPage({ alternateLanguagePaths, initialPost = null, lang, slug }: BlogDetailPageProps) {
+export default function BlogDetailPage({ alternateLanguagePaths, initialPost = null, lang, relatedPosts = [], slug }: BlogDetailPageProps) {
   const language = normalizeBlogLanguage(lang)
   const copy = getBlogCopy(language)
   const editorialCopy = EDITORIAL_COPY[language]
@@ -316,18 +318,47 @@ export default function BlogDetailPage({ alternateLanguagePaths, initialPost = n
                 <BlogMarkdown content={post.content} tocLabel={language === 'fa' ? 'در این مقاله می‌خوانید' : 'In this article'} emptyLabel={copy.contentUnavailable} />
               </div>
 
-              {language === 'fa' && (
+              {language === 'fa' ? (
                 <section className="lp-blog-editorial-note" aria-label="ابزارهای کاربردی کالری شماری">
                   <h2>ابزارهای رایگان کالکیلو</h2>
                   <div className="fa-guide-links">
-                    <Link href="/fa/snappfood-nutrition-calculator/">محاسبه کالری غذای اسنپ‌فود{'\u00A0'}←</Link>
+                    <Link href="/fa/tools/">همه ابزارهای تغذیه و کالری{'\u00A0'}←</Link>
                     <Link href="/fa/calorie-calculator/">محاسبه کالری روزانه (TDEE){'\u00A0'}←</Link>
-                    <Link href="/fa/bmi-calculator/">محاسبه آنلاین BMI{'\u00A0'}←</Link>
+                    <Link href="/fa/macro-calculator/">محاسبه ماکروها (پروتئین، کربوهیدرات، چربی){'\u00A0'}←</Link>
+                    <Link href="/fa/protein-calculator/">محاسبه پروتئین روزانه{'\u00A0'}←</Link>
+                    <Link href="/fa/calories-burned-calculator/">محاسبه کالری سوزی ورزش{'\u00A0'}←</Link>
+                    <Link href="/fa/snappfood-nutrition-calculator/">محاسبه کالری غذای اسنپ‌فود{'\u00A0'}←</Link>
                     <Link href="/fa/calories/">جدول کالری غذاهای ایرانی{'\u00A0'}←</Link>
-                    <Link href="/fa/photo-calorie-calculator/">کالری شمار با عکس در اپ ←</Link>
+                    <Link href="/fa/compare/">مقایسه کالری غذاها{'\u00A0'}←</Link>
+                  </div>
+                </section>
+              ) : (
+                <section className="lp-blog-editorial-note" aria-label="Free Calkilo Nutrition Tools">
+                  <h2>Free Calkilo Nutrition Tools</h2>
+                  <div className="fa-guide-links">
+                    <Link href="/tools/">All Free Nutrition Calculators →</Link>
+                    <Link href="/calorie-calculator/">Daily Calorie &amp; TDEE Calculator →</Link>
+                    <Link href="/macro-calculator/">Macro Calculator (Protein, Carbs, Fat) →</Link>
+                    <Link href="/protein-calculator/">Daily Protein Intake Calculator →</Link>
+                    <Link href="/calories-burned-calculator/">Calories Burned Calculator →</Link>
+                    <Link href="/compare/">Food Calorie Comparisons →</Link>
+                    <Link href="/uber-eats-nutrition-calculator/">Uber Eats Nutrition Calculator →</Link>
                   </div>
                 </section>
               )}
+
+              {relatedPosts.length > 0 ? (
+                <section className="lp-blog-editorial-note" aria-label={language === 'fa' ? 'مقاله‌های مرتبط' : 'Related articles'}>
+                  <h2>{language === 'fa' ? 'مقاله‌های مرتبط' : 'Continue reading'}</h2>
+                  <div className="fa-guide-links">
+                    {relatedPosts.map((related) => (
+                      <Link key={related.slug} href={getBlogPostPath(related.slug, language)}>
+                        {related.title} {language === 'fa' ? '←' : '→'}
+                      </Link>
+                    ))}
+                  </div>
+                </section>
+              ) : null}
               <aside className="lp-blog-editorial-note" aria-labelledby="blog-editorial-note-title">
                 <h2 id="blog-editorial-note-title">{editorialCopy.noteTitle}</h2>
                 <p>{editorialCopy.note}</p>

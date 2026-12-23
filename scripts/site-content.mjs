@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs'
+import { FOOD_COMPARISON_SLUGS } from '../lib/food-comparisons-data.mjs'
 const persianFoodEstimates = JSON.parse(readFileSync(new URL('../data/persian-food-estimates.json', import.meta.url), 'utf8'))
 const seoRedirects = JSON.parse(readFileSync(new URL('../data/seo-redirects.json', import.meta.url), 'utf8'))
 export const SITE_URL = (process.env.NEXT_PUBLIC_SITE_URL || 'https://calkilo.com').replace(/\/+$/u, '')
@@ -22,9 +23,15 @@ function localize(path, language) {
 const englishProductPages = [
   '/features/',
   '/pricing/',
+  '/tools/',
   '/ai-calorie-tracker/',
   '/calorie-calculator/',
+  '/macro-calculator/',
+  '/protein-calculator/',
+  '/calories-burned-calculator/',
   '/bmi-calculator/',
+  '/compare/',
+  ...FOOD_COMPARISON_SLUGS.map((slug) => `/compare/${slug}/`),
   '/photo-calorie-calculator/',
   '/macro-tracker/',
   '/faq/',
@@ -36,8 +43,14 @@ const englishProductPages = [
 ]
 
 const persianPages = [
+  '/fa/tools/',
   '/fa/calorie-calculator/',
+  '/fa/macro-calculator/',
+  '/fa/protein-calculator/',
+  '/fa/calories-burned-calculator/',
   '/fa/bmi-calculator/',
+  '/fa/compare/',
+  ...FOOD_COMPARISON_SLUGS.map((slug) => `/fa/compare/${slug}/`),
   '/fa/snappfood-nutrition-calculator/',
   '/fa/calories/',
   '/fa/calories/sources/',
@@ -99,6 +112,30 @@ export const STATIC_ALTERNATE_CLUSTERS = [
     { lang: 'en', path: '/bmi-calculator/' },
     { lang: 'fa', path: '/fa/bmi-calculator/' },
   ],
+  [
+    { lang: 'en', path: '/tools/' },
+    { lang: 'fa', path: '/fa/tools/' },
+  ],
+  [
+    { lang: 'en', path: '/macro-calculator/' },
+    { lang: 'fa', path: '/fa/macro-calculator/' },
+  ],
+  [
+    { lang: 'en', path: '/protein-calculator/' },
+    { lang: 'fa', path: '/fa/protein-calculator/' },
+  ],
+  [
+    { lang: 'en', path: '/calories-burned-calculator/' },
+    { lang: 'fa', path: '/fa/calories-burned-calculator/' },
+  ],
+  [
+    { lang: 'en', path: '/compare/' },
+    { lang: 'fa', path: '/fa/compare/' },
+  ],
+  ...FOOD_COMPARISON_SLUGS.map((slug) => [
+    { lang: 'en', path: `/compare/${slug}/` },
+    { lang: 'fa', path: `/fa/compare/${slug}/` },
+  ]),
 ]
 
 export const LLMS_SECTIONS = [
@@ -116,8 +153,13 @@ export const LLMS_SECTIONS = [
   {
     title: 'Calculators and tools',
     links: [
+      ['Free nutrition tools hub', '/tools/', 'All free Calkilo calorie, macro, protein, activity, and comparison tools.'],
       ['Daily calorie calculator', '/calorie-calculator/', 'Estimate daily calories, TDEE, and a weight-goal timeline.'],
+      ['Macro calculator', '/macro-calculator/', 'Calculate daily protein, carbs, and fat grams for fat loss, maintenance, or gain.'],
+      ['Daily protein calculator', '/protein-calculator/', 'Estimate daily protein intake and per-meal distribution by body weight and goal.'],
+      ['Calories burned calculator', '/calories-burned-calculator/', 'Estimate calories burned across 16 workouts and activities via MET values.'],
       ['BMI calculator', '/bmi-calculator/', 'Calculate adult BMI and understand the limits of the measurement.'],
+      ['Food nutrition comparisons', '/compare/', 'Side-by-side USDA and culinary food calorie & macro comparisons.'],
       ['Photo calorie calculator', '/photo-calorie-calculator/', 'How to estimate meal calories and macros from a food photo.'],
       ['Uber Eats nutrition calculator', '/uber-eats-nutrition-calculator/', 'Estimate nutrition from an Uber Eats menu-item URL.'],
     ],

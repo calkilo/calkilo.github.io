@@ -38,5 +38,30 @@ export const ABOUT_PAGE_LINK: SitePageLink = {
 export const ENGLISH_POPULAR_PAGE_LINKS: ReadonlyArray<SitePageLink> = [
   ...CORE_SITE_LINKS,
   ABOUT_PAGE_LINK,
+  {
+    href: '/tools/',
+    label: 'Free Nutrition Tools',
+    description: 'Use free web calculators for daily calories, macros, protein, calories burned, BMI, and Uber Eats.',
+  },
+  {
+    href: '/macro-calculator/',
+    label: 'Macro Calculator',
+    description: 'Calculate daily protein, carbs, and fat targets in grams for fat loss, maintenance, or gain.',
+  },
+  {
+    href: '/protein-calculator/',
+    label: 'Protein Calculator',
+    description: 'Find your daily protein range and per-meal distribution based on body weight and goal.',
+  },
+  {
+    href: '/calories-burned-calculator/',
+    label: 'Calories Burned Calculator',
+    description: 'Estimate calories burned during walking, running, cycling, swimming, HIIT, and weight training.',
+  },
+  {
+    href: '/compare/',
+    label: 'Food Comparisons',
+    description: 'Compare calories, protein, carbs, fat, and fiber side by side for everyday foods.',
+  },
   ...GUIDE_LINKS,
 ]

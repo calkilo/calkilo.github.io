@@ -14,6 +14,10 @@ const manifestPath = fileURLToPath(new URL('../data/blog-manifest.json', import.
 const legacyManifestPath = fileURLToPath(new URL('../.cache/blog-manifest.json', import.meta.url))
 const blogSitemapPath = fileURLToPath(new URL('../public/blog-sitemap.xml', import.meta.url))
 const staticSitemapPath = fileURLToPath(new URL('../public/sitemap.xml', import.meta.url))
+const sitemapIndexPath = fileURLToPath(new URL('../public/sitemap-index.xml', import.meta.url))
+const enRssPath = fileURLToPath(new URL('../public/rss.xml', import.meta.url))
+const faRssDir = fileURLToPath(new URL('../public/fa', import.meta.url))
+const faRssPath = fileURLToPath(new URL('../public/fa/rss.xml', import.meta.url))
 const llmsPath = fileURLToPath(new URL('../public/llms.txt', import.meta.url))
 const redirectsPath = fileURLToPath(new URL('../public/_redirects', import.meta.url))
 const MAX_PAGES = 50
@@ -297,6 +301,7 @@ function buildStaticSitemap() {
     for (const entry of cluster) clusterByPath.set(entry.path, cluster)
   }
 
+  const today = new Date().toISOString().slice(0, 10)
   const entries = STATIC_INDEXABLE_PATHS.map((path) => {
     const cluster = clusterByPath.get(path)
     const alternateLines = []
@@ -312,6 +317,7 @@ function buildStaticSitemap() {
       '  <url>',
       `    <loc>${escapeXml(absoluteUrl(path))}</loc>`,
       ...alternateLines,
+      `    <lastmod>${today}</lastmod>`,
       '  </url>',
     ].join('\n')
   })
@@ -321,6 +327,65 @@ function buildStaticSitemap() {
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">',
     ...entries,
     '</urlset>',
+    '',
+  ].join('\n')
+}
+
+function buildSitemapIndex() {
+  const today = new Date().toISOString().slice(0, 10)
+  const sitemaps = ['/sitemap.xml', '/blog-sitemap.xml', '/food-sitemap.xml']
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
+    ...sitemaps.map((path) => [
+      '  <sitemap>',
+      `    <loc>${escapeXml(absoluteUrl(path))}</loc>`,
+      `    <lastmod>${today}</lastmod>`,
+      '  </sitemap>',
+    ].join('\n')),
+    '</sitemapindex>',
+    '',
+  ].join('\n')
+}
+
+function buildRssFeed(posts, language) {
+  const isFa = language === 'fa'
+  const feedUrl = absoluteUrl(isFa ? '/fa/rss.xml' : '/rss.xml')
+  const channelLink = absoluteUrl(isFa ? '/fa/blog/' : '/blog/')
+  const channelTitle = isFa ? 'بلاگ کالکیلو | راهنماهای تغذیه و کالری‌شماری' : 'Calkilo Blog | Nutrition, Calorie & Macro Guides'
+  const channelDescription = isFa
+    ? 'مقاله‌های آموزشی کالکیلو درباره کالری‌شماری، تغذیه سالم، غذاهای ایرانی و مدیریت وزن.'
+    : 'Practical nutrition guides, calorie tracking habits, macro planning, and food-photo estimation tips from Calkilo.'
+
+  const items = posts.slice(0, 25).map((rawPost) => {
+    const post = applyBlogEditorial(rawPost, language)
+    const link = absoluteUrl(localizedBlogPath(post.slug, language))
+    const pubDate = new Date(post.published_at || post.created_at || post.updated_at || Date.now()).toUTCString()
+    const categories = (post.tags || []).map((tag) => `      <category>${escapeXml(tag)}</category>`)
+    return [
+      '    <item>',
+      `      <title>${escapeXml(post.title)}</title>`,
+      `      <link>${escapeXml(link)}</link>`,
+      `      <guid isPermaLink="true">${escapeXml(link)}</guid>`,
+      `      <pubDate>${escapeXml(pubDate)}</pubDate>`,
+      `      <description>${escapeXml(post.excerpt || post.title)}</description>`,
+      ...categories,
+      '    </item>',
+    ].join('\n')
+  })
+
+  return [
+    '<?xml version="1.0" encoding="UTF-8"?>',
+    '<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">',
+    '  <channel>',
+    `    <title>${escapeXml(channelTitle)}</title>`,
+    `    <link>${escapeXml(channelLink)}</link>`,
+    `    <atom:link href="${escapeXml(feedUrl)}" rel="self" type="application/rss+xml" />`,
+    `    <description>${escapeXml(channelDescription)}</description>`,
+    `    <language>${isFa ? 'fa-IR' : 'en-US'}</language>`,
+    ...items,
+    '  </channel>',
+    '</rss>',
     '',
   ].join('\n')
 }
@@ -397,8 +462,12 @@ if (process.env.CALKILO_OFFLINE_BUILD === '1') {
   if (!previousManifest || SITE_LANGUAGES.some(language => !previousManifest.languages?.[language]?.posts?.length)) {
     throw new Error('Offline build requires a complete checked-in blog snapshot.')
   }
+  await mkdir(faRssDir, { recursive: true })
   await writeFile(blogSitemapPath, buildBlogSitemap(previousManifest.languages), 'utf8')
   await writeFile(staticSitemapPath, buildStaticSitemap(), 'utf8')
+  await writeFile(sitemapIndexPath, buildSitemapIndex(), 'utf8')
+  await writeFile(enRssPath, buildRssFeed(previousManifest.languages.en.posts, 'en'), 'utf8')
+  await writeFile(faRssPath, buildRssFeed(previousManifest.languages.fa.posts, 'fa'), 'utf8')
   await writeFile(llmsPath, buildLlmsText(), 'utf8')
   await writeFile(redirectsPath, buildRedirects(previousManifest.languages), 'utf8')
   console.log('Offline review build: retaining checked-in blog data and regenerating static discovery files.')
@@ -496,10 +565,14 @@ const manifest = {
 }
 
 await mkdir(dataDirectory, { recursive: true })
+await mkdir(faRssDir, { recursive: true })
 await Promise.all([
   writeFile(manifestPath, `${JSON.stringify(manifest)}\n`, 'utf8'),
   writeFile(staticSitemapPath, buildStaticSitemap(), 'utf8'),
   writeFile(blogSitemapPath, buildBlogSitemap(manifestLanguages), 'utf8'),
+  writeFile(sitemapIndexPath, buildSitemapIndex(), 'utf8'),
+  writeFile(enRssPath, buildRssFeed(manifestLanguages.en.posts, 'en'), 'utf8'),
+  writeFile(faRssPath, buildRssFeed(manifestLanguages.fa.posts, 'fa'), 'utf8'),
   writeFile(llmsPath, buildLlmsText(), 'utf8'),
   writeFile(redirectsPath, buildRedirects(manifestLanguages), 'utf8'),
 ])

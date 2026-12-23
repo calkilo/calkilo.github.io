@@ -62,6 +62,17 @@ jobs:
           test -f out/contact/index.html
           test -f out/faq/index.html
           test -f out/uber-eats-nutrition-calculator/index.html
+          test -f out/tools/index.html
+          test -f out/fa/tools/index.html
+          test -f out/macro-calculator/index.html
+          test -f out/fa/macro-calculator/index.html
+          test -f out/protein-calculator/index.html
+          test -f out/calories-burned-calculator/index.html
+          test -f out/compare/index.html
+          test -f out/fa/compare/index.html
+          test -f out/sitemap-index.xml
+          test -f out/rss.xml
+          test -f out/fa/rss.xml
           test -f out/llms.txt
           test -f out/e61d4bd78a471d760d7acf510125a6c0.txt
           test -f out/.well-known/apple-app-site-association
@@ -153,6 +164,21 @@ jobs:
         with:
           name: discovery-data
           path: public
+
+      - name: Purge Cloudflare edge cache (when configured)
+        continue-on-error: true
+        env:
+          CF_ZONE_ID: ${{ secrets.CLOUDFLARE_ZONE_ID }}
+          CF_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+        run: |
+          if [ -n "$CF_ZONE_ID" ] && [ -n "$CF_API_TOKEN" ]; then
+            curl -fsS -X POST "https://api.cloudflare.com/client/v4/zones/${CF_ZONE_ID}/purge_cache" \
+              -H "Authorization: Bearer ${CF_API_TOKEN}" \
+              -H "Content-Type: application/json" \
+              --data '{"purge_everything":true}'
+          else
+            echo "Cloudflare cache purge secrets not configured; skipping."
+          fi
 
       - name: Notify IndexNow after deployment
         continue-on-error: true

@@ -1,0 +1,50 @@
+name: Weekly SEO Growth & Syndication Automation
+
+on:
+  schedule:
+    # Run every Monday at 06:00 UTC
+    - cron: '0 6 * * 1'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  seo-growth:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+          cache: 'npm'
+
+      - name: Install dependencies
+        run: npm ci
+
+      - name: Refresh blog snapshot and discovery files
+        run: node scripts/generate-site-data.mjs
+
+      - name: Generate weekly syndication & directory growth kit
+        run: node scripts/generate-syndication-kit.mjs
+
+      - name: Run live SEO health monitor
+        continue-on-error: true
+        run: node scripts/seo-growth-check.mjs --base https://calkilo.com
+
+      - name: Submit latest canonical URLs to IndexNow
+        continue-on-error: true
+        run: node scripts/submit-indexnow.mjs
+
+      - name: Upload weekly SEO growth kit & health report
+        uses: actions/upload-artifact@v4
+        with:
+          name: calkilo-weekly-seo-growth-kit
+          path: |
+            outputs/growth-kit
+            reports/seo-growth-health.md
+            reports/seo-growth-health.json
+          retention-days: 30
