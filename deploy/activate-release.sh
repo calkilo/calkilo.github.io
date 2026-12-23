@@ -53,5 +53,7 @@ echo "Activated $release"
 find "$base/releases" -mindepth 1 -maxdepth 1 -type d -printf '%T@ %p\n' \
   | sort -rn | tail -n +6 | cut -d ' ' -f 2- \
   | while IFS= read -r old; do
-      [[ "$old" == "$destination" || "$old" == "$previous" ]] || rm -rf -- "$old"
+      if [[ "$old" != "$destination" && "$old" != "$previous" ]]; then
+        rm -rf -- "$old" || echo "Warning: could not remove old release $old" >&2
+      fi
     done
