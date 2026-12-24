@@ -59,9 +59,19 @@ export const ENGLISH_POPULAR_PAGE_LINKS: ReadonlyArray<SitePageLink> = [
     description: 'Estimate calories burned during walking, running, cycling, swimming, HIIT, and weight training.',
   },
   {
+    href: '/calories/',
+    label: 'Food Calorie Database',
+    description: 'Look up verified USDA calories and macros for 50 everyday foods with serving converters.',
+  },
+  {
     href: '/compare/',
     label: 'Food Comparisons',
     description: 'Compare calories, protein, carbs, fat, and fiber side by side for everyday foods.',
+  },
+  {
+    href: '/editorial-policy/',
+    label: 'Editorial & Data Policy',
+    description: 'How Calkilo sources USDA nutrition data, labels culinary estimates, and discloses AI limits.',
   },
   ...GUIDE_LINKS,
 ]

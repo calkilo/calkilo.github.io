@@ -70,6 +70,10 @@ jobs:
           test -f out/calories-burned-calculator/index.html
           test -f out/compare/index.html
           test -f out/fa/compare/index.html
+          test -f out/calories/index.html
+          test -f out/calories/banana/index.html
+          test -f out/editorial-policy/index.html
+          test -f out/fa/editorial-policy/index.html
           test -f out/sitemap-index.xml
           test -f out/rss.xml
           test -f out/fa/rss.xml

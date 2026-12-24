@@ -337,6 +337,7 @@ export default function BlogDetailPage({ alternateLanguagePaths, initialPost = n
                   <h2>Free Calkilo Nutrition Tools</h2>
                   <div className="fa-guide-links">
                     <Link href="/tools/">All Free Nutrition Calculators →</Link>
+                    <Link href="/calories/">Food Calorie Database (USDA) →</Link>
                     <Link href="/calorie-calculator/">Daily Calorie &amp; TDEE Calculator →</Link>
                     <Link href="/macro-calculator/">Macro Calculator (Protein, Carbs, Fat) →</Link>
                     <Link href="/protein-calculator/">Daily Protein Intake Calculator →</Link>
@@ -362,7 +363,7 @@ export default function BlogDetailPage({ alternateLanguagePaths, initialPost = n
               <aside className="lp-blog-editorial-note" aria-labelledby="blog-editorial-note-title">
                 <h2 id="blog-editorial-note-title">{editorialCopy.noteTitle}</h2>
                 <p>{editorialCopy.note}</p>
-                <p><Link href={language === 'fa' ? '/fa/photo-calorie-calculator/' : '/about/#editorial-methodology'}>{editorialCopy.methodology}</Link></p>
+                <p><Link href={language === 'fa' ? '/fa/editorial-policy/' : '/editorial-policy/'}>{editorialCopy.methodology}</Link></p>
                 <h3>{editorialCopy.referencesTitle}</h3>
                 <p>{editorialCopy.referencesIntro}</p>
                 <ul>

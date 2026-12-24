@@ -1,4 +1,5 @@
 import { readFileSync } from 'node:fs'
+import { ENGLISH_FOOD_SLUGS } from '../lib/english-foods-data.mjs'
 import { FOOD_COMPARISON_SLUGS } from '../lib/food-comparisons-data.mjs'
 const persianFoodEstimates = JSON.parse(readFileSync(new URL('../data/persian-food-estimates.json', import.meta.url), 'utf8'))
 const seoRedirects = JSON.parse(readFileSync(new URL('../data/seo-redirects.json', import.meta.url), 'utf8'))
@@ -30,8 +31,11 @@ const englishProductPages = [
   '/protein-calculator/',
   '/calories-burned-calculator/',
   '/bmi-calculator/',
+  '/calories/',
+  ...ENGLISH_FOOD_SLUGS.map((slug) => `/calories/${slug}/`),
   '/compare/',
   ...FOOD_COMPARISON_SLUGS.map((slug) => `/compare/${slug}/`),
+  '/editorial-policy/',
   '/photo-calorie-calculator/',
   '/macro-tracker/',
   '/faq/',
@@ -51,6 +55,7 @@ const persianPages = [
   '/fa/bmi-calculator/',
   '/fa/compare/',
   ...FOOD_COMPARISON_SLUGS.map((slug) => `/fa/compare/${slug}/`),
+  '/fa/editorial-policy/',
   '/fa/snappfood-nutrition-calculator/',
   '/fa/calories/',
   '/fa/calories/sources/',
@@ -132,6 +137,10 @@ export const STATIC_ALTERNATE_CLUSTERS = [
     { lang: 'en', path: '/compare/' },
     { lang: 'fa', path: '/fa/compare/' },
   ],
+  [
+    { lang: 'en', path: '/editorial-policy/' },
+    { lang: 'fa', path: '/fa/editorial-policy/' },
+  ],
   ...FOOD_COMPARISON_SLUGS.map((slug) => [
     { lang: 'en', path: `/compare/${slug}/` },
     { lang: 'fa', path: `/fa/compare/${slug}/` },
@@ -159,7 +168,9 @@ export const LLMS_SECTIONS = [
       ['Daily protein calculator', '/protein-calculator/', 'Estimate daily protein intake and per-meal distribution by body weight and goal.'],
       ['Calories burned calculator', '/calories-burned-calculator/', 'Estimate calories burned across 16 workouts and activities via MET values.'],
       ['BMI calculator', '/bmi-calculator/', 'Calculate adult BMI and understand the limits of the measurement.'],
+      ['Food calorie database', '/calories/', 'Verified USDA FoodData Central calories and macros for 50 everyday foods with gram/serving calculators.'],
       ['Food nutrition comparisons', '/compare/', 'Side-by-side USDA and culinary food calorie & macro comparisons.'],
+      ['Editorial & nutrition policy', '/editorial-policy/', 'How Calkilo sources USDA nutrition tables, labels recipe estimates, and discloses AI limits.'],
       ['Photo calorie calculator', '/photo-calorie-calculator/', 'How to estimate meal calories and macros from a food photo.'],
       ['Uber Eats nutrition calculator', '/uber-eats-nutrition-calculator/', 'Estimate nutrition from an Uber Eats menu-item URL.'],
     ],

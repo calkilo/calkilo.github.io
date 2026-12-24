@@ -7,6 +7,7 @@ import {
   calculateMacros,
 } from '../lib/nutrition-calculators.ts'
 import { FOOD_COMPARISONS } from '../lib/food-comparisons-data.mjs'
+import { ENGLISH_FOODS } from '../lib/english-foods-data.mjs'
 
 test('calculateMacros computes Mifflin-St Jeor TDEE and macro gram targets accurately', () => {
   const result = calculateMacros({
@@ -62,9 +63,19 @@ test('calculateCaloriesBurned computes MET formula and guards invalid inputs', (
 test('FOOD_COMPARISONS slugs are unique and nutrition data is valid', () => {
   const slugs = new Set(FOOD_COMPARISONS.map((item) => item.slug))
   assert.equal(slugs.size, FOOD_COMPARISONS.length)
-  assert(FOOD_COMPARISONS.length >= 12)
+  assert(FOOD_COMPARISONS.length >= 20)
   for (const item of FOOD_COMPARISONS) {
     assert(item.foodA.calories > 0 && item.foodB.calories > 0)
     assert(item.summaryEn.length > 30 && item.summaryFa.length > 30)
+  }
+})
+
+test('ENGLISH_FOODS has 50 unique verified USDA records', () => {
+  const slugs = new Set(ENGLISH_FOODS.map((item) => item.slug))
+  assert.equal(ENGLISH_FOODS.length, 50)
+  assert.equal(slugs.size, 50)
+  for (const food of ENGLISH_FOODS) {
+    assert(/^\d+$/.test(food.id), `Invalid USDA ID for ${food.slug}`)
+    assert(food.calories > 0 && food.servingGrams > 0)
   }
 })

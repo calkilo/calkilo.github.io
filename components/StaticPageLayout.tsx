@@ -97,6 +97,7 @@ export default function StaticPageLayout({
             ]
           : [
               { label: 'Free Tools Hub', href: '/tools/' },
+              { label: 'Food Calorie Database', href: '/calories/' },
               { label: 'Calorie Calculator', href: RESOURCE_LINKS[0].href },
               { label: 'Macro Calculator', href: '/macro-calculator/' },
               { label: 'Protein Calculator', href: '/protein-calculator/' },
@@ -114,6 +115,7 @@ export default function StaticPageLayout({
         { label: t('Delete Account & Data'), href: toLocalizedPath('/account-deletion', language) },
         { label: t('Terms & Conditions'), href: toLocalizedPath('/terms-and-conditions', language) },
         { label: t('FAQ'), href: language === 'fa' ? '/fa/#faq' : '/faq/' },
+        { label: language === 'fa' ? 'سیاست تحریریه و منابع' : 'Editorial Policy', href: language === 'fa' ? '/fa/editorial-policy/' : '/editorial-policy/' },
       ],
     },
     {

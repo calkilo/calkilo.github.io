@@ -90,6 +90,11 @@ export default function ToolsHubPage({ lang }: ToolsHubPageProps) {
           desc: 'Paste an Uber Eats share link or menu item URL to estimate meal calories and macros.',
         },
         {
+          href: '/calories/',
+          title: 'Food Calorie Database (50 USDA Foods)',
+          desc: 'Search verified USDA calories, protein, carbs, fat, and fiber with interactive gram, ounce, and serving converters.',
+        },
+        {
           href: '/compare/',
           title: 'Food vs. Food Calorie Comparisons',
           desc: 'Side-by-side USDA nutrition comparisons for everyday foods like white vs. brown rice and chicken breast vs. thigh.',

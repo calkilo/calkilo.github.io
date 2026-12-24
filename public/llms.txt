@@ -21,7 +21,9 @@ Calkilo is available for iOS and Android. It supports English, Persian, Italian,
 - [Daily protein calculator](https://calkilo.com/protein-calculator/): Estimate daily protein intake and per-meal distribution by body weight and goal.
 - [Calories burned calculator](https://calkilo.com/calories-burned-calculator/): Estimate calories burned across 16 workouts and activities via MET values.
 - [BMI calculator](https://calkilo.com/bmi-calculator/): Calculate adult BMI and understand the limits of the measurement.
+- [Food calorie database](https://calkilo.com/calories/): Verified USDA FoodData Central calories and macros for 50 everyday foods with gram/serving calculators.
 - [Food nutrition comparisons](https://calkilo.com/compare/): Side-by-side USDA and culinary food calorie & macro comparisons.
+- [Editorial & nutrition policy](https://calkilo.com/editorial-policy/): How Calkilo sources USDA nutrition tables, labels recipe estimates, and discloses AI limits.
 - [Photo calorie calculator](https://calkilo.com/photo-calorie-calculator/): How to estimate meal calories and macros from a food photo.
 - [Uber Eats nutrition calculator](https://calkilo.com/uber-eats-nutrition-calculator/): Estimate nutrition from an Uber Eats menu-item URL.
 
