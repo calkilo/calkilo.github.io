@@ -26,6 +26,8 @@ import { translateStaticPageText } from '../lib/static-page-translations'
 import SeoHead from './SeoHead'
 import SiteFooter from './SiteFooter'
 import SiteHeader from './SiteHeader'
+import PhotoScanDemoWidget from './PhotoScanDemoWidget'
+import StickyAppCtaBar from './StickyAppCtaBar'
 
 interface ResourcePageProps {
   page: ResourcePageDefinition
@@ -308,6 +310,9 @@ export default function ResourcePage({ page, pageKey, lang, alternateLanguages }
 
         <section className="lp-static-content">
           <div className="lp-container lp-static-content-wrap">
+            {pageKey === 'photo-calorie-calculator' && (language === 'en' || language === 'fa' || language === 'it') ? (
+              <PhotoScanDemoWidget lang={language} />
+            ) : null}
             {language === 'fa' && <PersianSample />}
             {page.path === '/fa/photo-calorie-calculator/' && <section className="lp-static-card">
               <h2>مثال‌های آموزشی برای بررسی تخمین</h2>
@@ -413,6 +418,7 @@ export default function ResourcePage({ page, pageKey, lang, alternateLanguages }
         sections={footerSections}
         socialLinksLabel="Social links"
       />
+      <StickyAppCtaBar language={language} />
     </div>
   )
 }

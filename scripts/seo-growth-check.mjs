@@ -17,6 +17,8 @@ const endpoints = [
   { path: '/fa/fasting-calculator/', type: 'html' },
   { path: '/food-swap/', type: 'html' },
   { path: '/fa/food-swap/', type: 'html' },
+  { path: '/plate-demo/', type: 'html' },
+  { path: '/fa/plate-demo/', type: 'html' },
   { path: '/calkilo-vs-cal-ai/', type: 'html' },
   { path: '/fa/calkilo-vs-karafs/', type: 'html' },
   { path: '/fa/calkilo-vs-mankan/', type: 'html' },

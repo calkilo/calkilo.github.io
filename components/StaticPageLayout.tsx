@@ -15,6 +15,7 @@ import {
 import SiteFooter from './SiteFooter'
 import SiteHeader from './SiteHeader'
 import SeoHead from './SeoHead'
+import StickyAppCtaBar from './StickyAppCtaBar'
 
 type StaticNavItem = 'privacy' | 'contact' | 'terms' | 'deletion' | 'blog' | 'foods' | 'snappfood' | 'none'
 type JsonLdSchema = Record<string, unknown>
@@ -279,6 +280,7 @@ export default function StaticPageLayout({
         sections={footerSections}
         socialLinksLabel={language === 'fa' ? 'شبکه‌های اجتماعی' : 'Social links'}
       />
+      <StickyAppCtaBar language={language} />
     </div>
   )
 }

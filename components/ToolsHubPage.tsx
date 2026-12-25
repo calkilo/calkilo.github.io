@@ -58,6 +58,11 @@ export default function ToolsHubPage({ lang }: ToolsHubPageProps) {
           desc: 'کالری باقی‌مانده امروز یا غذای مورد نظرتان را وارد کنید تا جایگزین‌های پرپروتئین و کم‌کالری را دقیق ببینید.',
         },
         {
+          href: '/fa/plate-demo/',
+          title: 'شبیه‌ساز کالری پنهان روغن و بشقاب',
+          desc: 'اثر واقعی اضافه کردن روغن پخت، سس و تغییر حجم بشقاب روی کالری قورمه سبزی، جوجه و پیتزا را زنده ببینید.',
+        },
+        {
           href: '/fa/snappfood-nutrition-calculator/',
           title: 'محاسبه کالری غذای اسنپ‌فود',
           desc: 'لینک غذای اسنپ‌فود را وارد کنید تا کالری و درشت‌مغذی‌های سفارش‌تان تخمین زده شود.',
@@ -113,6 +118,11 @@ export default function ToolsHubPage({ lang }: ToolsHubPageProps) {
           href: '/food-swap/',
           title: 'Food Swap & "Calories Left" Finder',
           desc: 'Enter your remaining calories or a food to swap and see exact gram portions of high-protein and high-volume foods.',
+        },
+        {
+          href: '/plate-demo/',
+          title: 'Hidden Calorie & Plate Simulator',
+          desc: 'Adjust cooking oil, sauces, and portion size on realistic meals to see how hidden calories add up instantly.',
         },
         {
           href: '/uber-eats-nutrition-calculator/',

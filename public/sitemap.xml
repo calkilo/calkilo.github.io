@@ -577,6 +577,13 @@
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>
+    <loc>https://calkilo.com/plate-demo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/plate-demo/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/plate-demo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/plate-demo/" />
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
     <loc>https://calkilo.com/bmi-calculator/</loc>
     <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/bmi-calculator/" />
     <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/bmi-calculator/" />
@@ -1038,6 +1045,13 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/food-swap/" />
     <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/food-swap/" />
     <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/food-swap/" />
+    <lastmod>2026-12-25</lastmod>
+  </url>
+  <url>
+    <loc>https://calkilo.com/fa/plate-demo/</loc>
+    <xhtml:link rel="alternate" hreflang="en" href="https://calkilo.com/plate-demo/" />
+    <xhtml:link rel="alternate" hreflang="fa" href="https://calkilo.com/fa/plate-demo/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://calkilo.com/plate-demo/" />
     <lastmod>2026-12-25</lastmod>
   </url>
   <url>

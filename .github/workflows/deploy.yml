@@ -70,6 +70,8 @@ jobs:
           test -f out/fa/fasting-calculator/index.html
           test -f out/food-swap/index.html
           test -f out/fa/food-swap/index.html
+          test -f out/plate-demo/index.html
+          test -f out/fa/plate-demo/index.html
           test -f out/calkilo-vs-cal-ai/index.html
           test -f out/fa/calkilo-vs-karafs/index.html
           test -f out/fa/calkilo-vs-mankan/index.html
