@@ -64,6 +64,15 @@ jobs:
           test -f out/uber-eats-nutrition-calculator/index.html
           test -f out/tools/index.html
           test -f out/fa/tools/index.html
+          test -f out/quiz/index.html
+          test -f out/fa/quiz/index.html
+          test -f out/fasting-calculator/index.html
+          test -f out/fa/fasting-calculator/index.html
+          test -f out/food-swap/index.html
+          test -f out/fa/food-swap/index.html
+          test -f out/calkilo-vs-cal-ai/index.html
+          test -f out/fa/calkilo-vs-karafs/index.html
+          test -f out/fa/calkilo-vs-mankan/index.html
           test -f out/macro-calculator/index.html
           test -f out/fa/macro-calculator/index.html
           test -f out/protein-calculator/index.html

@@ -146,3 +146,84 @@ export function calculateCaloriesBurned(weightKg: number, durationMinutes: numbe
   if (weightKg <= 0 || durationMinutes <= 0 || met <= 0) return 0
   return Math.round(met * weightKg * (durationMinutes / 60))
 }
+
+export type QuizObstacleKey = 'snacking' | 'eating_out' | 'manual_logging' | 'portions'
+
+export interface QuizInput {
+  goal: MacroGoalKey
+  sex: CalculatorSex
+  age: number
+  heightCm: number
+  currentWeightKg: number
+  targetWeightKg: number
+  activity: ActivityLevelKey
+  obstacle: QuizObstacleKey
+  diet: MacroDietKey
+}
+
+export interface WeightTrajectoryPoint {
+  week: number
+  weightKg: number
+}
+
+export interface QuizPlanResult {
+  macros: MacroResult
+  estimatedWeeks: number
+  weeklyRateKg: number
+  goalDateIso: string
+  trajectory: WeightTrajectoryPoint[]
+}
+
+export function buildQuizPlan(input: QuizInput, baseDate = new Date()): QuizPlanResult {
+  const macros = calculateMacros({
+    sex: input.sex,
+    age: input.age,
+    heightCm: input.heightCm,
+    weightKg: input.currentWeightKg,
+    activity: input.activity,
+    goal: input.goal,
+    diet: input.diet,
+  })
+
+  const diffKg = input.targetWeightKg - input.currentWeightKg
+  const dailyDeltaKcal = macros.targetCalories - macros.tdee
+
+  let estimatedWeeks = 8
+  let weeklyRateKg = 0
+
+  if (input.goal === 'maintain' || Math.abs(diffKg) < 0.5) {
+    estimatedWeeks = 8
+    weeklyRateKg = 0
+  } else {
+    const rawWeeklyKg = (dailyDeltaKcal * 7) / 7700
+    const safeWeeklyMagnitude = input.goal === 'lose'
+      ? Math.min(0.85, Math.max(0.25, Math.abs(rawWeeklyKg)))
+      : Math.min(0.45, Math.max(0.15, Math.abs(rawWeeklyKg)))
+    weeklyRateKg = input.goal === 'lose' ? -safeWeeklyMagnitude : safeWeeklyMagnitude
+    const neededKg = input.goal === 'lose'
+      ? Math.max(1, input.currentWeightKg - input.targetWeightKg)
+      : Math.max(1, input.targetWeightKg - input.currentWeightKg)
+    estimatedWeeks = Math.min(52, Math.max(3, Math.ceil(neededKg / safeWeeklyMagnitude)))
+  }
+
+  const goalDate = new Date(baseDate.getTime() + estimatedWeeks * 7 * 24 * 60 * 60 * 1000)
+  const steps = 6
+  const trajectory: WeightTrajectoryPoint[] = []
+
+  for (let i = 0; i <= steps; i += 1) {
+    const progress = i / steps
+    const week = Math.round(estimatedWeeks * progress)
+    const weight = input.goal === 'maintain'
+      ? input.currentWeightKg
+      : Math.round((input.currentWeightKg + (input.targetWeightKg - input.currentWeightKg) * progress) * 10) / 10
+    trajectory.push({ week, weightKg: weight })
+  }
+
+  return {
+    macros,
+    estimatedWeeks,
+    weeklyRateKg: Math.round(weeklyRateKg * 100) / 100,
+    goalDateIso: goalDate.toISOString().slice(0, 10),
+    trajectory,
+  }
+}

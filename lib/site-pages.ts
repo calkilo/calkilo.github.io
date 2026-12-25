@@ -39,9 +39,29 @@ export const ENGLISH_POPULAR_PAGE_LINKS: ReadonlyArray<SitePageLink> = [
   ...CORE_SITE_LINKS,
   ABOUT_PAGE_LINK,
   {
+    href: '/quiz/',
+    label: '60-Second Personalized Plan Quiz',
+    description: 'Answer 6 quick questions to get your calorie target, macros, goal-date chart, and 1-day sample menu.',
+  },
+  {
     href: '/tools/',
     label: 'Free Nutrition Tools',
-    description: 'Use free web calculators for daily calories, macros, protein, calories burned, BMI, and Uber Eats.',
+    description: 'Use free web calculators for daily calories, macros, protein, fasting, food swaps, BMI, and Uber Eats.',
+  },
+  {
+    href: '/fasting-calculator/',
+    label: 'Intermittent Fasting Calculator',
+    description: 'Calculate 16:8, 14:10, and 18:6 fasting windows and daily eating schedules.',
+  },
+  {
+    href: '/food-swap/',
+    label: 'Food Swap & Calories-Left Finder',
+    description: 'Find equal-calorie food swaps and high-protein portions that fit your remaining daily calories.',
+  },
+  {
+    href: '/calkilo-vs-cal-ai/',
+    label: 'Calkilo vs Cal AI',
+    description: 'Compare AI photo calorie logging, free web calculators, Uber Eats analysis, and pricing.',
   },
   {
     href: '/macro-calculator/',

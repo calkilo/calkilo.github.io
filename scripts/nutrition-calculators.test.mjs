@@ -2,6 +2,7 @@ import test from 'node:test'
 import assert from 'node:assert/strict'
 import {
   ACTIVITY_MET_CATALOG,
+  buildQuizPlan,
   calculateCaloriesBurned,
   calculateDailyProtein,
   calculateMacros,
@@ -78,4 +79,27 @@ test('ENGLISH_FOODS has 50 unique verified USDA records', () => {
     assert(/^\d+$/.test(food.id), `Invalid USDA ID for ${food.slug}`)
     assert(food.calories > 0 && food.servingGrams > 0)
   }
+})
+
+test('buildQuizPlan outputs safe weight trajectory and realistic goal date', () => {
+  const plan = buildQuizPlan(
+    {
+      goal: 'lose',
+      sex: 'female',
+      age: 30,
+      heightCm: 168,
+      currentWeightKg: 75,
+      targetWeightKg: 66,
+      activity: 'moderate',
+      obstacle: 'manual_logging',
+      diet: 'high_protein',
+    },
+    new Date('2026-12-25T12:00:00Z'),
+  )
+  assert(plan.estimatedWeeks >= 8 && plan.estimatedWeeks <= 40)
+  assert(plan.weeklyRateKg < 0)
+  assert.equal(plan.trajectory.length, 7)
+  assert.equal(plan.trajectory[0].weightKg, 75)
+  assert.equal(plan.trajectory[plan.trajectory.length - 1].weightKg, 66)
+  assert(plan.macros.targetCalories >= 1200)
 })

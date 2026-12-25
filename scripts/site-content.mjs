@@ -24,12 +24,15 @@ function localize(path, language) {
 const englishProductPages = [
   '/features/',
   '/pricing/',
+  '/quiz/',
   '/tools/',
   '/ai-calorie-tracker/',
   '/calorie-calculator/',
   '/macro-calculator/',
   '/protein-calculator/',
   '/calories-burned-calculator/',
+  '/fasting-calculator/',
+  '/food-swap/',
   '/bmi-calculator/',
   '/calories/',
   ...ENGLISH_FOOD_SLUGS.map((slug) => `/calories/${slug}/`),
@@ -43,19 +46,25 @@ const englishProductPages = [
   '/best-calorie-counter-for-persian-food/',
   '/ai-meal-planner-for-weight-loss/',
   '/calkilo-vs-myfitnesspal/',
+  '/calkilo-vs-cal-ai/',
   '/uber-eats-nutrition-calculator/',
 ]
 
 const persianPages = [
+  '/fa/quiz/',
   '/fa/tools/',
   '/fa/calorie-calculator/',
   '/fa/macro-calculator/',
   '/fa/protein-calculator/',
   '/fa/calories-burned-calculator/',
+  '/fa/fasting-calculator/',
+  '/fa/food-swap/',
   '/fa/bmi-calculator/',
   '/fa/compare/',
   ...FOOD_COMPARISON_SLUGS.map((slug) => `/fa/compare/${slug}/`),
   '/fa/editorial-policy/',
+  '/fa/calkilo-vs-karafs/',
+  '/fa/calkilo-vs-mankan/',
   '/fa/snappfood-nutrition-calculator/',
   '/fa/calories/',
   '/fa/calories/sources/',
@@ -122,6 +131,18 @@ export const STATIC_ALTERNATE_CLUSTERS = [
     { lang: 'fa', path: '/fa/tools/' },
   ],
   [
+    { lang: 'en', path: '/quiz/' },
+    { lang: 'fa', path: '/fa/quiz/' },
+  ],
+  [
+    { lang: 'en', path: '/fasting-calculator/' },
+    { lang: 'fa', path: '/fa/fasting-calculator/' },
+  ],
+  [
+    { lang: 'en', path: '/food-swap/' },
+    { lang: 'fa', path: '/fa/food-swap/' },
+  ],
+  [
     { lang: 'en', path: '/macro-calculator/' },
     { lang: 'fa', path: '/fa/macro-calculator/' },
   ],
@@ -162,7 +183,10 @@ export const LLMS_SECTIONS = [
   {
     title: 'Calculators and tools',
     links: [
-      ['Free nutrition tools hub', '/tools/', 'All free Calkilo calorie, macro, protein, activity, and comparison tools.'],
+      ['60-second personalized plan quiz', '/quiz/', 'Answer 6 quick questions to get your calorie target, macros, goal-date projection chart, and 1-day sample menu.'],
+      ['Free nutrition tools hub', '/tools/', 'All free Calkilo calorie, macro, protein, fasting, food swap, activity, and comparison tools.'],
+      ['Intermittent fasting calculator', '/fasting-calculator/', 'Plan 16:8, 14:10, 18:6, and 20:4 eating windows and see typical fasting phases.'],
+      ['Food swap & calories-left finder', '/food-swap/', 'Find equal-calorie food swaps and exact gram portions for your remaining daily calories.'],
       ['Daily calorie calculator', '/calorie-calculator/', 'Estimate daily calories, TDEE, and a weight-goal timeline.'],
       ['Macro calculator', '/macro-calculator/', 'Calculate daily protein, carbs, and fat grams for fat loss, maintenance, or gain.'],
       ['Daily protein calculator', '/protein-calculator/', 'Estimate daily protein intake and per-meal distribution by body weight and goal.'],
@@ -183,6 +207,7 @@ export const LLMS_SECTIONS = [
       ['AI meal planner for weight loss', '/ai-meal-planner-for-weight-loss/', 'Connect targets, meal logging, and practical planning.'],
       ['Calorie counter for Persian food', '/best-calorie-counter-for-persian-food/', 'Tracking Iranian mixed dishes and portions.'],
       ['Calkilo vs MyFitnessPal', '/calkilo-vs-myfitnesspal/', 'A workflow-focused comparison with explicit estimate limitations.'],
+      ['Calkilo vs Cal AI', '/calkilo-vs-cal-ai/', 'Compare AI photo calorie tracking, free web tools, Uber Eats/SnappFood calculators, and pricing.'],
     ],
   },
   {

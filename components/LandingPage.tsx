@@ -1978,24 +1978,26 @@ export default function LandingPage({
         { label: copy.nav.blog, href: blogHref },
         ...(language === 'fa'
           ? [
+              { label: 'برنامه ۶۰ ثانیه‌ای رایگان', href: '/fa/quiz/' },
               { label: 'ابزارهای تغذیه', href: '/fa/tools/' },
               { label: 'کالری غذاها', href: '/fa/calories/' },
               { label: 'مقایسه غذاها', href: '/fa/compare/' },
               { label: 'محاسبه کالری روزانه', href: '/fa/calorie-calculator/' },
               { label: 'محاسبه ماکروها', href: '/fa/macro-calculator/' },
-              { label: 'محاسبه پروتئین روزانه', href: '/fa/protein-calculator/' },
-              { label: 'کالری‌سوزی ورزش', href: '/fa/calories-burned-calculator/' },
-              { label: 'محاسبه آنلاین BMI', href: '/fa/bmi-calculator/' },
+              { label: 'محاسبه ساعت فستینگ', href: '/fa/fasting-calculator/' },
+              { label: 'جایگزین غذایی', href: '/fa/food-swap/' },
+              { label: 'کالکیلو یا کرفس؟', href: '/fa/calkilo-vs-karafs/' },
+              { label: 'کالکیلو یا مانکن؟', href: '/fa/calkilo-vs-mankan/' },
             ]
           : [
+              { label: '60-Second Plan Quiz', href: '/quiz/' },
               { label: 'Free Tools Hub', href: '/tools/' },
               { label: 'Food Calorie Database', href: '/calories/' },
               { label: localizedResourceLinks[0]?.label ?? 'AI Calorie Tracker', href: localizedResourceLinks[0]?.href ?? '/ai-calorie-tracker/' },
               { label: 'Macro Calculator', href: '/macro-calculator/' },
-              { label: 'Protein Calculator', href: '/protein-calculator/' },
-              { label: 'Calories Burned', href: '/calories-burned-calculator/' },
-              { label: 'BMI Calculator', href: '/bmi-calculator/' },
-              { label: 'Food Comparisons', href: '/compare/' },
+              { label: 'Fasting Calculator', href: '/fasting-calculator/' },
+              { label: 'Food Swap Finder', href: '/food-swap/' },
+              { label: 'Calkilo vs Cal AI', href: '/calkilo-vs-cal-ai/' },
             ]),
       ],
     },
@@ -2160,6 +2162,24 @@ export default function LandingPage({
                 {' '}<span>{copy.heroTitleB}</span>
               </h1>
               <p>{copy.heroDescription}</p>
+              {(language === 'en' || language === 'fa') ? (
+                <div style={{ display: 'flex', flexWrap: 'wrap', gap: '10px', marginBottom: '18px' }}>
+                  <Link
+                    prefetch={false}
+                    href={language === 'fa' ? '/fa/quiz/' : '/quiz/'}
+                    className="lp-btn lp-btn--solid"
+                  >
+                    {language === 'fa' ? 'دریافت برنامه ۶۰ ثانیه‌ای رایگان ←' : 'Get My Free 60-Second Plan →'}
+                  </Link>
+                  <Link
+                    prefetch={false}
+                    href={language === 'fa' ? '/fa/tools/' : '/tools/'}
+                    className="lp-btn"
+                  >
+                    {language === 'fa' ? 'ابزارهای رایگان کالری و فستینگ' : 'Free Calculators & Food DB'}
+                  </Link>
+                </div>
+              ) : null}
               <div className="lp-store-label">{copy.availableOn}</div>
               <StoreButtons language={language} />
               <p className="lp-store-note">{language === 'fa' ? 'دانلود رایگان؛ دارای خرید درون‌برنامه‌ای. شرایط دسترسی و قیمت نهایی را در اپ ببینید.' : ts('Free download. In-app purchases available.')}</p>

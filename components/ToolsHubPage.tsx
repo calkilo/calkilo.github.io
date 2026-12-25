@@ -18,6 +18,11 @@ export default function ToolsHubPage({ lang }: ToolsHubPageProps) {
   const tools = isFa
     ? [
         {
+          href: '/fa/quiz/',
+          title: 'تست ۶۰ ثانیه‌ای برنامه کاهش وزن و ماکرو',
+          desc: 'در ۶ سوال کوتاه، کالری روزانه، پروتئین، تاریخ رسیدن به وزن هدف و نمونه برنامه غذایی ایرانی خود را رایگان بگیرید.',
+        },
+        {
           href: '/fa/calorie-calculator/',
           title: 'محاسبه کالری روزانه (BMR و TDEE)',
           desc: 'تخمین کالری مورد نیاز روزانه برای کاهش وزن، تثبیت یا افزایش وزن بر اساس قد، وزن، سن و فعالیت.',
@@ -43,6 +48,16 @@ export default function ToolsHubPage({ lang }: ToolsHubPageProps) {
           desc: 'محاسبه شاخص توده بدنی بزرگسالان و بازه وزن نرمال متناسب با قد.',
         },
         {
+          href: '/fa/fasting-calculator/',
+          title: 'محاسبه‌گر ساعت فستینگ (۱۶:۸ و ۱۴:۱۰)',
+          desc: 'ساعت شروع و پایان پنجره غذا خوردن و مراحل ۲۴ ساعته بدن در فستینگ متناوب را ببینید.',
+        },
+        {
+          href: '/fa/food-swap/',
+          title: 'ابزار جایگزین غذایی و کالری باقی‌مانده',
+          desc: 'کالری باقی‌مانده امروز یا غذای مورد نظرتان را وارد کنید تا جایگزین‌های پرپروتئین و کم‌کالری را دقیق ببینید.',
+        },
+        {
           href: '/fa/snappfood-nutrition-calculator/',
           title: 'محاسبه کالری غذای اسنپ‌فود',
           desc: 'لینک غذای اسنپ‌فود را وارد کنید تا کالری و درشت‌مغذی‌های سفارش‌تان تخمین زده شود.',
@@ -59,6 +74,11 @@ export default function ToolsHubPage({ lang }: ToolsHubPageProps) {
         },
       ]
     : [
+        {
+          href: '/quiz/',
+          title: '60-Second Personalized Calorie & Goal-Date Quiz',
+          desc: 'Answer 6 quick questions to get your daily calories, protein/carbs/fat macros, visual weight-loss chart, and sample menu.',
+        },
         {
           href: '/calorie-calculator/',
           title: 'Daily Calorie & TDEE Calculator',
@@ -83,6 +103,16 @@ export default function ToolsHubPage({ lang }: ToolsHubPageProps) {
           href: '/bmi-calculator/',
           title: 'Adult BMI & Healthy Weight Calculator',
           desc: 'Compute adult Body Mass Index and see its healthy screening range and limitations.',
+        },
+        {
+          href: '/fasting-calculator/',
+          title: 'Intermittent Fasting Schedule Calculator',
+          desc: 'Plan 16:8, 14:10, 18:6, or 20:4 eating windows and see typical fasting phases across 24 hours.',
+        },
+        {
+          href: '/food-swap/',
+          title: 'Food Swap & "Calories Left" Finder',
+          desc: 'Enter your remaining calories or a food to swap and see exact gram portions of high-protein and high-volume foods.',
         },
         {
           href: '/uber-eats-nutrition-calculator/',

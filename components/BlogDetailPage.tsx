@@ -322,27 +322,23 @@ export default function BlogDetailPage({ alternateLanguagePaths, initialPost = n
                 <section className="lp-blog-editorial-note" aria-label="ابزارهای کاربردی کالری شماری">
                   <h2>ابزارهای رایگان کالکیلو</h2>
                   <div className="fa-guide-links">
+                    <Link href="/fa/quiz/">تست ۶۰ ثانیه‌ای برنامه کاهش وزن و کالری{'\u00A0'}←</Link>
                     <Link href="/fa/tools/">همه ابزارهای تغذیه و کالری{'\u00A0'}←</Link>
-                    <Link href="/fa/calorie-calculator/">محاسبه کالری روزانه (TDEE){'\u00A0'}←</Link>
-                    <Link href="/fa/macro-calculator/">محاسبه ماکروها (پروتئین، کربوهیدرات، چربی){'\u00A0'}←</Link>
-                    <Link href="/fa/protein-calculator/">محاسبه پروتئین روزانه{'\u00A0'}←</Link>
-                    <Link href="/fa/calories-burned-calculator/">محاسبه کالری سوزی ورزش{'\u00A0'}←</Link>
+                    <Link href="/fa/fasting-calculator/">محاسبه ساعت فستینگ (۱۶:۸){'\u00A0'}←</Link>
+                    <Link href="/fa/food-swap/">جایگزین غذایی و کالری باقی‌مانده{'\u00A0'}←</Link>
                     <Link href="/fa/snappfood-nutrition-calculator/">محاسبه کالری غذای اسنپ‌فود{'\u00A0'}←</Link>
                     <Link href="/fa/calories/">جدول کالری غذاهای ایرانی{'\u00A0'}←</Link>
-                    <Link href="/fa/compare/">مقایسه کالری غذاها{'\u00A0'}←</Link>
                   </div>
                 </section>
               ) : (
                 <section className="lp-blog-editorial-note" aria-label="Free Calkilo Nutrition Tools">
                   <h2>Free Calkilo Nutrition Tools</h2>
                   <div className="fa-guide-links">
+                    <Link href="/quiz/">Get Your 60-Second Personalized Calorie Plan →</Link>
                     <Link href="/tools/">All Free Nutrition Calculators →</Link>
                     <Link href="/calories/">Food Calorie Database (USDA) →</Link>
-                    <Link href="/calorie-calculator/">Daily Calorie &amp; TDEE Calculator →</Link>
-                    <Link href="/macro-calculator/">Macro Calculator (Protein, Carbs, Fat) →</Link>
-                    <Link href="/protein-calculator/">Daily Protein Intake Calculator →</Link>
-                    <Link href="/calories-burned-calculator/">Calories Burned Calculator →</Link>
-                    <Link href="/compare/">Food Calorie Comparisons →</Link>
+                    <Link href="/fasting-calculator/">Intermittent Fasting Calculator (16:8) →</Link>
+                    <Link href="/food-swap/">Food Swap &amp; Calories-Left Finder →</Link>
                     <Link href="/uber-eats-nutrition-calculator/">Uber Eats Nutrition Calculator →</Link>
                   </div>
                 </section>
