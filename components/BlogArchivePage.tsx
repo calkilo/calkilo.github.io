@@ -1,3 +1,4 @@
+import Link from 'next/link'
 import { useEffect, useMemo, useState } from 'react'
 import { type BlogListStatus, fetchBlogPosts, normalizeBlogLanguage, type BlogPost } from '../lib/blog'
 import { getBlogCopy } from '../lib/blog-copy'
@@ -119,6 +120,14 @@ export default function BlogArchivePage({ initialPosts = EMPTY_BLOG_POSTS, initi
       lang={language}
       jsonLd={pageJsonLd}
     >
+      {language === 'fa' ? (
+        <article className="lp-blog-card">
+          <div className="lp-blog-card-body">
+            <h2><Link href="/fa/blog/iranian-snack-calories/">کالری میان‌وعده‌های ایرانی و عصرانه‌های زمستانی</Link></h2>
+            <p>کالری چای، خرما، آجیل و کیک خانگی را با اندازه هر سهم حساب کنید.</p>
+          </div>
+        </article>
+      ) : null}
       {status === 'loading' ? (
         <section className="lp-blog-archive-state" aria-label={copy.loading}>
           <div className="lp-blog-grid lp-blog-grid--archive">
@@ -147,7 +156,7 @@ export default function BlogArchivePage({ initialPosts = EMPTY_BLOG_POSTS, initi
         </section>
       ) : null}
 
-      {status === 'empty' ? (
+      {status === 'empty' && language !== 'fa' ? (
         <section className="lp-blog-state" role="status">
           <h2>{copy.emptyTitle}</h2>
           <p>{copy.emptyText}</p>
