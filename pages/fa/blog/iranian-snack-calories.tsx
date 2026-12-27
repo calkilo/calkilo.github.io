@@ -3,7 +3,7 @@ import StaticPageLayout from '../../../components/StaticPageLayout'
 import { APP_STORE_URL, CAFE_BAZAAR_URL, MYKET_URL } from '../../../lib/app-links'
 
 const heading = 'کالری میان‌وعده‌های ایرانی و عصرانه‌های زمستانی'
-const path = '/fa/blog/iranian-snack-calories/'
+const path = '/blog/iranian-snack-calories/'
 const description = 'چای و خرما، آجیل، کشمش، بیسکویت و کیک خانگی چند کالری دارند؟ با وزن هر سهم، کالری عصرانه را تخمین بزنید و در کالکیلو ثبت کنید.'
 const snacks = [
   ['چای سیاه ساده', 'یک استکان ۱۵۰ میلی‌لیتری', '۱ تا ۲'],
@@ -23,7 +23,7 @@ export default function IranianSnacks() {
       intro="یک استکان چای ساده با دو خرمای کوچک حدود ۴۲ کیلوکالری دارد. اگر کنار آن ۱۵ گرم بادام هم بخورید، مجموع عصرانه به حدود ۱۳۲ کیلوکالری می‌رسد."
       hasLocalizedVersions={false} ogType="article" kicker="راهنمای ثبت غذا"
       jsonLd={{ '@context': 'https://schema.org', '@type': 'Article', headline: heading,
-        description, inLanguage: 'fa', mainEntityOfPage: 'https://calkilo.com' + path,
+        description, inLanguage: 'fa', mainEntityOfPage: 'https://calkilo.com/fa' + path,
         author: { '@type': 'Organization', name: 'Calkilo' } }}>
       <article dir="rtl" style={{ lineHeight: 2, maxWidth: 760, margin: 'auto' }}>
         <h2>جدول کالری یک سهم عصرانه</h2>

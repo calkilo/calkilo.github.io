@@ -240,7 +240,9 @@ function resolveCanonicalPost(manifestLanguages, language, sourcePost) {
 }
 
 function buildBlogSitemap(manifestLanguages) {
-  const entries = []
+  const entries = [
+    `  <url><loc>${escapeXml(absoluteUrl('/fa/blog/iranian-snack-calories/'))}</loc></url>`,
+  ]
 
   for (const language of SITE_LANGUAGES) {
     const archivePath = language === 'en' ? '/blog/' : `/${language}/blog/`
